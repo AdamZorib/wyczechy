@@ -14,6 +14,7 @@ Strona w języku polskim o Wyczechach, gm. Czarne, pow. człuchowski. Obejmuje s
 ## Rozbudowa kroniki
 
 - Główna treść i przypisy znajdują się w `index.html`. Każdy rozdział ma własny element `article` z identyfikatorem. Zachowuj identyfikatory źródeł przy korektach. Odesłania w tekście mają atrybut `data-ref`.
+- Plik `opowiesc.html` to narracyjna wersja kroniki do czytania ciągiem. Korzysta z tych samych numerów źródeł i odsyła do `index.html`. Po zmianie faktów w kronice popraw też opowieść.
 - Wyszukiwarka, mapa i przeglądarka skanów działają w `script.js`. Wygląd na telefonach, komputerach i wydrukach reguluje `style.css`.
 - Kopię tekstu `Kronika.md` i spis źródeł `Zrodla.csv` (separator średnikowy, UTF-8) tworzy z pliku `index.html` polecenie `python3 narzedzia/eksport.py`. Uruchom je po każdej zmianie treści. Numery źródeł są stałe; nowe pozycje dopisuj na końcu.
 - W spisie źródeł atrybut `data-check="OTWARTE"` oznacza pozycję, której nie udało się otworzyć ponownie. Filtr „Do ponownego sprawdzenia” pokazuje tylko takie pozycje.
