@@ -8,15 +8,25 @@ Kiedy trzeba było wskazać granicę ziemi człuchowskiej, wśród ludzi gotowyc
 
 ### Cztery imiona i pięćdziesiąt włók
 
-Wystarczy wyjechać z Czarnego drogą na Człuchów, by dotrzeć do Wyczechów. Dzisiejsza szosa przecina okolicę zasiedloną na długo przed powstaniem zachowanych dokumentów. Gmina odnotowuje tu ślady osadnictwa z wczesnego i późnego średniowiecza. Nie wiemy, czy przez cały ten czas domy stały w tym samym miejscu. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html)
+Wystarczy wyjechać z Czarnego drogą na Człuchów, by dotrzeć do Wyczechów. Dzisiejsza szosa przecina okolicę zasiedloną na długo przed powstaniem zachowanych dokumentów. Gminny program opieki nad zabytkami wylicza w obrębie wsi dziewięć stanowisk archeologicznych: osady pradziejowe, wczesnośredniowieczne i późnośredniowieczne. Nie wiemy, czy przez cały ten czas domy stały w tym samym miejscu. [81](https://bip.czarne.pl/pobierz/3140) [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html)
 
-W **1360 roku** wielki mistrz Winrich von Kniprode nadał czterem rycerzom pięćdziesiąt włók ziemi. Mieli za to pełnić służbę na rzecz zakonu. Niemiecki badacz Friedrich Lorentz, korzystając z przywilejów zebranych przez Paula Panskego, wymienia prawo chełmińskie i zachowuje imiona odbiorców w dawnym brzmieniu. Byli to Kayand i Woyczech von Pollnitz, Mycolai oraz Claws. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=55)
+**5 października 1360 roku** w Malborku wielki mistrz Winrich von Kniprode wystawił przywilej dla czterech ludzi. Tekst ogłosił drukiem w 1921 roku Paul Panske. Odbiorcami byli „Kayand und Woyczech von Polnitz, Mycolai und Clawse”. Dostali wieś Geylenfelde, która miała liczyć pięćdziesiąt włók, na prawie chełmińskim, dziedzicznie i na zawsze. Gdyby pomiar wykazał mniej, zakon nie zamierzał niczego dopełniać. [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+W zamian mieli pełnić jedną służbę zbrojną, w dokumencie *ein platendinst*: stawać na wyprawy, do obrony kraju i do budowy zamków. Wystawca zaznaczył, że ziemia jest tu słaba. Z każdej osadzonej włóki należał się korzec owsa, a na znak zwierzchności co roku funt wosku i fenig koloński albo pięć pruskich. Claws dostał osobno osiem mórg łąki na zakonnej puszczy przy granicy dóbr. Wśród świadków stoi komtur człuchowski Heynrich von Thabach. [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+![Przywilej z 5 października 1360 roku](assets/przywilej.webp)
+
+Początek dokumentu nr 76 w edycji Panskego. W trzecim i czwartym wierszu tekstu imiona odbiorców, niżej nazwa wsi i pięćdziesiąt włók. Zrzut z czytnika biblioteki cyfrowej. [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 ![Czterej odbiorcy nadania](assets/lokacja.webp)
 
-W pierwszym zdaniu Lorentz podaje rok i imiona. W drugim łączy ostatniego z wymienionych z człowiekiem występującym w dokumencie z 1374 roku. [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=55)
+Tak nadanie streścił w 1926 roku Friedrich Lorentz. Pisze „Pollnitz” przez dwa „l”, edycja Panskego ma jedno. W drugim zdaniu łączy ostatniego z odbiorców z człowiekiem występującym w dokumencie z 1374 roku. [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=55) [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
-W gminnym opisie sołectwa zdanie o powstaniu wsi w drugiej połowie XVI wieku sąsiaduje z wiadomością o nadaniu z 1360 roku. Datę wcześniejszą potwierdza jeszcze jeden szczegół. Już w roku 1374 źródło wymienia człowieka przedstawiającego się nazwą tej miejscowości. Nazywał się *Clawko von Geylenfelde*. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=55)
+Lorentz zaliczył Geglenfelde do pięciu dóbr w południowo-zachodniej części komturstwa, które jego zdaniem pozostawały w rękach słowiańskich. Obok wymienił Raciniewo. To wniosek badacza; sam przywilej o pochodzeniu odbiorców nie mówi nic. [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=55) [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+W gminnym opisie sołectwa zdanie o powstaniu wsi w drugiej połowie XVI wieku sąsiaduje z wiadomością o nadaniu z 1360 roku. Dokumenty rozstrzygają to na rzecz daty wcześniejszej. 28 października 1374 roku komtur człuchowski wystawił przywilej dla Nadziejewa. Wśród świadków, zaraz po braciach zakonnych, stoi „unsir getruwen Clawko von Geylenfelde”, nasz wierny Clawko z Wyczechów. Według Lorentza w 1382 roku Claus von Geglenfelde otrzymał też dobra Klausfelde, dzisiejszy Jaromierz. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=55) [75](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087)
+
+3 stycznia 1390 roku człowiek o tym imieniu wystąpił daleko od domu. W sporze o granicę między biskupem warmińskim a zakonem obie strony wybrały rozjemców. Zakon reprezentowali kapłan Johannes z Malborka i „Clawke vom Geylenfelde”, w łacińskiej części dokumentu *Nicolaus de Geylenfeld*. Że to ten sam Clawko, jest wnioskiem z imienia i nazwy. Wydawcy opisu granicy podają, że sędzia ziemski Klauco z Wyczechów występuje w źródłach w latach 1360–1409. [62](https://archive.org/details/codexdiplomatic00ermlgoog) [3](https://zapiskihistoryczne.pl/files/issues/f2de2d610f5c6ddbed0be3d3c433cdf8_ZH_2018_83-2_06_Dlugokecki_Siminski_N.pdf#page=18)
 
 ### Sędzia, Marcin i ludzie z lasu
 
@@ -26,7 +36,7 @@ Na liście osób gotowych złożyć przysięgę widnieją obok siebie Clauco i M
 
 ![Clauco i Mertin z Geilenfelt](assets/swiadkowie.webp)
 
-Nazwa urywa się na końcu wiersza. Ostatnie cztery litery pisarz przeniósł do następnego. [3](https://zapiskihistoryczne.pl/files/issues/f2de2d610f5c6ddbed0be3d3c433cdf8_ZH_2018_83-2_06_Dlugokecki_Siminski_N.pdf#page=18)
+Nazwa urywa się na końcu wiersza. Cztery ostatnie litery przeszły do następnego wiersza druku. [3](https://zapiskihistoryczne.pl/files/issues/f2de2d610f5c6ddbed0be3d3c433cdf8_ZH_2018_83-2_06_Dlugokecki_Siminski_N.pdf#page=18)
 
 Dalej lista zmienia charakter. Po urzędnikach i mieszczanach pojawiają się mieszkańcy okolicznych wsi wymienieni całymi grupami. Wśród nich *dy butener von Geilenfelt*, bartnicy z Wyczechów. Zajmowali się pszczołami w leśnych barciach. Można zrozumieć, dlaczego w sprawie granicy liczyło się zdanie ludzi, którzy znali drzewa i drogi w lesie. Pisarz nie uznał jednak za potrzebne zanotować ich imion. [3](https://zapiskihistoryczne.pl/files/issues/f2de2d610f5c6ddbed0be3d3c433cdf8_ZH_2018_83-2_06_Dlugokecki_Siminski_N.pdf#page=18)
 
@@ -38,13 +48,13 @@ Tuż przed ludźmi z Geilenfelt wymieniono bartników z Hannsfelt, dzisiejszego 
 
 Po pokoju toruńskim z 1466 roku wieś znalazła się w granicach Prus Królewskich. W rejestrze podatkowym z 1570 roku można zajrzeć do rachunków dwóch właścicieli. Pisarza interesowała różnica między tym, ile kto posiadał, a tym, od czego można było pobrać pieniądze. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [7](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=158) [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
 
-Maciej a Walde miał 24 łany. Cztery ucierpiały od ognia, zapłacił więc od pozostałych dwudziestu po 20 groszy. Przy karczmie zapisano 12 groszy, przy rzemieślniku osiem. Kolejne dziesięć wyniosło czopowe, podatek związany z trunkami. O jednym człowieku, który utrzymywał się tutaj z rzemiosła, wiemy wyłącznie dzięki tym ośmiu groszom. Rejestr pomija jego imię i fach. [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
+Wieś z kościołem liczyła według rejestru 24 łany, z których cztery strawił ogień. Szlachcic Maciej a Walde zapłacił od dwudziestu osiadłych po 20 groszy. Przy karczmie zapisano 12 groszy, przy rzemieślniku osiem. Kolejne dziesięć wyniosło czopowe, podatek związany z trunkami. O jednym człowieku, który utrzymywał się tutaj z rzemiosła, wiemy wyłącznie dzięki tym ośmiu groszom. Rejestr pomija jego imię i fach. [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
 
 ![Pożar, karczma i rzemieślnik](assets/pobor.webp)
 
 Wpis Geilenfelda zaczyna się na stronie 233. Po zmianie strony rachunek biegnie dalej i pojawia się drugi właściciel. [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
 
-Jakub Becker wykazał osiem łanów, z których cztery stały puste. Za cztery użytkowane płacił po 12 groszy. Dzisiejszy czytelnik może zapytać, gdzie podziała się reszta z pierwotnych pięćdziesięciu włók. Rejestr obejmuje podstawy opodatkowania poszczególnych osób. Na jego podstawie trudno odtworzyć pełny obszar nadania sprzed dwóch stuleci. [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=55) [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253) [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html)
+W tej samej wsi, *eodem*, Jakub Becker wykazał osiem łanów, z których cztery stały puste. Za cztery użytkowane płacił po 12 groszy. Pisarz zamknął wpis sumą 15 florenów i 26 groszy; z samych pozycji wychodzi o dwa grosze więcej. Dzisiejszy czytelnik może zapytać, gdzie podziała się reszta z pięćdziesięciu włók przywileju. Rejestr obejmuje podstawy opodatkowania poszczególnych osób. Na jego podstawie trudno odtworzyć pełny obszar nadania sprzed dwóch stuleci. [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253) [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 ![Trzy wsie jednego dziedzica](assets/herbarz.webp)
 
@@ -58,22 +68,24 @@ Tuż przy nazwie wsi poborca dopisał, że jest w niej kościół. Jeszcze więc
 
 Pierwsze słowa następnego wpisu w rejestrze z 1570 roku pozwalają odczytać zasięg parafii. [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
 
-Ernst Bahr, rekonstruując granice dekanatów, zaliczył Wyczechy i Raciniewo do Łoży zarówno w 1570, jak i w 1653 roku. Dla wcześniejszej daty zachowujemy brzmienie rejestru. Pozostaje jeszcze pytanie o tutejszy kościół ewangelicki. Według badań Aleksandra Klempa powstał pod koniec XVI albo w pierwszej połowie XVII wieku i zanikł po 1653 roku. Nie wiadomo, czy stał dokładnie tam, gdzie poprzednia świątynia. [7](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=158) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
+Ernst Bahr, rekonstruując granice dekanatów, zaliczył Wyczechy i Raciniewo do Łoży zarówno w 1570, jak i w 1653 roku. Dla roku 1570 powołał jednak stronę rejestru z wpisami Łoży i Raciniewa, a wpis Wyczechów stoi kilka stron wcześniej i mówi o własnym kościele. Dla wcześniejszej daty zachowujemy więc brzmienie rejestru; zdanie Bahra może dotyczyć 1653 roku. W rejestrze podatkowym z 1682 roku, który Bahr streszcza, Geglenfelde stoi wśród wsi szlacheckich okręgu człuchowskiego. [7](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=158) [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
+
+Pozostaje pytanie o tutejszy kościół ewangelicki. Według badań Aleksandra Klempa powstał pod koniec XVI albo w pierwszej połowie XVII wieku i zanikł po 1653 roku. Słownik geograficzny w haśle o Łoży przekazuje, że Raciniewo i „Gilgenfeld” dawały dawniej proboszczowi w Łoży tacę, ale w Gilgenfeldzie „luterscy mieszkańcy zbór sobie wystawili i nie chcieli dla tego nic płacić”. Nie wiadomo, czy zbór stał dokładnie tam, gdzie poprzednia świątynia. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [63](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/763)
 
 ![Wyczechy w opracowaniu Ernsta Bahra](assets/loza.webp)
 
 Zestawienie opublikowane w 1938 roku można porównać z widocznym wyżej wpisem poborcy. [7](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=158)
 
 > **Co znaleziono w ziemi?**  
-> Kronika gminna przekazuje wiadomość, że podczas prac na dawnym cmentarzu katolickim w 1869 roku znaleziono kamienną chrzcielnicę. Jej dalszych losów w tym opisie nie podano. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html)
+> Tekst przedrukowany na stronie gminy przekazuje, że w 1869 roku podczas wykopalisk na starym cmentarzu katolickim znaleziono kamienną chrzcielnicę ze starego kościoła. Jej dalszych losów nie podano. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html)
 
 ## 1700–1804 · Dwie wsie w rękach jednej rodziny
 
-W 1718 roku majątek zmienił właściciela, pozostając w rodzinie. Z opisu gminnego znamy obie strony umowy. Sprzedawała owdowiała siostra, kupował brat. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/)
+W 1718 roku majątek zmienił właściciela, pozostając w rodzinie. Tak podają dwa opracowania regionalne. Sprzedawała owdowiała siostra, kupował brat. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/)
 
 ### Elżbieta i Piotr Ewald
 
-Elżbieta Perpetua, zapisywana też jako Petronela, była wdową po Broniewskim. Wyczechy odkupił od niej Peter Ewald von Manteuffel-Kiełpiński. Tak przedstawiają transakcję dwa opracowania regionalne. Nie podają ceny ani warunków spłaty. Do ich poznania potrzebny byłby dokument sprzedaży. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/)
+Elżbieta Perpetua, zapisywana też jako Petronela, była wdową po Broniewskim. Wyczechy odkupił od niej Peter Ewald von Manteuffel-Kiełpiński. Tak przedstawiają transakcję oba opracowania. Nie podają ceny ani warunków spłaty i nie wskazują dokumentu. W pruskim wykazie z lat 1774–1776 wypisu z księgi hipotecznej dla Łoży i Wyczechów nie ma. Tę datę, podobnie jak późniejszą sprzedaż z 1804 roku, znamy więc wyłącznie z drugiej ręki. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/) [11](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33)
 
 Dwa człony nazwiska potrafią zmylić podczas poszukiwań. W polskich opisach występują Manteufflowie i Kiełpińscy, w historii transakcji nazwiska łączy się ze sobą, a w późniejszym pruskim spisie właścicieli pojawia się krótsza forma *von Manteuffel*. Najpewniejszą wskazówką jest wówczas para nazw miejscowych, która powraca w wykazach przez całe pokolenia. To Loosen i Geglenfelde. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [11](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33)
 
@@ -96,7 +108,7 @@ Pruski wykaz wasali z lat 1774–1776 odpowiada na pytanie, gdzie mieszkał ówc
 
 Pozycja 555 zawiera dobra ojca, miejsce jego zamieszkania i wykaz synów. W pozycji 556 wraca imię Franz. [11](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33)
 
-Młodszy Franz miał trzydzieści lat i gospodarował w Olszanowie. Starszy od niego Karl dzierżawił dobra w pobliżu Gdańska. Augusta zapisano przy Frankfurcie, Ludwiga przy Głogowie. Właśnie dzięki wiekowi można odróżnić dwóch Franzów i zrozumieć, dlaczego obok Wyczechów w miejscowych dziejach występują obie sąsiednie wsie. [11](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html)
+Młodszy Franz miał trzydzieści lat i gospodarował w Olszanowie. Starszy od niego Karl, kapitan w stanie spoczynku, dzierżawił pod Gdańskiem „Cartensche Häuser”, a więc domy, nie dobra ziemskie. August i Ludwig byli porucznikami; pierwszego zapisano przy Frankfurcie, drugiego przy Głogowie. Właśnie dzięki wiekowi można odróżnić dwóch Franzów i zrozumieć, dlaczego obok Wyczechów w miejscowych dziejach występują obie sąsiednie wsie. Przy Olszanowie wykaz wylicza kolejnych posiadaczy: Joachim von Manteufel, od 1756 roku jego syn Joachim Ernst, od 1759 Ignatius von Wieziolowski, od 1772 Franz Ewald von Manteufel. [11](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html)
 
 ### Jedenaście dymów
 
@@ -106,7 +118,7 @@ W 1789 roku Johann Friedrich Goldbeck opisał Geglenfelde jako wieś szlachecką
 
 Czytając od nazwy ku prawej krawędzi, można przejść od rodzaju osady przez liczbę dymów aż do związku z Loosen. [12](https://archive.org/details/10000859bsb/page/n207/mode/1up)
 
-W 1804 roku Manteufflowie-Kiełpińscy sprzedali dobra Przytarskim. Związek z Łożą przeżył tę sprzedaż. Jeszcze w połowie XIX wieku obie miejscowości występowały razem na jednym dokumencie kredytowym. O jego istnieniu dowiadujemy się, ponieważ spłonął. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/) [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS018713_67332498/page/n3/mode/1up)
+Według tych samych opracowań w 1804 roku Manteufflowie-Kiełpińscy sprzedali dobra Przytarskim. W pruskim wykazie takiego nazwiska w okolicy nie ma. W sąsiednim Raciniewie siedzieli wtedy Przywidzcy i być może to ich nazwisko zniekształcono. To przypuszczenie, które rozstrzygnie dopiero księga gruntowa. Związek z Łożą przeżył tę sprzedaż. Jeszcze w połowie XIX wieku obie miejscowości występowały razem na jednym dokumencie kredytowym. O jego istnieniu dowiadujemy się, ponieważ spłonął. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/) [90](https://adamzorib.github.io/raciniewo/) [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS018713_67332498/page/n3/mode/1up)
 
 ## 1805–1886 · Dwie części jednej wsi
 
@@ -114,7 +126,7 @@ W drugiej połowie XIX wieku właściciel większej części tutejszych gruntów
 
 ### Co oddzielono od majątku
 
-Według gminnej historii w 1821 roku rozpoczęto regulację stosunków między gospodarstwami chłopskimi a dworem. Wieś wydzielono z majątku. W późniejszych spisach spotkamy dwa urzędowe określenia. *Landgemeinde* oznacza gminę wiejską, *Gutsbezirk* osobny obszar dworski. Ich granice miały znaczenie przy rozliczaniu ziemi i ludności przez następne sto lat. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [18](https://www.territorial.de/pommern/schlocha/loosen.htm)
+Według opisu przedrukowanego na stronie gminy w 1821 roku rozpoczęto regulację stosunków między gospodarstwami chłopskimi a dworem. Wieś wydzielono z majątku. W późniejszych spisach spotkamy dwa urzędowe określenia. *Landgemeinde* oznacza gminę wiejską, *Gutsbezirk* osobny obszar dworski. Ich granice miały znaczenie przy rozliczaniu ziemi i ludności przez następne sto lat. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [18](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
 W słowniku z 1835 roku J. C. Müller zmieścił opis całych Wyczechów w trzech linijkach. Przy nagłówku *Geglenfelde* odczytujemy 14 domów i 129 mieszkańców. Sprawy sądowe kierowały ludzi do Czarnego, pocztę wskazano w Człuchowie, a przy skrócie *Ksp.*, czyli parafia, widnieje Ruthenberg. [13](https://sbc.org.pl/Content/657990/PDF/Ea62-1835-02-0001.pdf#page=154)
 
@@ -130,7 +142,7 @@ W lutym 1848 roku w gazecie wydawanej w Poznaniu ukazało się wezwanie z Kwidzy
 
 ![Spalony list zastawny](assets/list.webp)
 
-Obie nazwy majątków stoją tuż pod nagłówkiem. Kwotę wydrukowano cyframi, termin ostatnich kuponów słowami. [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS018713_67332498/page/n3/mode/1up)
+Obie nazwy majątków stoją tuż pod nagłówkiem. Kwotę i rok ostatnich kuponów wydrukowano cyframi. [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS018713_67332498/page/n3/mode/1up)
 
 ### Komu przysługiwał opał
 
@@ -143,13 +155,19 @@ W latach 1873–1877 dokumentowano również znoszenie świadczeń w naturze, kt
 
 ### Dziewiętnaście domów i gospodarstwo numer pięć
 
-W podręczniku statystycznym wydanym w 1868 roku E. Jacobson połączył wieś i dobra rycerskie w wierszu nr 89. Spośród 47 budynków 19 służyło za mieszkania. Żyło w nich 170 osób, w tym 168 ewangelików i dwóch katolików. Związek szkolny mieścił się w Łoży. W rubryce powierzchni widzimy osobne zapisy dla wsi i majątku. Do majątku należało przeszło trzy razy więcej ziemi. [16](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
+W podręczniku adresowym z 1858 roku Geglenfelde to dobra szlacheckie i wieś ze 161 mieszkańcami. Właścicielem jest „Rittergutsbes. Rieck zu Lessen”. Tak w druku; najpewniej chodzi o Loosen, czyli Łożę, gdzie ten sam podręcznik wymienia Riecka jako właściciela. Ewangelików przypisano do Raciniewa, katolików i pocztę do Czarnego. [64](https://archive.org/details/WestPrussia-AddressBooks) [89](https://adamzorib.github.io/loza/)
+
+![Rieck w podręczniku z 1858 roku](assets/hb58.webp)
+
+Dwa pierwsze wiersze: dobra szlacheckie i wieś, 161 mieszkańców, właściciel. Trójkąt oznacza parafię ewangelicką, krzyż katolicką. [64](https://archive.org/details/WestPrussia-AddressBooks)
+
+Dziesięć lat później, w podręczniku statystycznym wydanym w 1868 roku, E. Jacobson połączył wieś i dobra rycerskie w wierszu nr 89. Spośród 47 budynków 19 służyło za mieszkania. Żyło w nich 170 osób, w tym 168 ewangelików i dwóch katolików. Związek szkolny mieścił się w Łoży. W rubryce powierzchni widzimy osobne zapisy dla wsi i majątku. Do majątku należało przeszło trzy razy więcej ziemi. [16](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
 
 ![Jeden wiersz na dwóch stronach](assets/jacobson.webp)
 
 Nazwa i parafie znajdują się na stronie 130. Na stronie 131 biegną dalej kolumny ze szkołą, powierzchnią, budynkami i ludnością. [16](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
 
-Zupełnie inną skalę pokazuje sierpniowe ogłoszenie z 1869 roku. Spadkobiercy Andreasa Rosta wystąpili o sprzedanie gospodarstwa wpisanego w księdze hipotecznej pod numerem 5. Opodatkowany grunt liczył 63 morgi i 90 prętów kwadratowych. Licytację wyznaczono w samej wsi na 22 września o drugiej po południu. Ogłoszenie zapowiada termin. Nazwiska nabywcy trzeba szukać w późniejszych dokumentach. [17](https://pbc.gda.pl/Content/75418/Nr_031_1.pdf#page=4)
+Zupełnie inną skalę pokazuje sierpniowe ogłoszenie z 1869 roku. Spadkobiercy Andreasa Rosta wystąpili o sprzedanie gospodarstwa chłopskiego wpisanego w księdze hipotecznej pod numerem 5. Opodatkowany grunt liczył 63 morgi i 90 prętów kwadratowych, a czysty dochód wyceniono na 36 talarów i 28 srebrnych groszy. Licytację wyznaczono w samej wsi na 22 września o drugiej po południu, ogłoszenie przybicia na 4 października. Nazwiska nabywcy trzeba szukać w późniejszych dokumentach. [17](https://pbc.gda.pl/Content/75418/Nr_031_1.pdf#page=4)
 
 ![Gospodarstwo po Andreasie Roście](assets/licytacja.webp)
 
@@ -157,17 +175,23 @@ W punkcie 112 pogrubiono termin spotkania i dzień ogłoszenia rozstrzygnięcia.
 
 ### Dlaczego akt z Wyczechów jest w księdze Łoży
 
-18 czerwca 1874 roku zorganizowano okręg urzędowy Loosen. Pierwszym naczelnikiem był Rieck, tutejszy właściciel ziemski. Jego nazwisko łączy historię władz okręgu z urzędem stanu cywilnego. W 1884 roku po jego śmierci na drugiego zastępcę urzędnika stanu cywilnego powołano Schmidta z Łoży. [18](https://www.territorial.de/pommern/schlocha/loosen.htm) [20](https://pbc.gda.pl/Content/76306/Nr_48.pdf#page=2)
+18 czerwca 1874 roku zorganizowano okręg urzędowy Loosen. Pierwszym naczelnikiem został na sześć lat Rieck, właściciel dóbr w Geglenfelde. W styczniu 1876 roku podpisał jako urzędnik stanu cywilnego pierwszy akt w księdze zgonów. Zmarła 86-letnia wdowa po pasterzu; zgon zgłosił jej syn, robotnik, który nie umiał pisać. W listopadzie 1884 roku, po śmierci Riecka, na drugiego zastępcę urzędnika powołano Schmidta, przełożonego obszaru dworskiego w Łoży. [18](https://www.territorial.de/pommern/schlocha/loosen.htm) [19](https://metryki.genealodzy.pl/id5347) [20](https://pbc.gda.pl/Content/76306/Nr_48.pdf#page=2)
 
 ![Geglenfelde nad aktem nr 1](assets/metryka.webp)
 
-W księdze zgonów USC Łoża z 1876 roku nagłówek pierwszego wpisu wskazuje Wyczechy. Miejsce sporządzenia aktu i nazwa urzędu mogą się różnić. [19](https://metryki.genealodzy.pl/id5347)
+W księdze zgonów USC Łoża z 1876 roku nagłówek pierwszego wpisu wskazuje Wyczechy. Akt podpisał Rieck jako urzędnik stanu cywilnego. [19](https://metryki.genealodzy.pl/id5347)
 
 ![Schmidt przejmuje obowiązki po Riecku](assets/rieck.webp)
 
 Obwieszczenie z 21 listopada 1884 roku pozwala połączyć nazwisko właściciela z funkcją urzędową. [20](https://pbc.gda.pl/Content/76306/Nr_48.pdf#page=2)
 
-Spis z grudnia 1885 roku pokazał, jak różniło się życie po obu stronach administracyjnej granicy. W gminie wiejskiej na 14 budynków mieszkalnych przypadały 82 osoby. W majątku w ośmiu takich budynkach spisano aż 152 osoby. Średnio na jeden budynek przypadało tu dziewiętnaście osób, we wsi niespełna sześć. W obrębie jednego domu mogło mieszkać kilka rodzin. [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+Księga adresowa z 1885 roku wymienia przy Geglenfelde Hermanna Riecka, a przy Łoży panią Charlotte Rieck. Kim był Hermann dla zmarłego rok wcześniej naczelnika, wykaz nie mówi. Mógł być spadkobiercą; księga mogła też powtarzać starsze dane. [65](https://archive.org/details/17524144128888bsb-11654085) [20](https://pbc.gda.pl/Content/76306/Nr_48.pdf#page=2)
+
+![Rieckowie w księdze adresowej z 1885 roku](assets/rieck85.webp)
+
+Wykaz właścicieli dóbr powiatu. W nawiasie poczta. Geglenfelde: Hermann Rieck, niżej Loosen: pani Charlotte Rieck. [65](https://archive.org/details/17524144128888bsb-11654085)
+
+Spis z grudnia 1885 roku pokazał, jak różniło się życie po obu stronach administracyjnej granicy. Gmina wiejska miała 183 hektary, majątek 490. W gminie na 14 budynków mieszkalnych przypadały 82 osoby, wszystkie wyznania ewangelickiego. W majątku w ośmiu takich budynkach spisano aż 152 osoby, w tym ośmioro katolików. Średnio na jeden budynek przypadało tu dziewiętnaście osób, we wsi niespełna sześć. W obrębie jednego domu mogło mieszkać kilka rodzin. [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 ## 1887–1916 · Kto mieszkał za szpalerem lip
 
@@ -179,13 +203,19 @@ Widok od strony ogrodu. Pod fotografią nadawca wykorzystał wolne miejsce na wi
 
 ### Przez wieś w sierpniu 1887 roku
 
-22 sierpnia botanik Robert Caspary wracał z Czarnego przez Nadziejewo, Wyczechy i hutę szkła w stronę Bińcza. W notatkach z drogi zapisał kolejność mijanych miejsc. Przy samej hucie przyciągnął jego uwagę dąb o obwodzie ponad sześciu metrów. Między Raciniewem a hutą zanotował rozchodnik. Dzięki tej wyprawie można dziś odtworzyć drogę łączącą wsie. [22](https://upload.wikimedia.org/wikipedia/commons/2/2e/Schriften_der_physikalisch-%C3%B6konomischen_Gesellschaft_zu_K%C3%B6nigsberg_in_Pr._Jg._29%2C_1888_%28IA_schriftenderphys29phys%29.pdf#page=103) [40](https://adamzorib.github.io/biernatka/)
+22 sierpnia botanik Robert Caspary wracał z Czarnego przez Nadziejewo, Wyczechy i hutę szkła w stronę Bińcza. W notatkach z drogi zapisał kolejność mijanych miejsc. Przy majątku z hutą przyciągnął jego uwagę dąb. W druku jego obwód podano jako „6113 m”, co jest oczywistym błędem zecera, zapewne zamiast 6,13 metra. Przy szosie zanotował rozchodnik. Dzięki tej wyprawie można dziś odtworzyć drogę łączącą wsie. [22](https://upload.wikimedia.org/wikipedia/commons/2/2e/Schriften_der_physikalisch-%C3%B6konomischen_Gesellschaft_zu_K%C3%B6nigsberg_in_Pr._Jg._29%2C_1888_%28IA_schriftenderphys29phys%29.pdf#page=103) [40](https://adamzorib.github.io/biernatka/)
 
 ![Z dziennika wyprawy botanicznej](assets/rosliny.webp)
 
 W opisie powrotu po słowie „Rückfahrt” pojawiają się kolejno Hansfelde, Geglenfelde, Glashütte i Bärenwalde. [22](https://upload.wikimedia.org/wikipedia/commons/2/2e/Schriften_der_physikalisch-%C3%B6konomischen_Gesellschaft_zu_K%C3%B6nigsberg_in_Pr._Jg._29%2C_1888_%28IA_schriftenderphys29phys%29.pdf#page=103)
 
-Ten sam rok pojawia się w historii rodziny Mackensenów. Wilhelm Renner opisał, jak ojciec przyszłego feldmarszałka Augusta po roku spędzonym w Szczecinku kupił majątek w Wyczechach. Nazywał się Rudolf August Christian Ludwig Mackensen. Po jego śmierci w maju 1890 roku najbliżsi odprowadzili go na miejscowy cmentarz. Zarządzaniem dobrami zajęła się wdowa Marie. [26](https://archive.org/details/bc.wbp.lodz.pl.Deutsche_Lodzer_Zeitung_1915_nr275a_48713/page/n4/mode/1up) [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article)
+Ten sam rok pojawia się w historii rodziny Mackensenów. Wilhelm Renner opisał w 1915 roku, jak ojciec przyszłego feldmarszałka Augusta, wcześniej dyrektor dóbr w Gramenz i od 1885 roku radca ekonomiczny, po roku spędzonym w Szczecinku kupił w 1887 roku jako siedemdziesięciolatek „okazałą posiadłość o powierzchni 2300 mórg”. Renner nie podaje jego imienia. Szkic z Brzeźna Szlacheckiego wymienia cztery: Rudolf August Christian Ludwig. Prasa nazywała go Ludwigiem. W maju 1890 roku szczecińska gazeta odnotowała zgon: „Herr Oekonomierath Ludwig Mackensen (Geglenfelde)”. [26](https://archive.org/details/bc.wbp.lodz.pl.Deutsche_Lodzer_Zeitung_1915_nr275a_48713/page/n4/mode/1up) [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [66](https://archive.org/details/jbc.bj.uj.edu.pl.0225_NDIGCZAS042923_110225372)
+
+![Zgon radcy Mackensena w szczecińskiej gazecie](assets/zgon90.webp)
+
+„Stettiner Zeitung” z 17 maja 1890 roku, wiadomości rodzinne z innych gazet. Imię Ludwig, tytuł radcy ekonomicznego i nazwa majątku w nawiasie. [66](https://archive.org/details/jbc.bj.uj.edu.pl.0225_NDIGCZAS042923_110225372)
+
+Dzień śmierci źródła podają rozbieżnie: Renner 1 maja, szkic rodzinny 11 maja 1890 roku. Notatki w szczecińskiej gazecie ukazały się 14 i 17 maja. Pochowano go, jak pisze Renner, pod dębami i jodłami na małym wiejskim cmentarzu. Zarząd dóbr objęła wdowa Marie. Od kogo i za ile Mackensen kupił majątek, nie udało się ustalić. Dwa lata przed kupnem księga adresowa wymieniała tu Hermanna Riecka. [26](https://archive.org/details/bc.wbp.lodz.pl.Deutsche_Lodzer_Zeitung_1915_nr275a_48713/page/n4/mode/1up) [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [66](https://archive.org/details/jbc.bj.uj.edu.pl.0225_NDIGCZAS042923_110225372) [65](https://archive.org/details/17524144128888bsb-11654085)
 
 ![Jak rodzina trafiła do Geglenfelde](assets/majatek.webp)
 
@@ -205,15 +235,15 @@ W końcowych kolumnach przy Wyczechach widnieje Loosen i dopisek „statt Hammer
 
 ### Wdowa Marie i zarządca Buchholz
 
-Kto był właścicielem pałacu? Część opracowań przypisuje Wyczechy Augustowi von Mackensenowi. Tymczasem w księdze adresowej z 1903 roku w kolumnie właściciela widnieje **Witwe Marie Mackensen**. W sąsiedniej kolumnie podano zarządcę, Buchholza. Marie występuje także w zestawieniu z 1906 roku. August był jej synem. [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/) [28](https://archive.org/details/WestPrussia-AddressBooks) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article)
+Kto był właścicielem pałacu? Część opracowań przypisuje Wyczechy Augustowi von Mackensenowi. Tymczasem w księdze adresowej z 1903 roku w kolumnie właściciela widnieje **Witwe Marie Mackensen**. W sąsiedniej kolumnie podano zarządcę, Buchholza. Marie występuje także w ogólnoniemieckiej księdze adresowej z 1906 roku: „Geglenfelde b. Hammerstein. Marie Mackensen.” W październiku 1911 roku toruńska gazeta odnotowała ukończenie przez nią 85 lat i dodała, że gospodaruje w Geglenfelde „z fachową pomocą”. August był jej synem. [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/) [28](https://archive.org/details/WestPrussia-AddressBooks) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [67](https://archive.org/details/Posen) [70](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_244_166400)
 
 ![Nazwisko właścicielki i stan inwentarza](assets/marie03.webp)
 
 W lewej części oryginalnej rozkładówki znalazły się hektary i zwierzęta. Prawa podaje nazwiska, odległość do Czarnego i urzędy. [28](https://archive.org/details/WestPrussia-AddressBooks)
 
-Z 490 hektarów aż 458 przypadało na grunty orne i ogrody. W stajniach i oborach wykazano 34 konie oraz 62 sztuki bydła, w tym 38 krów. Do tego dochodziło 106 świń. Największą liczbę wydrukowano w rubryce *Schafe*. W majątku trzymano **845 owiec**. [28](https://archive.org/details/WestPrussia-AddressBooks)
+Z 490 hektarów aż 458 przypadało na grunty orne i ogrody, 9 na łąki, 11 na las. Czysty dochód gruntowy wyceniono na 3449 marek. W stajniach i oborach wykazano 34 konie oraz 62 sztuki bydła, w tym 38 krów. Do tego dochodziło 106 świń. Największą liczbę wydrukowano w rubryce *Schafe*. W majątku trzymano **845 owiec**. [28](https://archive.org/details/WestPrussia-AddressBooks)
 
-Późniejsze dzieje rodziny prowadzą do młodszego brata Augusta, Viktora, i jego syna Gottfrieda. Tak przedstawia je szkic z Brzeźna Szlacheckiego. Pojedynczy rocznik księgi majątków pozwala ustalić własność w danym momencie. Do odtworzenia wszystkich zmian między zakupem a 1945 rokiem potrzeba jeszcze księgi gruntowej. [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [28](https://archive.org/details/WestPrussia-AddressBooks)
+Późniejsze dzieje rodziny prowadzą do młodszego brata Augusta, Viktora, i jego syna Gottfrieda. Tak przedstawia je szkic z Brzeźna Szlacheckiego. Atlas cmentarzy ewangelickich przytacza kolejne księgi adresowe: w 1909 i 1912 roku wdowa Marie, w 1922 roku Gottfried Mackensen, major w stanie spoczynku. Tych roczników sami nie widzieliśmy. Do odtworzenia wszystkich zmian między zakupem a 1945 rokiem potrzeba jeszcze księgi gruntowej. [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [28](https://archive.org/details/WestPrussia-AddressBooks)
 
 ### Kto mówił po polsku
 
@@ -223,15 +253,17 @@ W grudniu 1905 roku rachmistrzowie spisali 110 osób we wsi i 164 w majątku. W�
 
 Gmina wiejska ma numer 30, obszar dworski numer 106. Aby zobaczyć nagłówki językowe po prawej stronie, powiększ tabelę. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
 
-Pięć lat później w tych samych dwóch jednostkach było łącznie 238 osób. Ubyło siedmiu mieszkańców w części wiejskiej i dwudziestu dziewięciu w dworskiej. Spis z 1910 roku wszystkim przypisał niemiecki jako język ojczysty. Formularze nie pozwalają ustalić, co stało się z trzema osobami odnotowanymi poprzednio ani jakich języków używano w domu. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+Pięć lat później w tych samych dwóch jednostkach było łącznie 238 osób. Ubyło siedmiu mieszkańców w części wiejskiej i dwudziestu dziewięciu w dworskiej. Spis z 1910 roku wszystkim przypisał niemiecki jako język ojczysty. Ewangelików zaliczono do parafii w Raciniewie, katolików do Nadziejewa. Formularze nie pozwalają ustalić, co stało się z trzema osobami odnotowanymi poprzednio ani jakich języków używano w domu. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
 ![103 osoby we wsi, 135 w majątku](assets/spis10.webp)
 
 W obu wierszach suma mężczyzn i kobiet daje ogólną liczbę mieszkańców. Wśród nich było łącznie 225 ewangelików i 13 katolików. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
-W grudniu 1911 roku wydział prowincjonalny przyznał powiatowi człuchowskiemu 18 292 marki na przedłużenie szosy łączącej Gockowo, Wyczechy i Domisław. Nowy odcinek miał doprowadzić do Krzemieniewa. Ogłoszona przez toruński dziennik kwota była jednorazową dotacją. [31](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n6/mode/1up)
+W grudniu 1911 roku wydział prowincjonalny przyznał powiatowi człuchowskiemu 18 292 marki na przedłużenie szosy łączącej Gockowo, Wyczechy i Domisław. Nowy odcinek miał doprowadzić do Krzemieniewa. Ogłoszona przez toruński dziennik kwota była jednorazową dotacją. Słownik Meyera z 1912 roku podaje, że do najbliższej stacji kolejowej w Domisławiu było ze wsi 3,8 kilometra, a pocztę obsługiwała Łoża. [31](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n6/mode/1up) [68](https://www.meyersgaz.org/place/10549038)
 
 ### Ostatnie życzenie Marie
+
+Jesienią 1915 roku berliński tygodnik ilustrowany „Die Woche” wydrukował fotografię z podpisem: matka feldmarszałka wśród rannych z lazaretu w Czarnem przed swoim dworem w Geglenfelde. Zdjęcia nie przedrukowujemy, bo nie ustaliliśmy praw do niego. Renner pisał w tym samym roku o powitaniu syna na schodach domu. [71](https://archive.org/details/die-woche-17-155) [26](https://archive.org/details/bc.wbp.lodz.pl.Deutsche_Lodzer_Zeitung_1915_nr275a_48713/page/n4/mode/1up)
 
 7 maja 1916 roku, krótko przed szóstą rano, Marie Mackensen z domu Rink zmarła w Wyczechach w dziewięćdziesiątym roku życia. W zawiadomieniu podpisanym przez Augusta rodzina przekazała jej prośbę o cichy pogrzeb. Godziny uroczystości nie podano publicznie. [32](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_110_169745/page/n1/mode/1up)
 
@@ -239,7 +271,13 @@ W grudniu 1911 roku wydział prowincjonalny przyznał powiatowi człuchowskiemu 
 
 Toruńska gazeta z 11 maja przytoczyła rodzinne zawiadomienie. Nazwisko panieńskie matki i nazwa majątku mieszczą się w kilku wierszach. [32](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_110_169745/page/n1/mode/1up)
 
-Trzy dni później ta sama gazeta przyniosła korespondencję z Czarnego. Zmarła chciała, żeby w pożegnaniu mogli wziąć udział pracownicy dworu i mieszkańcy wsi. Trumnę ustawiono więc w parku, pośród wiosennej zieleni i kwiatów. Kondukt ruszył na mały cmentarz. W relacji zachował się szczegół, którego próżno szukać w rodzinnym zawiadomieniu. W drodze śpiewały dzieci ze wsi. [33](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_113_169748/page/n1/mode/1up)
+Poprzedni numer tej gazety przyniósł krótki życiorys w korespondencji z Czarnego. Zmarła była córką nadleśniczego Rinka. W 1848 roku wyszła za Ludwiga Mackensena, a po śmierci męża sama prowadziła majątek. Gazeta pomyliła przy tym rok jego śmierci, drukując 1870 zamiast 1890. [69](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_109_169744)
+
+![Życiorys w poprzednim numerze](assets/corka16.webp)
+
+„Die Presse” nr 109, korespondencja z 8 maja. W środku szpalty imię męża, kilka wierszy niżej błędny rok 1870. [69](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_109_169744)
+
+Trzy dni po zawiadomieniu ta sama gazeta przedrukowała relację z pogrzebu, oznaczoną skrótem innej gazety. Zmarła chciała, żeby w pożegnaniu mogli wziąć udział pracownicy dworu i mieszkańcy wsi. Trumnę ustawiono więc w parku, pośród wiosennej zieleni i kwiatów. Kondukt ruszył na mały cmentarz. W relacji zachował się szczegół, którego próżno szukać w rodzinnym zawiadomieniu. W drodze śpiewały dzieci ze wsi. [33](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_113_169748/page/n1/mode/1up)
 
 ![Z parku na wiejski cmentarz](assets/pogrzeb.webp)
 
@@ -247,7 +285,7 @@ Relacja z 11 maja ukazała się 14 maja 1916 roku. Pod koniec tekstu koresponden
 
 ## 1917–1945 · Wieś nad stawem
 
-Na brzegu stoi niewielki budynek. Za nim pola, na pierwszym planie ptactwo i ciemne odbicia drzew. Gdyby nie podpis pod fotografią, trudno byłoby rozpoznać w tym miejscu Wyczechy. [41](https://archive.org/details/rcin.org.pl.WA51_169630_PANBKS233-r1940_Gro-deutschland-in-_153506/page/n69/mode/1up)
+Na brzegu stoi długi, niski budynek pod strzechą. Za nim pola, na pierwszym planie ptactwo i ciemne odbicia drzew. Gdyby nie podpis pod fotografią, trudno byłoby rozpoznać w tym miejscu Wyczechy. [41](https://archive.org/details/rcin.org.pl.WA51_169630_PANBKS233-r1940_Gro-deutschland-in-_153506/page/n69/mode/1up)
 
 ![Wiejski staw w Geglenfelde](assets/staw.webp)
 
@@ -255,35 +293,45 @@ Ilustracja nr 6 na stronie 66 atlasu wydanego w Lipsku w 1940 roku. Rok druku je
 
 ### Dwie liczby dla jednego roku
 
-Pod datą 16 czerwca 1925 roku można spotkać dwie liczby mieszkańców. W regionalnej historii wsi i w zestawieniu Michaela Rademachera widnieje **178**. Kiedy jednak otworzymy urzędowy leksykon gmin na stronie 18, przy Geglenfelde znajdziemy **275**. Co więcej, wymieniono tam 53 gospodarstwa domowe i 27 zamieszkanych budynków. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [35](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [34](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
+Pod datą 16 czerwca 1925 roku można spotkać dwie liczby mieszkańców. W tekście na stronie gminy i w zestawieniu Michaela Rademachera widnieje **178**. Urzędowy leksykon gmin z 1930 roku ma przy Geglenfelde **275**. Tę liczbę powtarzają zestawienie AGoFF i szkic rodzinny, który rozbija ją na 258 ewangelików i 17 katolików. Samego leksykonu nie udało się otworzyć przy ponownym sprawdzaniu, dlatego przytaczane za nim 53 gospodarstwa domowe i 27 zamieszkanych budynków czekają na potwierdzenie. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [35](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [34](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [58](https://agoff.de/?p=94682) [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article)
 
-Klucz leży we wstępie do leksykonu. Ludzi policzono w roku 1925, a wyniki opracowano według granic obowiązujących 1 grudnia 1930 roku. W międzyczasie, 7 kwietnia 1927 roku, część gminy wiejskiej przyłączono do Nadziejewa. Z kolei **30 września 1928 roku** do gminy Wyczechy włączono obszar dworski o tej samej nazwie. [34](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [18](https://www.territorial.de/pommern/schlocha/loosen.htm)
+Sprawę rozstrzyga rocznik pruskiego urzędu statystycznego z 1927 roku. W wykazie obszarów dworskich powiatu pod numerem 18 stoi Geglenfelde: 489 hektarów 82 ary 50 metrów kwadratowych i **178** mieszkańców według spisu z 1925 roku. Liczba 178 dotyczy zatem samego majątku. Liczba 275 to gmina w granicach z 1 grudnia 1930 roku, czyli wieś razem z majątkiem, który włączono do niej **30 września 1928 roku**. [72](https://archive.org/details/zpsl-67) [34](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [18](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
-W tabeli ludności przyjmujemy liczbę 275 ze wskazaniem granic. Wartość 178 pozostawiamy obok, ponieważ jej podstawy terytorialnej nie udało się potwierdzić w przywołanych zestawieniach. Z samej różnicy 97 osób nie można wyliczać liczby mieszkańców majątku. [34](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [35](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+![Majątek w wykazie z 1927 roku](assets/majatek25.webp)
+
+Wiersz 18: powierzchnia według stanu z 1 kwietnia 1927 roku i ludność według spisu z 16 czerwca 1925 roku. Trzy wiersze wyżej Olszanowo, dwa niżej Gockowo. [72](https://archive.org/details/zpsl-67)
+
+Różnica, 97 osób, daje przybliżoną ludność samej wsi. Przybliżoną, bo 7 kwietnia 1927 roku z gminy wiejskiej odłączono do Nadziejewa skrawek o powierzchni 3,3421 hektara i nie wiemy, czy ktoś na nim mieszkał. [72](https://archive.org/details/zpsl-67) [18](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
 ### Kto miał pracować na roli
 
-W marcu 1929 roku berliński tygodnik „Ostland” przytoczył głos właściciela majątku podpisanego *Mackensen-Geglenfelde*. Opisywał wyjazdy pracowników rolnych na zachód. W powiecie człuchowskim część rodzin miała własnymi siłami uprawiać nawet dwieście mórg ziemi. W mniejszych gospodarstwach pracowano, według niego, po dwanaście do szesnastu godzin. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10.24926924/page/n14/mode/1up)
+W marcu 1929 roku berliński tygodnik „Ostland” przytoczył za gazetą „Der Gesellige” głos człowieka, którego redakcja przedstawiła jako właściciela dóbr rycerskich Mackensena z Geglenfelde. Opisywał wyjazdy robotników rolnych na zachód. W powiecie człuchowskim gospodarstwa do dwustu mórg były według niego zmuszone radzić sobie bez obcej pomocy, a w gospodarstwach poniżej stu hektarów pracowano po dwanaście do szesnastu godzin. Z jednej wsi na 1 kwietnia miało wyjechać dwanaście rodzin. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10.24926924/page/n14/mode/1up)
 
 ![Ziemianin zabiera głos w sporze o pracę](assets/migracje.webp)
 
-Autor opisuje sytuację w powiecie z perspektywy pracodawcy. Wspomina dwanaście rodzin opuszczających jedną wieś, ale nie podaje jej nazwy. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10.24926924/page/n14/mode/1up)
+Tekst jest przytoczeniem z innej gazety. Autor opisuje sytuację w powiecie z perspektywy pracodawcy. Wspomina dwanaście rodzin opuszczających jedną wieś, ale nie podaje jej nazwy. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10.24926924/page/n14/mode/1up)
 
-Pola wokół Wyczechów obsiewano żytem i owsem. Osobną gałęzią produkcji były ziemniaki przeznaczone do dalszego sadzenia. W gminnej historii zachowała się pamięć o odbiorcach sadzeniaków za granicą. Po latach rolnicza specjalizacja gospodarstwa pojawiła się nawet w książce telefonicznej. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [42](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
+Pola wokół Wyczechów obsiewano żytem i owsem. Osobną gałęzią produkcji były ziemniaki przeznaczone do dalszego sadzenia. Tekst na stronie gminy podaje, że tutejsze sadzeniaki były znane poza granicami kraju już w 1930 roku. Po latach rolnicza specjalizacja gospodarstwa pojawiła się nawet w książce telefonicznej. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [42](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
 
-### Po obu stronach arkusza
+### Wieś na mapie z 1935 roku
 
-Na dawnej mapie poszukaj najpierw Łoży, oznaczonej jako Loosen, i leżącego na południe od niej Raciniewa, czyli Ruthenberg. Na zachód prowadzą drogi ku Wyczechom. Pokazany tu wycinek kończy się przed samą wsią. Aby przejść dalej, warto sięgnąć również po sąsiedni arkusz Hammerstein. W interaktywnym schemacie poniżej można przełączać nazwy wszystkich siedmiu miejscowości. [38](https://www.deutschefotothek.de/documents/obj/71052489/df_dk_0010001_2368) [39](http://igrek.amzp.pl/details.php?id=7233) [37](https://igrek.amzp.pl/TK25_2367) [40](https://adamzorib.github.io/biernatka/)
+Wyczechy leżą w całości na arkuszu 2368 Ruthenberg. Na wydaniu z uzupełnieniami z 1935 roku napis „Gut”, majątek, stoi po zachodniej stronie zabudowy, a skrót „Denkm.”, pomnik, przy północnym skrzyżowaniu. Staw widać w południowo-wschodniej części wsi. Cmentarz zaznaczono około trzystu metrów dalej na południe, przy drodze do Raciniewa. Sąsiedni arkusz 2367 Hammerstein zaczyna się dopiero na zachód od wsi i obejmuje Czarne. [39](http://igrek.amzp.pl/details.php?id=7233) [38](https://www.deutschefotothek.de/documents/obj/71052489/df_dk_0010001_2368) [37](http://igrek.amzp.pl/TK25_2367)
+
+![Geglenfelde na arkuszu 2368](assets/wies35.webp)
+
+Majątek po zachodniej stronie, pomnik przy skrzyżowaniu na północy, staw w południowo-wschodniej części zabudowy, cmentarz z krzyżykami przy drodze na południe. [39](http://igrek.amzp.pl/details.php?id=7233)
+
+Drugi wycinek tego samego arkusza pokazuje Łożę, oznaczoną jako Loosen, i leżące na południe od niej Raciniewo, czyli Ruthenberg. Przy zachodnim krańcu Łoży mapa ma napis „Mackensenmühle”; o młynie pisze Kronika Łoży. W interaktywnym schemacie poniżej można przełączać nazwy wszystkich siedmiu miejscowości. [39](http://igrek.amzp.pl/details.php?id=7233) [89](https://adamzorib.github.io/loza/) [40](https://adamzorib.github.io/biernatka/)
 
 ![Po wschodniej stronie Wyczechów](assets/mapa.webp)
 
 Fragment arkusza 2368 z Łożą i Raciniewem pochodzi z materiału kartograficznego wykorzystanego w Kronice Biernatki. [39](http://igrek.amzp.pl/details.php?id=7233)
 
-Przez wiele lat dzieci chodziły do szkoły w Łoży. Według historii sołectwa własny budynek szkolny pojawił się w Wyczechach w okresie międzywojennym. Dla ostatnich lat przed wojną zestawienia podają 211 mieszkańców w 1933 roku i 179 w 1939 roku. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [35](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+Przez wiele lat dzieci chodziły do szkoły w Łoży. Opracowanie gminne podaje, że własną szkołę zbudowano w Wyczechach dopiero w latach międzywojennych. Roku nie znamy, ale można go zawęzić. Wsi nie ma ani w almanachu szkolnym z 1911 roku, ani w urzędowym wykazie szkół ludowych według stanu z 1 maja 1927 roku. Jeżeli szkoła powstała, to po tej dacie. Dla ostatnich lat przed wojną zestawienia podają 211 mieszkańców w 1933 roku i 179 w 1939 roku. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [73](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89) [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112) [35](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
 
 ### Jeńcy ze Stalagu II B
 
-Od października 1939 roku do pracy w majątku skierowano około stu jeńców wojennych ze Stalagu II B Hammerstein w Czarnem. Początkowo byli to Polacy, później pracowali tu także jeńcy innych narodowości. Opracowanie gminne datuje odzyskanie przez nich wolności na luty 1945 roku. [4](https://czarne.pl/solectwo-wyczechy-loza.html)
+Od października 1939 roku do pracy w majątku skierowano około stu jeńców wojennych ze Stalagu II B Hammerstein w Czarnem. Początkowo byli to Polacy, później pracowali tu także jeńcy innych narodowości. Opracowanie gminne, jedyne źródło tych wiadomości, datuje odzyskanie przez nich wolności na luty 1945 roku. Atlas cmentarzy ewangelickich podaje osobno, że pracowało tu 24 Polaków wywiezionych na roboty przymusowe. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html)
 
 W porównaniu ze skalą przedwojennej wsi była to duża grupa. Nie zachowała się w wykorzystanym opisie lista nazwisk, numer komanda ani wskazanie budynku, w którym jeńców zakwaterowano. Fotografia stawu również nie daje podstaw do rozpoznania miejsca ich pobytu. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [41](https://archive.org/details/rcin.org.pl.WA51_169630_PANBKS233-r1940_Gro-deutschland-in-_153506/page/n69/mode/1up) [35](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
 
@@ -291,7 +339,9 @@ W porównaniu ze skalą przedwojennej wsi była to duża grupa. Nie zachowała s
 
 W spisie z 1942 roku po imieniu „Elisab.” widnieje skrót „Saatgutw.”, związany z gospodarstwem nasiennym, oraz nazwa Geglenfelde. [42](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
 
-Książka telefoniczna pozwala dopisać do historii miejscowości imię Elisabeth Mackensen. Szkic rodzinny łączy ją z Elisabeth Bohnstedt, którą Gottfried poślubił w 1913 roku. Spis abonentów mówi, z kim można było się połączyć. Sam wpis nie rozstrzyga, do kogo formalnie należała wówczas ziemia. [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [42](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
+Książka telefoniczna pozwala dopisać do historii miejscowości imię Elisabeth Mackensen. Był to jedyny wpis z Geglenfelde w sieci Loosen, liczącej wtedy dziewiętnaście pozycji. Szkic rodzinny łączy ją z Elisabeth Bohnstedt, którą Gottfried poślubił w 1913 roku, i przytacza pogląd, że to ona do końca zarządzała majątkiem. Spis abonentów mówi, z kim można było się połączyć. Sam wpis nie rozstrzyga, do kogo formalnie należała wówczas ziemia. [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [42](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
+
+W lutym 1945 roku przez okolicę przeszedł front. Walki pod Olszanowem i Bińczem opisuje, ze źródłami, Kronika Bińcza. [88](https://adamzorib.github.io/bincze/)
 
 ## 1945–2026 · Z Adamowa do Wyczechów
 
@@ -301,50 +351,68 @@ Po wojnie gospodarstwa wokół Czarnego podlegały komendanturze w Wyczechach. W
 
 Koniec wojny oznaczał rozpad dawnej wspólnoty i napływ polskich rodzin. Powiatowe dokumenty dotyczące osadnictwa gromadził między innymi oddział Państwowego Urzędu Repatriacyjnego w Człuchowie. Dla samej wsi drugim miejscem poszukiwań są akta powojennej gminy Łoża, przechowywane w Słupsku. Dopiero zestawienie tych archiwaliów z relacjami rodzinnymi pozwoliłoby przypisać nazwiska pierwszych osadników konkretnym domom. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [43](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299) [44](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970)
 
-Po nazwie Geglenfelde przyszedł przejściowy **Adamów**. Gminna kronika datuje używanie nazwy Wyczechy na 1946 rok. Rozporządzenie dotyczące nazw miejscowości nosi datę 9 grudnia 1947 roku, a ukazało się w „Monitorze Polskim” 12 lutego 1948 roku. Pierwsza data pochodzi z historii lokalnej, dwie następne z urzędowej procedury ustalania nazwy. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [45](https://monitorpolski.gov.pl/M1948014005501.pdf#page=4)
+Po nazwie Geglenfelde miał przyjść przejściowy **Adamów**. Tak podaje opracowanie gminne; w urzędowych drukach z lat 1947–1948 tej nazwy nie znaleźliśmy. Pierwszą znaną nam urzędową publikacją nazwy Wyczechy jest „Szczeciński Dziennik Wojewódzki” z **28 kwietnia 1947 roku**. W ogłoszeniu z 6 marca, pod numerem 26 wykazu wsi powiatu człuchowskiego, stoi: Wyczechy, -chów, wyczeski, dawniej Geglenfelde. Rozporządzenie ministrów z 9 grudnia 1947 roku, ogłoszone w „Monitorze Polskim” 12 lutego 1948 roku, powtórzyło tę nazwę. Opracowanie gminne datuje jej używanie na 1946 rok. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [75](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [45](https://monitorpolski.gov.pl/M1948014005501.pdf#page=4)
+
+![Wyczechy w wykazie z 1947 roku](assets/nazwa47.webp)
+
+Pozycja 26: nazwa polska, dopełniacz z przymiotnikiem i dawna nazwa niemiecka. Niżej Nadziejewo, Jaromierz i Łoża, zapisana jeszcze jako Łojża. [75](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087)
 
 ![Pozycja dziesiąta w wojewódzkim wykazie](assets/gmina.webp)
 
-5 sierpnia 1948 roku w wykazie gminy Łoża z siedzibą w Biskupnicy zestawiono nazwy Wyczechy i Geglenfelde. Wiersz wyżej zaczyna się gromada Zalesie. [46](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
+5 sierpnia 1948 roku w wykazie gminy Łoża z siedzibą w Biskupnicy zestawiono nazwy Wyczechy i Geglenfelde. Wiersz wyżej stoi osiedle Gockowy, dawne Gotzkau. Gromada Wyczechy nie ma w wykazie miejscowości przynależnych. [46](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
 
 > **Do Wyczechów czy do Wyczech?**  
-> W lokalnych tekstach można spotkać obie formy. Urzędowy wykaz podaje końcówkę „-chów” i przymiotnik „wyczeski”. Stąd tytuł tej kroniki. Regionalna opowieść łączy polską nazwę z imieniem Woyczech z nadania z 1360 roku. Samo rozporządzenie tej etymologii nie objaśnia. [51](https://bg.pw.edu.pl/dane/dokumenty/spis_miejscowosci_polskich_2019.pdf#page=2308) [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [45](https://monitorpolski.gov.pl/M1948014005501.pdf#page=4)
+> W lokalnych tekstach można spotkać obie formy. Urzędowe wykazy podają końcówkę „-chów” i przymiotnik „wyczeski”, i to już od 1947 roku. Stąd tytuł tej kroniki. Regionalna opowieść łączy polską nazwę z imieniem Woyczech z przywileju z 1360 roku. Rozporządzenie tej etymologii nie objaśnia, a źródła sprzed 1945 roku polskiej nazwy wsi nie znają: Słownik geograficzny ma tylko hasło Geglenfelde. [51](https://bg.pw.edu.pl/dane/dokumenty/spis_miejscowosci_polskich_2019.pdf#page=2308) [75](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [45](https://monitorpolski.gov.pl/M1948014005501.pdf#page=4) [63](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/763)
 
 ### Kiedy w Wyczechach załatwiano sprawy sąsiadów
 
-W 1948 roku Wyczechy były jedną z gromad w gminie Łoża. Po reformie w 1954 roku w tej samej miejscowości mieściła się już Gromadzka Rada Narodowa. Podlegały jej również Nadziejewo, Raciniewo, Łoża i Zalesie. Nazwa „gromada” pozostała w obiegu, lecz zmieniły się zarówno jej granice, jak i zadania. [46](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18) [47](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=6)
+W 1948 roku Wyczechy były jedną z gromad w gminie Łoża. Uchwałą z 5 października 1954 roku Wojewódzka Rada Narodowa w Koszalinie utworzyła gromadę Wyczechy z siedzibą gromadzkiej rady narodowej w Wyczechach. Weszły do niej dotychczasowe gromady Wyczechy, Nadziejewo, Raciniewo, Łoża i Zalesie. Z końcem 1959 roku doszła Biernatka, przeniesiona z gromady Bińcze. Nazwa „gromada” pozostała w obiegu, lecz zmieniły się zarówno jej granice, jak i zadania. [46](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18) [76](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [77](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977) [47](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=6)
 
-Na początku 1972 roku działała już gromada Czarne utworzona z części dawnych gromad Sierpowo i Wyczechy. Zalesie, Gockowo i Gockówko znalazły się w gromadzie Rzeczenica. Kolejna reforma, od początku 1973 roku, przyniosła gminę Czarne. [47](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=6)
+![Gromada Wyczechy w uchwale z 5 października 1954 roku](assets/gromada54.webp)
+
+Punkt 3 wskazuje Wyczechy jako siedzibę rady i wylicza pięć dotychczasowych gromad gminy Łoża. [76](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+
+Uchwałami z 29 września 1971 roku zniesiono gromady Sierpowo i Wyczechy i utworzono z nich gromadę Czarne, a Gockowo, Gockówko i Zalesie przeniesiono do gromady Rzeczenica. Zmiany weszły w życie 31 grudnia 1971 roku. Rok później, uchwałą z 9 grudnia 1972 roku, powstała gmina Czarne z dziewięciu sołectw. Wyczechy są wśród nich, Łoży osobno nie ma. Statut z 21 listopada 2007 roku mówi wprost, że sołectwo obejmuje Wyczechy i Łożę. [78](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [79](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430) [47](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=6) [85](https://bip.czarne.pl/pobierz/8238)
+
+![Dziewięć sołectw gminy Czarne](assets/gmina72.webp)
+
+Uchwała z 9 grudnia 1972 roku. Wyczechy zamykają wyliczenie w punkcie 2. Łoży w nim nie ma. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
 ### Do szkoły „bonanzą”
 
 Po przejęciu gruntów od radzieckiej administracji wojskowej w Wyczechach urządzono ośrodek zarządzający okolicznymi majątkami państwowymi. W 1971 roku PGR użytkował tu 641 hektarów. Na rolników indywidualnych przypadało 17 hektarów. Z czasem tutejszy zakład stał się częścią Człuchowskiego Kombinatu Rolnego. W dawnym pałacu pracowali urzędnicy zakładu. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html)
 
-W aktach koszalińskiej delegatury Najwyższej Izby Kontroli z lat 1968–1969 miejscowa szkoła pojawia się obok szkół ze Szczecinka, Czarnego i Człuchowa. Kontrolerów interesowało wychowanie techniczne. To ważny ślad działalności szkoły jeszcze przed budową nowego obiektu z halą sportową w latach siedemdziesiątych. [49](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/14311644) [4](https://czarne.pl/solectwo-wyczechy-loza.html)
+Według opisu archiwalnego w aktach koszalińskiej delegatury Najwyższej Izby Kontroli z lat 1968–1969 miejscowa szkoła pojawia się obok szkół ze Szczecinka, Czarnego i Człuchowa. Kontrolerów interesowało wychowanie techniczne. To ślad działalności szkoły jeszcze przed budową nowego obiektu z halą sportową, którą opracowanie gminne umieszcza w latach siedemdziesiątych. Szkoła Podstawowa w Wyczechach działa do dziś. W 2017 roku z sześcioletniej stała się ośmioletnią. [49](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/14311644) [4](https://czarne.pl/solectwo-wyczechy-loza.html) [87](https://bip.czarne.pl/dokumenty/3814) [82](https://bip.czarne.pl/pobierz/13669)
 
 Dzieci z pobliskich wsi i osiedli przywoził zakładowy autokar. Bywało, że pod szkołę podjeżdżał pojazd nazywany przez mieszkańców **„bonanzą”**. Była to naczepa przystosowana do przewozu pasażerów. Poza godzinami lekcji zakładowy transport pozwalał rodzinom pojechać na zawody, imprezy kulturalne i wycieczki. [4](https://czarne.pl/solectwo-wyczechy-loza.html)
 
-Wokół zakładu powstało osiedle pracownicze, działała stołówka. Gospodarstwo pokazywano gościom z zagranicy i najwyższym władzom PRL. Gminna kronika wymienia wizyty Edwarda Gierka, Piotra Jaroszewicza, Józefa Pińkowskiego i Stanisława Gucwy. Po 1990 roku zakład przejęła Agencja Własności Rolnej Skarbu Państwa. [4](https://czarne.pl/solectwo-wyczechy-loza.html)
+Wokół zakładu powstało osiedle pracownicze, działała stołówka. Gospodarstwo pokazywano gościom z zagranicy i najwyższym władzom PRL. Opracowanie gminne wymienia wizyty Edwarda Gierka, Piotra Jaroszewicza, Józefa Pińkowskiego i Stanisława Gucwy. W innych źródłach nie udało się ich dotąd potwierdzić dla samych Wyczechów. Po 1990 roku zakład przejęła Agencja Własności Rolnej Skarbu Państwa. [4](https://czarne.pl/solectwo-wyczechy-loza.html)
+
+### Kościół w dawnym domu
+
+Wyczechy mają dziś kościół filialny pod wezwaniem Podwyższenia Krzyża Świętego. Należy do parafii Świętej Rodziny w Bińczu. Według strony parafii urządzono go w dawnym domu mieszkalnym: jedną część kupiono w 1975 roku, drugą w 1981. Pierwszą mszą była pasterka w 1982 roku. Prace przy dachu i wieży strona datuje na 2016 rok. [84](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze) [88](https://adamzorib.github.io/bincze/)
 
 ### Dwie daty początku stacji
 
-Historia sołectwa umieszcza powstanie placówki oceny odmian w latach siedemdziesiątych. Sama stacja w Karzniczce prowadzi swój kalendarz dokładniej. Wskazuje **1965 rok** jako początek stacji w Wyczechach, podlegającej wtedy Kisielicom. Rok 1975 wiąże ze zmianą organizacyjną i nadzorem z Białogardu. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [48](https://karzniczka.coboru.gov.pl/rys_hist)
+Historia sołectwa umieszcza powstanie placówki oceny odmian w latach siedemdziesiątych. Sama stacja w Karzniczce prowadzi swój kalendarz dokładniej. Wskazuje **1965 rok** jako początek stacji w Wyczechach, podlegającej wtedy Kisielicom. Kolejne zmiany organizacyjne datuje na lata 1975, 1982 i 1993. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [48](https://karzniczka.coboru.gov.pl/rys_hist)
 
-Od 2000 roku placówka podlega Karzniczce. W 2011 roku uzyskała formę Zakładu Doświadczalnego Oceny Odmian. Co się pod tą nazwą kryje, można było zobaczyć 31 maja 2025 roku podczas Dni Pola. Na poletkach ze zbożami ozimymi, rzepakiem i kukurydzą porównywano odmiany, nawożenie, ochronę roślin i techniki siewu. [48](https://karzniczka.coboru.gov.pl/rys_hist) [55](https://karzniczka.coboru.gov.pl/wydarzenia/2025/20250531)
+Od 2000 roku placówka podlega Karzniczce. W 2005 roku nosiła nazwę Punktu Doświadczalnego Oceny Odmian, a w 2011 roku uzyskała formę Zakładu Doświadczalnego Oceny Odmian. Co się pod tą nazwą kryje, można było zobaczyć 31 maja 2025 roku podczas Dni Pola. Na poletkach ze zbożami ozimymi, rzepakiem i kukurydzą porównywano odmiany, nawożenie, ochronę roślin i techniki siewu. [48](https://karzniczka.coboru.gov.pl/rys_hist) [55](https://karzniczka.coboru.gov.pl/wydarzenia/2025/20250531)
 
 ### Co zostało z parku i cmentarza
 
-Do pałacu prowadził szpaler buków i lip. Dalej rozciągały się sady i luźno zadrzewiona część parku. W lutym 1996 roku zespół objęto wpisem do rejestru zabytków. Według lokalnego szkicu rodzinnego pożar wybuchł 14 lutego 2007 roku. Dwa lata później na zdjęciu można jeszcze rozpoznać obramienia okien i część dachu. Gmina podaje, że po zniszczeniach pałac wykreślono z rejestru, a ochroną objęta pozostała część parku. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [50](https://commons.wikimedia.org/wiki/File:Rittergut_Geglenfelde.jpg)
+Do pałacu prowadził szpaler buków i lip. Dalej rozciągały się sady i luźno zadrzewiona część parku. Budowę pałacu jedno opracowanie datuje na koniec XIX wieku, drugie na początek XX. **13 lutego 1996 roku** zespół pałacowy z parkiem wpisano do rejestru zabytków, dziś pod numerem A-1581. Według szkicu rodzinnego pożar wybuchł 14 lutego 2007 roku. Baza dworów i pałaców podaje tylko rok i dodaje, że strażacy dogaszali budynek kilka dni. Dwa lata później na zdjęciu można jeszcze rozpoznać obramienia okien i część dachu. Tekst na stronie gminy mówi, że pałac po pożarze wyburzono. [81](https://bip.czarne.pl/pobierz/3140) [86](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-wyczechy) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [80](https://nid.pl/wp-content/uploads/2026/08/POM-rej_13.08.2026.pdf) [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [50](https://commons.wikimedia.org/wiki/File:Rittergut_Geglenfelde.jpg) [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html)
+
+Co do rejestru źródła się rozchodzą. Gminny program opieki nad zabytkami z 2015 roku podaje, że pałac wykreślono, a ochroną objęta pozostała część parku. Wykaz Narodowego Instytutu Dziedzictwa według stanu z 30 czerwca 2026 roku nadal wymienia w Wyczechach zespół pałacowy: pałac i park. [81](https://bip.czarne.pl/pobierz/3140) [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [80](https://nid.pl/wp-content/uploads/2026/08/POM-rej_13.08.2026.pdf)
 
 ![Pałac 2 sierpnia 2009 roku](assets/palac.webp)
 
 Fotografia użytkownika VManteuffel. Nad pustymi oknami widać pozostałości pokrycia dachowego. Wcześniejszy widok ogrodu zachował się na pocztówce. [50](https://commons.wikimedia.org/wiki/File:Rittergut_Geglenfelde.jpg)
 
-Przy drodze w kierunku Raciniewa, pośród pól, znajduje się dawny cmentarz ewangelicki. W karcie z 30 września 1992 roku odnotowano fundamenty kamiennego muru i sześć nagrobków. Najstarszy datowano na 1889 rok. Rosła tu lipa o obwodzie pnia 360 centymetrów. W opisie gminy mowa z kolei o około siedemdziesięciu mogiłach. Mogiła może być widoczna w terenie długo po zniszczeniu nagrobka. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html)
+Przy drodze w kierunku Raciniewa, pośród pól, znajduje się dawny cmentarz ewangelicki. W karcie z 30 września 1992 roku odnotowano fundamenty kamiennego muru i sześć nagrobków. Najstarszy datowano na 1889 rok. Rosła tu lipa o obwodzie pnia 360 centymetrów. Gminny program opieki nad zabytkami mówi z kolei o około siedemdziesięciu mogiłach. Mogiła może być widoczna w terenie długo po zniszczeniu nagrobka. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [81](https://bip.czarne.pl/pobierz/3140)
 
 ### Czy Wyczechy i Łoża miały się rozdzielić
 
-Jesienią 2024 roku mieszkańcy wspólnego sołectwa głosowali nad utworzeniem dwóch osobnych jednostek. W konsultacjach 29 października padły 42 głosy za podziałem i 36 przeciw. Według Weekend FM frekwencja wyniosła 13,5 procent. [52](https://bip.czarne.pl/dokumenty/7855) [54](https://weekendfm.pl/?n=120540&slug=wyczechy-i-oza-w-gminie-czarne-nadal-beda-tworzyc-jedno-soectwo-radni-nie-zgodzili-sie-na-podzia) [53](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5)
+Jesienią 2024 roku mieszkańcy wspólnego sołectwa wypowiadali się w konsultacjach o utworzeniu dwóch osobnych jednostek. Wniosek w tej sprawie złożono w lipcu. Konsultacje odbyły się 29 października. Według Weekend FM padły 42 głosy za podziałem i 36 przeciw, a frekwencja wyniosła 13,5 procent. Protokół sesji podaje liczby osobno dla każdej wsi: w Łoży głosowały 24 osoby z 72 uprawnionych, w Wyczechach 58 z 536. [52](https://bip.czarne.pl/dokumenty/7855) [53](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5) [54](https://weekendfm.pl/?n=120540&slug=wyczechy-i-oza-w-gminie-czarne-nadal-beda-tworzyc-jedno-soectwo-radni-nie-zgodzili-sie-na-podzia)
 
 13 czerwca 2025 roku na sesji Rady Miejskiej dyskutowano między innymi o tym, kiedy nowe sołectwa mogłyby skorzystać z funduszu sołeckiego. Dziesięcioro radnych sprzeciwiło się uchwale, dwoje wstrzymało się od głosu. Wyczechy i Łoża pozostały razem. [53](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5) [54](https://weekendfm.pl/?n=120540&slug=wyczechy-i-oza-w-gminie-czarne-nadal-beda-tworzyc-jedno-soectwo-radni-nie-zgodzili-sie-na-podzia)
 
@@ -354,29 +422,31 @@ Fragment strony 8 protokołu. Wynik dotyczy głosowania radnych w czerwcu 2025 r
 
 ### Ilu mieszkańców ma wieś
 
-Poniższe liczby obejmują osoby zameldowane na stałe i czasowo w samych Wyczechach. Od grudnia 2021 roku do września 2025 roku ich liczba spadła o 38. Ostatniego dnia września 2025 roku gmina wykazała w Łoży osobno 92 osoby. [56](https://bip.czarne.pl/pobierz/13271#page=11)
+Poniższe liczby obejmują osoby zameldowane na stałe i czasowo w samych Wyczechach. Od grudnia 2021 do grudnia 2025 roku ich liczba spadła o 46. Ostatniego dnia września 2025 roku gmina wykazała 655 osób w Wyczechach i osobno 92 w Łoży. Spis powszechny z 2011 roku, który liczy mieszkańców, a nie meldunki, wykazał w Wyczechach 791 osób. [56](https://bip.czarne.pl/pobierz/13271#page=11) [82](https://bip.czarne.pl/pobierz/13669) [83](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
 
-| XII 2021 | XII 2022 | XII 2023 | XII 2024 | IX 2025 |
+| XII 2021 | XII 2022 | XII 2023 | XII 2024 | XII 2025 |
 |---:|---:|---:|---:|---:|
-| 693 | 690 | 674 | 664 | 655 |
+| 693 | 690 | 674 | 664 | 647 |
 
-W planie funduszu sołeckiego z 15 września 2026 roku obie wsie widnieją już w jednym wierszu. Na wspólne zadania przewidziano 63 834,72 zł, w tym 10 000 zł na wyposażenie boiska w Wyczechach i 7 657,13 zł na plac zabaw w Łoży. Po dwóch latach dyskusji o podziale związek obu wsi widać nawet w tym, jak rozpisano wydatki dla dzieci. [57](https://czarne-bip2.alfatv.pl/dokumenty/8918)
+W planie funduszu sołeckiego na 2026 rok, w brzmieniu z zarządzenia z 15 września, obie wsie widnieją w jednym wierszu. Na wspólne zadania przewidziano 63 834,72 zł: 23 177,59 zł na remont drogi, 15 000 zł na płyty drogowe, 10 000 zł na doposażenie boiska, 5 000 zł na integrację mieszkańców, 3 000 zł na ławki i 7 657,13 zł na doposażenie placu zabaw w Łoży. Po dwóch latach dyskusji o podziale obie wsie nadal dzielą jeden budżet. [57](https://czarne-bip2.alfatv.pl/dokumenty/8918)
 
 ## Kalendarium
 
 Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
-**1360** — Nadanie pięćdziesięciu włók czterem rycerzom. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=55)
+**5 X 1360** — Przywilej wielkiego mistrza: wieś Geylenfelde, pięćdziesiąt włók, czterej odbiorcy. [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
-**1374** — Clawko występuje z nazwą Geylenfelde. [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=55)
+**28 X 1374** — Clawko von Geylenfelde świadkiem przywileju dla Nadziejewa. [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+**3 I 1390** — Clawke rozjemcą zakonu w sporze granicznym na Warmii. [62](https://archive.org/details/codexdiplomatic00ermlgoog)
 
 **1382–1405** — Sędzia, Marcin i bartnicy w opisie granicy. [3](https://zapiskihistoryczne.pl/files/issues/f2de2d610f5c6ddbed0be3d3c433cdf8_ZH_2018_83-2_06_Dlugokecki_Siminski_N.pdf#page=18)
 
-**1570** — Poborca wymienia ziemie Macieja a Walde i Jakuba Beckera. [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
+**1570** — Rejestr poborowy: wieś z kościołem, 24 łany, Maciej a Walde i Jakub Becker. [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
 
 **1653** — Według Bahra Wyczechy i Raciniewo należą do Łoży. [7](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=158)
 
-**1718** — Piotr Ewald kupuje majątek od siostry. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html)
+**1718** — Według opracowań Piotr Ewald kupuje majątek od siostry. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/)
 
 **1772–1773** — Dwie serie pruskich wykazów z nazwiskami mieszkańców. [10](https://www.odessa3.org/collections/land/wprussia/)
 
@@ -384,13 +454,15 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1789** — Goldbeck podaje jedenaście dymów. [12](https://archive.org/details/10000859bsb/page/n207/mode/1up)
 
-**1804** — Sprzedaż majątku Przytarskim. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html)
+**1804** — Według opracowań sprzedaż majątku Przytarskim. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/)
 
 **1821** — Początek regulacji między wsią a majątkiem. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html)
 
 **1835** — Słownik odnotowuje 14 domów i 129 mieszkańców. [13](https://sbc.org.pl/Content/657990/PDF/Ea62-1835-02-0001.pdf#page=154)
 
 **1847–1848** — Pożar i wezwanie dotyczące listu zastawnego. [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS018713_67332498/page/n3/mode/1up)
+
+**1858** — 161 mieszkańców, właścicielem Rieck. [64](https://archive.org/details/WestPrussia-AddressBooks)
 
 **1862** — Akta dotyczące opału dla mieszkańców wsi. [15](https://www.szukajwarchiwach.gov.pl/de/seria?_Seria_cur=1&_Seria_delta=200&_Seria_id_serii=486374&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
@@ -400,13 +472,15 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **18 VI 1874** — Utworzenie okręgu Loosen z naczelnikiem w Wyczechach. [18](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
-**1876** — Pierwszy akt w księdze zgonów USC Łoża sporządzono w Wyczechach. [19](https://metryki.genealodzy.pl/id5347)
+**1876** — Pierwszy akt w księdze zgonów USC Łoża sporządzono w Wyczechach. Podpisał go Rieck. [19](https://metryki.genealodzy.pl/id5347)
 
 **1884** — Schmidt obejmuje funkcję po Riecku. [20](https://pbc.gda.pl/Content/76306/Nr_48.pdf#page=2)
 
 **1885** — W gminie wiejskiej 82 osoby, w majątku 152. [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
-**1887** — Przyjazd Mackensenów i letnia wyprawa Caspary’ego. [26](https://archive.org/details/bc.wbp.lodz.pl.Deutsche_Lodzer_Zeitung_1915_nr275a_48713/page/n4/mode/1up) [22](https://upload.wikimedia.org/wikipedia/commons/2/2e/Schriften_der_physikalisch-%C3%B6konomischen_Gesellschaft_zu_K%C3%B6nigsberg_in_Pr._Jg._29%2C_1888_%28IA_schriftenderphys29phys%29.pdf#page=103)
+**1887** — Mackensen kupuje majątek. Latem przez wieś przejeżdża botanik Caspary. [26](https://archive.org/details/bc.wbp.lodz.pl.Deutsche_Lodzer_Zeitung_1915_nr275a_48713/page/n4/mode/1up) [22](https://upload.wikimedia.org/wikipedia/commons/2/2e/Schriften_der_physikalisch-%C3%B6konomischen_Gesellschaft_zu_K%C3%B6nigsberg_in_Pr._Jg._29%2C_1888_%28IA_schriftenderphys29phys%29.pdf#page=103)
+
+**V 1890** — Śmierć radcy Ludwiga Mackensena. [26](https://archive.org/details/bc.wbp.lodz.pl.Deutsche_Lodzer_Zeitung_1915_nr275a_48713/page/n4/mode/1up) [66](https://archive.org/details/jbc.bj.uj.edu.pl.0225_NDIGCZAS042923_110225372)
 
 **1897–1898** — Otwarcie punktu pocztowego, później zmiana rewiru doręczeń. [23](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_062_264064/page/n1/mode/1up) [24](https://pbc.gda.pl/Content/75781/Nr_18.pdf#page=3)
 
@@ -420,7 +494,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **7 V 1916** — Śmierć Marie Mackensen z domu Rink. [32](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_110_169745/page/n1/mode/1up)
 
-**16 VI 1925** — Spis opracowany później według granic z 1930 roku. [34](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
+**16 VI 1925** — Spis: 178 osób w majątku, 275 w gminie w granicach z 1930 roku. [72](https://archive.org/details/zpsl-67) [34](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
 
 **30 IX 1928** — Włączenie majątku do gminy wiejskiej. [18](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
@@ -434,9 +508,13 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **II 1945** — Uwolnienie jeńców według historii sołectwa. [4](https://czarne.pl/solectwo-wyczechy-loza.html)
 
-**1945–1948** — Po przejściowym Adamowie wchodzi do użycia nazwa Wyczechy. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [45](https://monitorpolski.gov.pl/M1948014005501.pdf#page=4)
+**28 IV 1947** — Nazwa Wyczechy w „Szczecińskim Dzienniku Wojewódzkim”. [75](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087)
 
-**1954** — Wyczechy siedzibą Gromadzkiej Rady Narodowej. [47](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=6)
+**12 II 1948** — Nazwa ogłoszona w „Monitorze Polskim”. [45](https://monitorpolski.gov.pl/M1948014005501.pdf#page=4)
+
+**5 X 1954** — Uchwała o gromadzie Wyczechy z siedzibą rady we wsi. [76](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+
+**31 XII 1959** — Biernatka przechodzi do gromady Wyczechy. [77](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977)
 
 **1965** — Powstanie stacji oceny odmian. [48](https://karzniczka.coboru.gov.pl/rys_hist)
 
@@ -444,23 +522,27 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1971** — 641 ha w PGR i 17 ha u rolników indywidualnych. [4](https://czarne.pl/solectwo-wyczechy-loza.html)
 
-**1972–1973** — Najpierw gromada Czarne, następnie gmina Czarne. [47](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=6)
+**31 XII 1971** — Koniec gromady Wyczechy, powstaje gromada Czarne. [78](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
+
+**9 XII 1972** — Uchwała o gminie Czarne. Wyczechy jednym z dziewięciu sołectw. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
+
+**1982** — Pierwsza msza w kościele urządzonym w dawnym domu. [84](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze)
 
 **1992** — Karta cmentarza wspomina sześć nagrobków i starą lipę. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html)
 
-**1996** — Wpis zespołu pałacowego do rejestru. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html)
+**13 II 1996** — Wpis zespołu pałacowego z parkiem do rejestru zabytków. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [80](https://nid.pl/wp-content/uploads/2026/08/POM-rej_13.08.2026.pdf)
 
-**2007** — Pożar pałacu. [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html)
+**2007** — Pożar pałacu. [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [86](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-wyczechy)
 
 **2011** — Stacja przekształcona w Zakład Doświadczalny Oceny Odmian. [48](https://karzniczka.coboru.gov.pl/rys_hist)
 
-**29 X 2024** — Konsultacje w sprawie granic sołectwa. [54](https://weekendfm.pl/?n=120540&slug=wyczechy-i-oza-w-gminie-czarne-nadal-beda-tworzyc-jedno-soectwo-radni-nie-zgodzili-sie-na-podzia)
+**29 X 2024** — Konsultacje w sprawie granic sołectwa. [53](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5) [54](https://weekendfm.pl/?n=120540&slug=wyczechy-i-oza-w-gminie-czarne-nadal-beda-tworzyc-jedno-soectwo-radni-nie-zgodzili-sie-na-podzia)
 
 **31 V 2025** — Dni Pola w zakładzie doświadczalnym. [55](https://karzniczka.coboru.gov.pl/wydarzenia/2025/20250531)
 
 **13 VI 2025** — Radni odrzucają podział sołectwa. [53](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5)
 
-**30 IX 2025** — 655 osób zameldowanych w Wyczechach. [56](https://bip.czarne.pl/pobierz/13271#page=11)
+**31 XII 2025** — 647 osób zameldowanych w Wyczechach. [82](https://bip.czarne.pl/pobierz/13669)
 
 **15 IX 2026** — Wspólny plan funduszu sołeckiego obu wsi. [57](https://czarne-bip2.alfatv.pl/dokumenty/8918)
 
@@ -473,15 +555,17 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 | Rok | Osoby | Kogo uwzględniono |
 |---|---|---|
 | 1835 | 129 | Wydanie słownika Müllera. [13](https://sbc.org.pl/Content/657990/PDF/Ea62-1835-02-0001.pdf#page=154) |
+| 1858 | 161 | Dobra i wieś razem. [64](https://archive.org/details/WestPrussia-AddressBooks) |
 | 1868 | 170 | Wieś i majątek we wspólnym wierszu. [16](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) |
 | 1885 | 234 | Wieś 82, majątek 152. [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
 | 1905 | 274 | Wieś 110, majątek 164. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
 | 1910 | 238 | Wieś 103, majątek 135. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
-| 1925 | 275 | Spis w granicach z 1 XII 1930. W innych zestawieniach 178 osób. [34](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [35](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1925 | 275 | Gmina w granicach z 1 XII 1930, czyli wieś i majątek. Sam majątek 178 osób. [34](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [72](https://archive.org/details/zpsl-67) |
 | 1933 | 211 | Gmina po połączeniu z majątkiem. [35](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [18](https://www.territorial.de/pommern/schlocha/loosen.htm) |
 | 1939 | 179 | Przedwojenna gmina. [35](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 2011 | 791 | Spis powszechny, mieszkańcy. [83](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx) |
 | 2021 | 693 | Zameldowani na koniec roku. [56](https://bip.czarne.pl/pobierz/13271#page=11) |
-| 2025 | 655 | Zameldowani 30 września. [56](https://bip.czarne.pl/pobierz/13271#page=11) |
+| 2025 | 647 | Zameldowani 31 grudnia. [82](https://bip.czarne.pl/pobierz/13669) |
 
 ### Pod jaką nazwą szukać?
 
@@ -489,14 +573,16 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 | Okres | Zapisy w źródłach |
 |---|---|
-| 1360 | Geylenfelde w opisie gminy. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) |
-| 1374 | Geylenfelde przy imieniu Clawko. [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=55) |
+| 1360 | Geylenfelde w przywileju. [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) |
+| 1374 | Geylenfelde przy imieniu Clawko. [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) |
+| 1390 | Geylenfeld i Geylenfelde w dokumencie warmińskim. [62](https://archive.org/details/codexdiplomatic00ermlgoog) |
 | 1382–1405 | Geilenfelt w wykazie świadków. [3](https://zapiskihistoryczne.pl/files/issues/f2de2d610f5c6ddbed0be3d3c433cdf8_ZH_2018_83-2_06_Dlugokecki_Siminski_N.pdf#page=18) |
-| 1570 | Geilenfelda w rejestrze, Gilgenfeld w herbarzu. [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253) [6](https://bc.radom.pl/Content/44457/53-2764.pdf#page=137) |
-| XVII w. | Gegenfeldt według gminnej historii wsi. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) |
+| 1570 | Geilenfelda w rejestrze. [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253) |
+| XVII w. | Gegenfeldt według tekstu na stronie gminy. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) |
+| XIX–XX w. | Gilgenfeld w Słowniku geograficznym i w herbarzu, obok urzędowego Geglenfelde. [63](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/763) [6](https://bc.radom.pl/Content/44457/53-2764.pdf#page=137) |
 | XVIII w. – 1945 | Geglenfelde, Kreis Schlochau. [12](https://archive.org/details/10000859bsb/page/n207/mode/1up) [28](https://archive.org/details/WestPrussia-AddressBooks) [42](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up) |
-| Po 1945 | Przejściowo Adamów. [4](https://czarne.pl/solectwo-wyczechy-loza.html) |
-| Od 1946 | Wyczechy według przekazu lokalnego. Publikacja urzędowa w 1948 roku. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [45](https://monitorpolski.gov.pl/M1948014005501.pdf#page=4) |
+| Po 1945 | Przejściowo Adamów według opracowania gminnego. W drukach urzędowych nazwy nie znaleziono. [4](https://czarne.pl/solectwo-wyczechy-loza.html) |
+| Od 1947 | Wyczechy w dzienniku wojewódzkim z 28 IV 1947 i w „Monitorze Polskim” z 12 II 1948. Opracowanie gminne podaje rok 1946. [75](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [45](https://monitorpolski.gov.pl/M1948014005501.pdf#page=4) [4](https://czarne.pl/solectwo-wyczechy-loza.html) |
 
 ### Osoby z kroniki
 
@@ -504,15 +590,15 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **Becker, Jakub** — Właściciel ośmiu łanów w 1570 roku.
 
-**Broniewska, Elżbieta** — W 1718 roku sprzedała majątek bratu.
+**Broniewska, Elżbieta** — Według opracowań w 1718 roku sprzedała majątek bratu.
 
 **Buchholz** — Zarządca majątku w 1903 roku.
 
 **Caspary, Robert** — Botanik, w sierpniu 1887 roku przejeżdżał przez wieś.
 
-**Clauco z Wyczechów** — Sędzia ziemski wymieniony w opisie granicy.
+**Clauco z Wyczechów** — Sędzia ziemski. Świadek w 1374 roku, rozjemca w 1390, wymieniony w opisie granicy.
 
-**Kayand i Woyczech von Pollnitz** — Dwaj z czterech odbiorców nadania z 1360 roku.
+**Kayand i Woyczech von Polnitz** — Dwaj z czterech odbiorców przywileju z 5 X 1360.
 
 **Mackensen, August von** — Syn Marie, podpisał zawiadomienie o śmierci matki.
 
@@ -520,23 +606,25 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **Mackensen, Gottfried** — Syn Viktora, mąż Elisabeth Bohnstedt.
 
-**Mackensen, Marie z domu Rink** — Właścicielka w księdze adresowej z 1903 roku.
+**Mackensen, Ludwig** — Radca ekonomiczny, kupił dobra w 1887 roku, zmarł w maju 1890.
 
-**Mackensen, Rudolf** — Według Rennera kupił dobra w 1887 roku.
+**Mackensen, Marie z domu Rink** — Właścicielka w księdze adresowej z 1903 roku.
 
 **Manteuffel, Franz von** — Ojciec miał Wyczechy i Łożę, syn o tym samym imieniu Olszanowo.
 
-**Manteuffel-Kiełpiński, Piotr Ewald** — Nabywca dóbr w 1718 roku.
+**Manteuffel-Kiełpiński, Piotr Ewald** — Według opracowań nabywca dóbr w 1718 roku.
 
 **Mertin z Wyczechów** — Występuje obok sędziego na liście świadków.
 
-**Mycolai i Claws** — Wymienieni przez Lorentza przy nadaniu z 1360 roku.
+**Mycolai i Claws** — Odbiorcy przywileju z 1360 roku. Claws dostał osobno osiem mórg łąki.
 
 **Patzwal, Peter** — Nazwisko zapisane w obu seriach wykazów.
 
-**Przytarscy** — Rodzina, która kupiła dobra w 1804 roku.
+**Przytarscy** — Według opracowań kupili dobra w 1804 roku.
 
-**Rieck** — Właściciel ziemski i pierwszy naczelnik okręgu Loosen.
+**Rieck** — Właściciel dóbr, pierwszy naczelnik okręgu Loosen i urzędnik stanu cywilnego. Zmarł przed listopadem 1884.
+
+**Rieck, Hermann** — W księdze adresowej z 1885 roku przy Geglenfelde.
 
 **Rost, Andreas** — Jego spadkobiercy wnieśli o licytację gospodarstwa.
 
@@ -546,7 +634,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **Toporski, von** — Zgłosił utratę listu zastawnego w pożarze.
 
-**Walde, Maciej a** — W 1570 roku miał dobra w trzech okolicznych wsiach.
+**Walde, Maciej a** — W 1570 roku płacił podatek od dwudziestu łanów. Herbarz wymienia go w trzech wsiach.
 
 ### Nazwiska z lat 1772–1773
 
@@ -568,19 +656,53 @@ Liczba obok nazwiska oznacza, ile razy indeks wymienia je pod Geglenfelde. Zacho
 
 ### Gdzie szukać metryk?
 
-W przypadku ewangelików zacznij od **Elsenau**, dzisiejszego Olszanowa. Sprawdź również Ruthenberg, czyli Raciniewo. W spisach cywilnych i kościelnych nazwy mogą się różnić. Almanach parafialny z 1913 roku wiąże Wyczechy właśnie z Raciniewem. [60](https://poewangelicku.pl/przewodnik/de/kirchspiele/olszanowo-elsenau.html) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [58](https://agoff.de/?p=94682)
+W przypadku ewangelików zacznij od **Elsenau**, dzisiejszego Olszanowa; tam przypisuje Geglenfelde zestawienie AGoFF. Sprawdź również Ruthenberg, czyli Raciniewo. Z Raciniewem wiążą wieś podręcznik z 1858 roku, spis z 1910 roku i almanach parafialny z 1913 roku, przytoczony w atlasie cmentarzy. Kościół w Raciniewie należał do parafii w Olszanowie, więc oba tropy prowadzą do tych samych ksiąg. Według opisu parafii księgi od 1691 roku były w 1908 roku na miejscu, a duplikaty z lat 1822–1874 w sądzie w Człuchowie. Gdzie są dziś, nie ustalono. [58](https://agoff.de/?p=94682) [64](https://archive.org/details/WestPrussia-AddressBooks) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [60](https://poewangelicku.pl/przewodnik/de/kirchspiele/olszanowo-elsenau.html) [90](https://adamzorib.github.io/raciniewo/)
 
-Dla katolików punktem wyjścia jest parafia **Hammerstein** w Czarnem. Warto szukać także pod nazwą Hansfelde. W Nadziejewie działał kościół filialny, do którego według schematyzmu z 1867 roku należeli tutejsi katolicy. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [58](https://agoff.de/?p=94682)
+Dla katolików punktem wyjścia jest parafia **Hammerstein** w Czarnem. Warto szukać także pod nazwą Hansfelde. W Nadziejewie działał kościół filialny, do którego według schematyzmu z 1867 roku należeli tutejsi katolicy. Tak samo przypisuje ich spis z 1910 roku. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [58](https://agoff.de/?p=94682) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
-Dla akt cywilnych użyj hasła **Standesamt Loosen**. Karta nr 354 w serwisie Westpreussen.de podaje roczniki i miejsca przechowywania. W Skanotece wybierz USC Łoża, zgony 1876, jednostkę 1876c i plik 001.jpg. W nagłówku aktu nr 1 zobaczysz Geglenfelde. [59](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354) [19](https://metryki.genealodzy.pl/id5347)
+Dla akt cywilnych użyj hasła **Standesamt Loosen**. Karta nr 354 w serwisie Westpreussen.de podaje roczniki i miejsca przechowywania: w Słupsku urodzenia 1903–1905, śluby 1939 oraz zgony 1876 i 1939, w urzędzie stanu cywilnego w Człuchowie urodzenia 1939, w Berlinie akta z lat 1940–1943. W Skanotece wybierz USC Łoża, zgony 1876, jednostkę 1876c i plik 001.jpg. W nagłówku aktu nr 1 zobaczysz Geglenfelde. [59](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354) [19](https://metryki.genealodzy.pl/id5347)
 
 Po wojnie pierwszych rodzin szukaj w dokumentach oddziału PUR w Człuchowie oraz gminy Łoża. Warto zanotować obie polskie nazwy wsi, Adamów i Wyczechy, oraz dawną nazwę gospodarstwa. Opis zespołu gminy obejmuje lata 1946–1954. [43](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299) [44](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970) [4](https://czarne.pl/solectwo-wyczechy-loza.html)
+
+### Tropy do sprawdzenia
+
+Tych rzeczy nie udało się ustalić albo znamy je tylko z drugiej ręki. Każda wymaga wizyty w archiwum lub bibliotece.
+
+1. Księga gruntowa i akta sprzedaży. Daty 1718 i 1804 znamy tylko z opracowań. Nie wiadomo, czy nabywca z 1804 roku nazywał się Przytarski, czy Przywidzki, ani od kogo i za ile majątek kupił około 1887 roku Ludwig Mackensen. [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/) [11](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) [65](https://archive.org/details/17524144128888bsb-11654085)
+
+2. Leksykon gmin z 1930 roku. Liczby 53 gospodarstw i 27 budynków czekają na ponowny odczyt z oryginału; biblioteka cyfrowa wymaga zwykłej przeglądarki. [34](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
+
+3. Adamów. Nazwa znana z opracowania gminnego, opartego na książce Gasztolda i Zybajłów z 2001 roku. W drukach urzędowych jej nie ma. Szukać w aktach PUR i gminy Łoża. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [43](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299) [44](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970)
+
+4. Szkoła. Rok budowy pierwszej szkoły przypada po 1 maja 1927 roku; dokładnej daty brak. Brak też roku budowy powojennej szkoły z halą. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112) [4](https://czarne.pl/solectwo-wyczechy-loza.html) [49](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/14311644)
+
+5. Zbór luterański. Słownik geograficzny odsyła do książki ks. Fankidejskiego o utraconych kościołach, s. 335. Bahr powołuje wizytację z 1653 roku w „Fontes”, z. 11–15, s. 84. Żadnej z tych pozycji nie otwarto. [63](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/763) [7](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=158)
+
+6. Clawko. Lata 1360–1409 wydawcy opisu granicy podają za Klemensem Bruskim, s. 259–260. Nadanie Klausfelde z 1382 roku znamy ze streszczenia Lorentza, który wskazuje edycję Panskego, s. 149 i następną. [3](https://zapiskihistoryczne.pl/files/issues/f2de2d610f5c6ddbed0be3d3c433cdf8_ZH_2018_83-2_06_Dlugokecki_Siminski_N.pdf#page=18) [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=55)
+
+7. Sześć teczek z lat 1862–1913 o drewnie, pastwiskach i świadczeniach, sygn. 55/907/0 nr 12460–12465. Znamy tylko tytuły. [15](https://www.szukajwarchiwach.gov.pl/de/seria?_Seria_cur=1&_Seria_delta=200&_Seria_id_serii=486374&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+8. Pożar pałacu i rozbiórka. Dzień pożaru podaje jedno opracowanie, daty rozbiórki nie podaje żadne. Karty Narodowego Instytutu Dziedzictwa były w grudniu 2026 roku niedostępne w sieci. [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [86](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-wyczechy) [80](https://nid.pl/wp-content/uploads/2026/08/POM-rej_13.08.2026.pdf)
+
+9. Jeńcy. Liczbę około stu, narodowości i datę uwolnienia znamy tylko z opracowania gminnego. Brak numeru komanda i miejsca zakwaterowania. [4](https://czarne.pl/solectwo-wyczechy-loza.html)
+
+10. Wizyty władz. Młodzieżowa gazeta „Świat Młodych” z 25 lipca 1978 roku pisze o pobycie Edwarda Gierka i Piotra Jaroszewicza w Człuchowskim Kombinacie Rolnym, bez nazwy Wyczechy. Sprawdzić „Głos Pomorza”. Pozostałych dwóch wizyt nie potwierdzono. [4](https://czarne.pl/solectwo-wyczechy-loza.html)
+
+11. Dopisek na pocztówce. Pod fotografią widać odręczne nazwiska, których nie udało się pewnie odczytać. Potrzebny skan w wysokiej rozdzielczości. [25](https://commons.wikimedia.org/wiki/File:Obrazzwyczechff.jpg)
+
+12. Fotografia z 1915 roku w „Die Woche”, podpisana „Phot. Streich”. Prawa do niej nie są ustalone, dlatego jej nie pokazujemy. [71](https://archive.org/details/die-woche-17-155)
+
+13. Księgi adresowe dóbr z lat 1891, 1909, 1912 i 1922 znamy tylko z atlasu cmentarzy. Atlas podaje za nimi właściciela „Louis Mackensen” w 1891 roku i zarządców Buchholza i Viehstaedta. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html)
+
+14. Spis z 2021 roku. W serwisach statystycznych krąży liczba 691 mieszkańców; nie udało się jej potwierdzić w Banku Danych Lokalnych. [83](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
+
+15. Ewidencja parku w Łoży z 1979 roku twierdzi bez wskazania źródeł, że do 1648 roku Łoża była połączona z Wyczechami, a w 1700 roku obie wsie miał Joachim Gottfried von Puttkammer. [89](https://adamzorib.github.io/loza/)
 
 ## Mapa okolicy
 
 ### Wyczechy (Geglenfelde)
 
-Na dawnej pocztówce za trawnikiem widać pałac. Cmentarz ewangelicki leżał przy drodze na południe, ku Raciniewu. [25](https://commons.wikimedia.org/wiki/File:Obrazzwyczechff.jpg) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html)
+Na dawnej pocztówce za trawnikiem widać pałac. Mapa z 1935 roku pokazuje majątek po zachodniej stronie wsi, a cmentarz ewangelicki przy drodze na południe, ku Raciniewu. [25](https://commons.wikimedia.org/wiki/File:Obrazzwyczechff.jpg) [39](http://igrek.amzp.pl/details.php?id=7233) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html)
 
 ### Biernatka (Bärenhütte)
 
@@ -596,7 +718,7 @@ Cel powrotnej drogi botanika w sierpniu 1887 roku. Niemiecką nazwę wsi można 
 
 ### Raciniewo (Ruthenberg)
 
-W słowniku z 1835 roku przy Wyczechach właśnie tu wskazano parafię. W 1954 roku Raciniewo znalazło się w gromadzie Wyczechy. [13](https://sbc.org.pl/Content/657990/PDF/Ea62-1835-02-0001.pdf#page=154) [47](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=6)
+W słowniku z 1835 roku przy Wyczechach właśnie tu wskazano parafię. W 1954 roku Raciniewo znalazło się w gromadzie Wyczechy. [13](https://sbc.org.pl/Content/657990/PDF/Ea62-1835-02-0001.pdf#page=154) [76](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
 ### Domisław (Domslaff)
 
@@ -608,198 +730,288 @@ Tutaj gospodarował młodszy Franz von Manteuffel. W wykazie z 1789 roku Goldbec
 
 ## Geglenfelde im Kreis Schlochau
 
-Wyczechy, das frühere Geglenfelde im Kreis Schlochau, gehört heute zur Gemeinde Czarne in der Woiwodschaft Pommern. 1360 erhielten vier Männer das Gut zu kulmischem Recht. Eine zwischen 1382 und 1405 entstandene Grenzbeschreibung nennt Clauco, Mertin und die Zeidler aus Geilenfelt. [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=55) [3](https://zapiskihistoryczne.pl/files/issues/f2de2d610f5c6ddbed0be3d3c433cdf8_ZH_2018_83-2_06_Dlugokecki_Siminski_N.pdf#page=18)
+Wyczechy, das frühere Geglenfelde im Kreis Schlochau, gehört heute zur Gemeinde Czarne in der Woiwodschaft Pommern. Am 5. Oktober 1360 verlieh Hochmeister Winrich von Kniprode in Marienburg das Dorf Geylenfelde mit fünfzig Hufen zu kulmischem Recht an Kayand und Woyczech von Polnitz, Mycolai und Clawse. Clawko von Geylenfelde ist 1374 Zeuge der Handfeste für Hansfelde und 1390 Schiedsmann des Ordens im Ermland. Eine zwischen 1382 und 1405 entstandene Grenzbeschreibung nennt Clauco, Mertin und die Zeidler aus Geilenfelt. [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [62](https://archive.org/details/codexdiplomatic00ermlgoog) [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=55) [3](https://zapiskihistoryczne.pl/files/issues/f2de2d610f5c6ddbed0be3d3c433cdf8_ZH_2018_83-2_06_Dlugokecki_Siminski_N.pdf#page=18)
 
 Das Vasallenverzeichnis von 1774–1776 führt Franz von Manteuffel als Besitzer von Loosen und Geglenfelde. Er wohnte bei seiner Tochter in Schlochau. Goldbeck verzeichnete 1789 elf Feuerstellen. [11](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) [12](https://archive.org/details/10000859bsb/page/n207/mode/1up)
 
-1903 gehörte das 490 Hektar große Rittergut der Witwe Marie Mackensen. Bei der Volkszählung von 1910 lebten 103 Menschen in der Landgemeinde und 135 im Gutsbezirk. Am 30. September 1928 wurde der Gutsbezirk in die Landgemeinde eingegliedert. Für Familienforscher sind das Standesamt Loosen sowie die Kirchenbücher von Elsenau, Ruthenberg und Hammerstein wichtig. [28](https://archive.org/details/WestPrussia-AddressBooks) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [18](https://www.territorial.de/pommern/schlocha/loosen.htm) [59](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html)
+1858 und 1885 erscheint die Familie Rieck als Besitzer. 1887 kaufte Ökonomierat Ludwig Mackensen, der Vater des späteren Generalfeldmarschalls, das Gut; er starb im Mai 1890. 1903 gehörte das 490 Hektar große Rittergut der Witwe Marie Mackensen. Bei der Volkszählung von 1910 lebten 103 Menschen in der Landgemeinde und 135 im Gutsbezirk, 1925 im Gutsbezirk 178. Am 30. September 1928 wurde der Gutsbezirk in die Landgemeinde eingegliedert. Für Familienforscher sind das Standesamt Loosen, die evangelischen Kirchenbücher von Elsenau mit Ruthenberg und die katholischen von Hammerstein mit der Filiale Hansfelde wichtig. [64](https://archive.org/details/WestPrussia-AddressBooks) [65](https://archive.org/details/17524144128888bsb-11654085) [26](https://archive.org/details/bc.wbp.lodz.pl.Deutsche_Lodzer_Zeitung_1915_nr275a_48713/page/n4/mode/1up) [66](https://archive.org/details/jbc.bj.uj.edu.pl.0225_NDIGCZAS042923_110225372) [28](https://archive.org/details/WestPrussia-AddressBooks) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [72](https://archive.org/details/zpsl-67) [18](https://www.territorial.de/pommern/schlocha/loosen.htm) [59](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html)
 
-Seit Oktober 1939 mussten Kriegsgefangene aus dem Stalag II B Hammerstein auf dem Gut arbeiten. Nach Kriegsende trug das Dorf zunächst den Namen Adamów. Der Name Wyczechy wurde 1948 amtlich veröffentlicht. Später prägten der staatliche Landwirtschaftsbetrieb und die 1965 gegründete Sortenprüfstation das Dorf. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [45](https://monitorpolski.gov.pl/M1948014005501.pdf#page=4) [48](https://karzniczka.coboru.gov.pl/rys_hist)
+Seit Oktober 1939 mussten Kriegsgefangene aus dem Stalag II B Hammerstein auf dem Gut arbeiten. Nach Kriegsende soll das Dorf zunächst Adamów geheißen haben; in amtlichen Drucken ist dieser Name nicht belegt. Der Name Wyczechy wurde am 28. April 1947 im Stettiner Woiwodschaftsamtsblatt und 1948 im Monitor Polski veröffentlicht. Später prägten der staatliche Landwirtschaftsbetrieb und die 1965 gegründete Sortenprüfstation das Dorf. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [75](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [45](https://monitorpolski.gov.pl/M1948014005501.pdf#page=4) [48](https://karzniczka.coboru.gov.pl/rys_hist)
 
 ## Źródła i opracowania
 
-Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznaczonych „Akta” znamy ich opisy katalogowe. Treści teczek wymagają jeszcze sprawdzenia w archiwach.
+Daty publikacji odróżniamy od dat opisanych wydarzeń. Przy jednostkach oznaczonych „Akta” znamy ich opisy katalogowe. Treści teczek wymagają jeszcze sprawdzenia w archiwach. W wydaniu drugim każdą pozycję otwarto ponownie i porównano z tekstem kroniki. Pod opisem podajemy, czy odczytano obraz strony, czy tekst serwisu. Sześciu pozycji nie udało się otworzyć i te oznaczono osobno. Pozycje od 61 doszły w wydaniu drugim.
 
 1. [Urząd Miasta i Gminy Czarne, Galeria sołectwa Wyczechy–Łoża](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) · PL  
-   Rozwinięty opis wsi. Stanowiska archeologiczne, nadanie z 1360 r., zmiany własności, młyn i park. Zawiera również lokalne hipotezy o pochodzeniu nazwy.
+   Rozwinięty opis wsi na stronie urzędu. To przedruk wpisu grupy „Człuchowska Grupa Eksploracyjna II”, opartego na zestawieniu AGoFF, a nie opracowanie urzędu. Nadanie z 1360 r., zmiany własności, młyn, park, lokalne hipotezy o pochodzeniu nazwy. — Sprawdzono w tekście strony · XII 2026
 
 2. [Friedrich Lorentz, Die Bevölkerung der Kaschubei zur Ordenszeit](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=55) · DE  
-   Zeitschrift des Westpreußischen Geschichtsvereins, z. 66, 1926, s. 53. Omówienie nadania z 1360 r. i wzmianki z 1374 r. z odesłaniem do edycji Panskego, s. 90–91, 117.
+   Zeitschrift des Westpreußischen Geschichtsvereins, z. 66, 1926, s. 53. Omówienie nadania z 1360 r. i wzmianki z 1374 r. z odesłaniem do edycji Panskego, s. 90–91, 117. S. 54: Klausfelde nadane w 1382 r. Clausowi von Geglenfelde. S. 57: Geglenfelde wśród pięciu dóbr „w rękach słowiańskich”. O 50 włókach i służbie Lorentz nie pisze. — Sprawdzono na obrazie strony · XII 2026
 
 3. [Wiesław Długokęcki i Rafał Simiński, Opisy granicy państwa zakonu krzyżackiego w Prusach z Księstwem Słupskim z XIV i XV wieku](https://zapiskihistoryczne.pl/files/issues/f2de2d610f5c6ddbed0be3d3c433cdf8_ZH_2018_83-2_06_Dlugokecki_Siminski_N.pdf#page=18) · PL  
-   Zapiski Historyczne 83 (2018), z. 2, dokument 4, s. 186–187, przyp. 11, 12, 24 i 27. Datowanie na s. 174–175. DOI 10.15762/ZH.2018.27. Dwa wycinki tekstu źródłowego.
+   Zapiski Historyczne 83 (2018), z. 2, dokument 4, s. 186–187, przyp. 11, 12, 24 i 27. Datowanie na s. 174–175. DOI 10.15762/ZH.2018.27. Dwa wycinki tekstu źródłowego. Przyp. 11: Klauco z Wyczechów, sędzia ziemski, w źródłach 1360–1409, za K. Bruskim. — Sprawdzono na obrazie strony · XII 2026
 
 4. [Urząd Miasta i Gminy Czarne, Sołectwo Wyczechy–Łoża](https://czarne.pl/solectwo-wyczechy-loza.html) · PL  
-   Według książki T. Gasztolda, W. i M. Zybajłów, Miasto i gmina Czarne. Zarys dziejów, 2001. Szkoła, wojna, osadnictwo, gospodarstwo państwowe. Wątpliwości co do dat zaznaczono w tekście.
+   Według książki T. Gasztolda, W. i M. Zybajłów, Miasto i gmina Czarne. Zarys dziejów, 2001. Szkoła, wojna, osadnictwo, gospodarstwo państwowe. Wątpliwości co do dat zaznaczono w tekście. — Sprawdzono w tekście strony · XII 2026
 
 5. [Ignacy T. Baranowski (wyd.), Prusy Królewskie, cz. I](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253) · PL  
-   Źródła Dziejowe, t. XXIII, Warszawa 1911, s. 233–234. Rejestr poborowy z 1570 r., wpisy Geilenfelda i Goczkowa. Tekst łaciński. Jagiellońska Biblioteka Cyfrowa.
+   Źródła Dziejowe, t. XXIII, Warszawa 1911, s. 233–234. Rejestr poborowy z 1570 r., wpisy Geilenfelda i Goczkowa. Tekst łaciński. Forma „Gilgenfeld” w przypisie pochodzi od wydawcy. Jagiellońska Biblioteka Cyfrowa. — Sprawdzono na obrazie strony · XII 2026
 
 6. [Adam Boniecki, Artur Reiski, Herbarz polski](https://bc.radom.pl/Content/44457/53-2764.pdf#page=137) · PL  
-   T. XV, Warszawa 1912, s. 129, hasło Luzińscy von Walde. Maciej a Walde w trzech wsiach powiatu człuchowskiego.
+   T. XV, Warszawa 1912, s. 129, hasło Luzińscy von Walde. Maciej a Walde w trzech wsiach powiatu człuchowskiego. — Sprawdzono na obrazie strony · XII 2026
 
 7. [Ernst Bahr, Die Verwaltungsgebiete Königlich-Preußens 1454–1772](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=158) · DE  
-   Zeitschrift des Westpreußischen Geschichtsvereins, z. 74, 1938, s. 101 i 158. Wykaz z 1682 r. i przynależność do Łoży. Zob. zastrzeżenie dotyczące 1570 r.
+   Zeitschrift des Westpreußischen Geschichtsvereins, z. 74, 1938, s. 101 i 158. S. 101: Geglenfelde wśród wsi szlacheckich rejestru z 1682 r. S. 158: przynależność do Łoży w 1570 i 1653 r., z powołaniem strony rejestru, na której wpisu Wyczechów nie ma. — Sprawdzono na obrazie strony · XII 2026
 
 8. [Łukasz Sikorra, Geglenfelde (Wyczechy) – evangelischer Friedhof](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) · DE  
-   Dzieje kościoła według A. Klempa, s. 219, karty cmentarza z 1992 r. i wykazów dóbr. Informacje o cmentarzu odnoszą się do daty sporządzenia karty.
+   Dzieje kościoła według A. Klempa, s. 219, karty cmentarza z 1992 r. i wykazów dóbr. Informacje o cmentarzu odnoszą się do daty sporządzenia karty. Tam też almanach parafialny z 1913 r., księgi adresowe dóbr z lat 1891–1922 i wiadomość o robotnikach przymusowych. — Sprawdzono w tekście strony · XII 2026
 
 9. [Zamki, pałace, dworki, Wyczechy /Geglenfelde/](https://zamkilubuskie.pl/wyczechy-geglenfelde/) · PL  
-   Daty 1718 i 1804. Twierdzenie o własności feldmarszałka wymaga konfrontacji z księgami majątkowymi.
+   Daty 1718 i 1804, bez wskazania źródeł. Twierdzeniu o własności feldmarszałka przeczą księgi adresowe. — Sprawdzono w tekście strony · XII 2026
 
 10. [Reuben Drefs, West Prussian Land Register 1772/73](https://www.odessa3.org/collections/land/wprussia/) · DE  
-   Anglojęzyczny indeks niemieckich wykazów dostępny w serwisie Odessa. Geglenfelde, Hammerstein, Schlochau, 18113044, poz. 8. Film 6039, s. 118 i film 6041, s. 33. Wpisy zebrano z indeksu alfabetycznego.
+   Anglojęzyczny indeks niemieckich wykazów dostępny w serwisie Odessa. Geglenfelde, Hammerstein, Schlochau, 18113044, poz. 8. Film 6039, s. 118 i film 6041, s. 33. Wpisy zebrano z indeksu alfabetycznego. — Sprawdzono w tekście strony · XII 2026
 
 11. [Max Bär, Der Adel und der adlige Grundbesitz in Polnisch-Preussen](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) · DE  
-   Lipsk 1911, s. 22, poz. 555–556. Wykaz z lat 1774–1776. Martin-Opitz-Bibliothek, obraz 33.
+   Lipsk 1911, s. 22, poz. 555–556. Wykaz z lat 1774–1776. Martin-Opitz-Bibliothek, obraz 33. Nr 1273 Elsenau na s. 111. Wypisu hipotecznego dla Loosen i Geglenfelde w tomie nie ma. — Sprawdzono na obrazie strony · XII 2026
 
 12. [Johann Friedrich Goldbeck, Volständige Topographie des Königreichs Preussen](https://archive.org/details/10000859bsb/page/n207/mode/1up) · DE  
-   Cz. II, 1789, wykaz miejscowości, s. 58, wiersz Geglenfelde. Zestawiono nagłówek i wiersz z tej samej strony.
+   Cz. II, 1789, wykaz miejscowości, s. 58, wiersz Geglenfelde. Zestawiono nagłówek i wiersz z tej samej strony. — Sprawdzono na obrazie strony · XII 2026
 
 13. [J. C. Müller, Vollständiges geographisch-statistisch-topographisches Wörterbuch des preußischen Staats](https://sbc.org.pl/Content/657990/PDF/Ea62-1835-02-0001.pdf#page=154) · DE  
-   T. II, Erfurt 1835, s. 146, hasło Geglenfelde. Śląska Biblioteka Cyfrowa.
+   T. II, Erfurt 1835, s. 146, hasło Geglenfelde. Śląska Biblioteka Cyfrowa. — Sprawdzono na obrazie strony · XII 2026
 
 14. [Zeitung des Großherzogthums Posen, nr 45](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS018713_67332498/page/n3/mode/1up) · DE  
-   23 II 1848, s. 222. Obwieszczenie wystawione w Kwidzynie 5 II, list zastawny nr 10 na dobrach Loosen i Geglenfelde.
+   23 II 1848, s. 222. Obwieszczenie wystawione w Kwidzynie 5 II, list zastawny nr 10 na dobrach Loosen i Geglenfelde. — Sprawdzono na obrazie strony · XII 2026
 
 15. [Archiwum Państwowe w Poznaniu, Oddział w Pile, akta regulacyjne dla Geglenfelde](https://www.szukajwarchiwach.gov.pl/de/seria?_Seria_cur=1&_Seria_delta=200&_Seria_id_serii=486374&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) · AKTA  
-   Szukaj w Archiwach, sygn. 55/907/0/3.2.2.3.1/12460–12465. Drewno opałowe, pastwiska i świadczenia na rzecz szkoły oraz parafii. Wykorzystano tytuły i daty jednostek, 1862–1913.
+   Szukaj w Archiwach, sygn. 55/907/0/3.2.2.3.1/12460–12465. Drewno opałowe, pastwiska i świadczenia na rzecz szkoły oraz parafii. Wykorzystano tytuły i daty jednostek, 1862–1913. — Nie otwarto ponownie · XII 2026
 
 16. [E. Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) · DE  
-   Gdańsk 1868, powiat Schlochau, s. 130–131, nr 89. W wycinku zestawiono części tabeli z dwóch stron.
+   Gdańsk 1868, powiat Schlochau, s. 130–131, nr 89. W wycinku zestawiono części tabeli z dwóch stron. — Sprawdzono na obrazie strony · XII 2026
 
 17. [Erste Beilage zum öffentlichen Anzeiger des Amtsblatts, nr 31](https://pbc.gda.pl/Content/75418/Nr_031_1.pdf#page=4) · DE  
-   4 VIII 1869, s. 620, poz. 112. Ogłoszenie licytacji gospodarstwa Andreasa Rosta. Dalszy ciąg w prawej kolumnie tej samej strony.
+   4 VIII 1869, s. 620, poz. 112. Ogłoszenie licytacji gospodarstwa Andreasa Rosta. Dalszy ciąg w prawej kolumnie tej samej strony. — Sprawdzono na obrazie strony · XII 2026
 
 18. [Rolf Jehke, Amtsbezirk Loosen](https://www.territorial.de/pommern/schlocha/loosen.htm) · DE  
-   Utworzenie okręgu w 1874 r., Rieck jako naczelnik, zmiana granic w 1927 r. i włączenie majątku 30 IX 1928 r.
+   Utworzenie okręgu w 1874 r., Rieck jako naczelnik, zmiana granic 7 IV 1927 r. (3,3421 ha do Hansfelde) i włączenie majątku 30 IX 1928 r. — Sprawdzono w tekście strony · XII 2026
 
 19. [Polskie Towarzystwo Genealogiczne, Skanoteka, USC Łoża](https://metryki.genealodzy.pl/id5347) · PL  
-   Zespół w serwisie nr 5347. Zgony 1876 i 1939 oraz małżeństwa 1939. Wycinek nagłówka aktu nr 1, rok 1876, jednostka 1876c, plik 001.jpg.
+   Zespół w serwisie nr 5347. Zgony 1876 i 1939 oraz małżeństwa 1939. Wycinek nagłówka aktu nr 1, rok 1876, jednostka 1876c, plik 001.jpg. Akt z 12 I 1876 podpisał „Der Standesbeamte Rieck”. — Sprawdzono na obrazie strony · XII 2026
 
 20. [Amts-Blatt der Königlichen Regierung zu Marienwerder, nr 48](https://pbc.gda.pl/Content/76306/Nr_48.pdf#page=2) · DE  
-   26 XI 1884, s. 336, pkt 5. Schmidt z Łoży objął funkcję po zmarłym Riecku.
+   26 XI 1884, s. 336, pkt 5. Schmidt, przełożony obszaru dworskiego w Łoży, drugim zastępcą urzędnika stanu cywilnego „an Stelle des verstorbenen Rittergutsbesitzers Rieck zu Geglenfelde”. — Sprawdzono na obrazie strony · XII 2026
 
 21. [Gemeindelexikon für die Provinz Westpreussen](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) · DE  
-   Spis z 1 XII 1885, s. 158–159, wiersz 30 oraz s. 162–163, wiersz 100. Landgemeinde i Gutsbezirk Geglenfelde.
+   Spis z 1 XII 1885, s. 158–159, wiersz 30 oraz s. 162–163, wiersz 100. Landgemeinde i Gutsbezirk Geglenfelde. Odczyt potwierdzono na egzemplarzu Bawarskiej Biblioteki Państwowej. — Sprawdzono na obrazie strony · XII 2026
 
 22. [Bericht über die botanische Untersuchung der Gewässer des Kreises Schlochau durch Professor Caspary](https://upload.wikimedia.org/wikipedia/commons/2/2e/Schriften_der_physikalisch-%C3%B6konomischen_Gesellschaft_zu_K%C3%B6nigsberg_in_Pr._Jg._29%2C_1888_%28IA_schriftenderphys29phys%29.pdf#page=103) · DE  
-   Notatki terenowe opracował dr Abromeit. Schriften der Physikalisch-Ökonomischen Gesellschaft zu Königsberg, XXIX, 1888, s. 89–90. Zestawiono ostatnie i pierwsze wiersze sąsiednich stron.
+   Notatki terenowe opracował dr Abromeit. Schriften der Physikalisch-Ökonomischen Gesellschaft zu Königsberg, XXIX, 1888, s. 89–90. Zestawiono ostatnie i pierwsze wiersze sąsiednich stron. — Sprawdzono na obrazie strony · XII 2026
 
 23. [Der Gesellige. Graudenzer Zeitung, nr 62](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_062_264064/page/n1/mode/1up) · DE  
-   14 III 1897, obraz 2. Wiadomość o otwarciu pomocniczych punktów pocztowych.
+   14 III 1897, obraz 2. Wiadomość o otwarciu pomocniczych punktów pocztowych. — Sprawdzono na obrazie strony · XII 2026
 
 24. [Amts-Blatt der Königlichen Regierung zu Marienwerder, nr 18](https://pbc.gda.pl/Content/75781/Nr_18.pdf#page=3) · DE  
-   4 V 1898, s. 153, poz. 11. Zmiany w rewirach doręczeń do końca marca.
+   4 V 1898, s. 153, poz. 11. Zmiany w rewirach doręczeń do końca marca. — Sprawdzono na obrazie strony · XII 2026
 
 25. [Gruss aus Geglenfelde, widokówka z pałacem](https://commons.wikimedia.org/wiki/File:Obrazzwyczechff.jpg) · PL  
-   Wikimedia Commons, JakubEdit, plik Obrazzwyczechff.jpg. Data podana w serwisie to 19 VI 2020. Data wykonania dawnego zdjęcia nieustalona. Reprodukcja po zmianie rozmiaru i formatu oraz oparta na niej ilustracja AI na licencji CC BY-SA 4.0.
+   Wikimedia Commons, JakubEdit, plik Obrazzwyczechff.jpg. Data podana w serwisie to 19 VI 2020. Data wykonania dawnego zdjęcia nieustalona. Reprodukcja po zmianie rozmiaru i formatu oraz oparta na niej ilustracja AI na licencji CC BY-SA 4.0. — Sprawdzono w tekście strony · XII 2026
 
 26. [Deutsche Lodzer Zeitung, nr 275, Beiblatt](https://archive.org/details/bc.wbp.lodz.pl.Deutsche_Lodzer_Zeitung_1915_nr275a_48713/page/n4/mode/1up) · DE  
-   12 XI 1915, obraz 5. Fragment biografii Augusta von Mackensena pióra Wilhelma Rennera, część Mutter und Sohn. Wspomnienie o zakupie dóbr, śmierci ojca i roli matki.
+   12 XI 1915, obraz 5. Fragment biografii Augusta von Mackensena pióra Wilhelma Rennera, część Mutter und Sohn. Wspomnienie o zakupie dóbr, śmierci ojca i roli matki. Imienia ojca Renner nie podaje, dzień śmierci: 1 V 1890. — Sprawdzono na obrazie strony · XII 2026
 
 27. [Czy Wyczechy były majątkiem słynnego feldmarszałka?](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) · PL  
-   Brzeźno Szlacheckie, szkic rodzinny. Sekcje o Mackensenach i śladach rodziny. Zestawiono z wydawnictwem Niekammera, prasą z lat 1915–1916 i książką telefoniczną.
+   Brzeźno Szlacheckie, szkic rodzinny z 14 XI 2022. Sekcje o Mackensenach i śladach rodziny. Zestawiono z wydawnictwem Niekammera, prasą z lat 1915–1916 i książką telefoniczną. — Sprawdzono w tekście strony · XII 2026
 
 28. [Westpreussisches Güter-Adressbuch, wyd. Niekammera](https://archive.org/details/WestPrussia-AddressBooks) · DE  
-   Szczecin 1903, s. 142–143, Geglenfelde, Rittergut. W pliku z 1903 r. obrazy 178–179. Połączono nagłówki i wiersze z dwóch stron.
+   Szczecin 1903, s. 142–143, Geglenfelde, Rittergut. W pliku z 1903 r. obrazy 178–179. Połączono nagłówki i wiersze z dwóch stron. Grunty orne 458, łąki 9, las 11, nieużytki 12 ha, czysty dochód 3449 marek. — Sprawdzono na obrazie strony · XII 2026
 
 29. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) · DE  
-   S. 112–113 nr 30 i s. 114–115 nr 106. Biblioteka Elbląska, skany n68 i n69. Wycinek zestawia rubryki z obu rozkładówek.
+   S. 112–113 nr 30 i s. 114–115 nr 106. Biblioteka Elbląska, skany n68 i n69. Wycinek zestawia rubryki z obu rozkładówek. — Sprawdzono na obrazie strony · XII 2026
 
 30. [Gemeindelexikon, z. 3, Regierungsbezirk Marienwerder](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) · DE  
-   Spis z 1 XII 1910, s. 52, wiersz 30 i s. 56, wiersz 106. Gmina wiejska i obszar dworski Geglenfelde.
+   Spis z 1 XII 1910, s. 52, wiersz 30 i s. 56, wiersz 106. Gmina wiejska i obszar dworski Geglenfelde. Parafia ewangelicka Ruthenberg, katolicka Hansfelde. — Sprawdzono na obrazie strony · XII 2026
 
 31. [Die Presse, Toruń, nr 301](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n6/mode/1up) · DE  
-   23 XII 1911, obraz 7, informacja o posiedzeniach z 19 i 20 XII. Dotacja na przedłużenie drogi.
+   23 XII 1911, obraz 7, informacja o posiedzeniach z 19 i 20 XII. Dotacja na przedłużenie drogi. — Sprawdzono na obrazie strony · XII 2026
 
 32. [Die Presse, Toruń, nr 110](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_110_169745/page/n1/mode/1up) · DE  
-   11 V 1916, obraz 2. Ogłoszenie o śmierci Marie Mackensen z domu Rink.
+   11 V 1916, obraz 2. Ogłoszenie o śmierci Marie Mackensen z domu Rink. — Sprawdzono na obrazie strony · XII 2026
 
 33. [Die Presse, Toruń, nr 113](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_113_169748/page/n1/mode/1up) · DE  
-   14 V 1916, obraz 2. Korespondencja z Czarnego, 11 V, o pogrzebie w Wyczechach.
+   14 V 1916, obraz 2. Relacja o pogrzebie w Wyczechach, przedruk z innej gazety. — Sprawdzono na obrazie strony · XII 2026
 
 34. [Gemeindelexikon für den Freistaat Preußen, t. V, Grenzmark Posen-Westpreußen](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) · DE  
-   Berlin 1930, powiat Schlochau, s. 18, nr 30. Spis z 16 VI 1925 według granic z 1 XII 1930. Wstęp s. XIV–XV, WBC, obrazy 16–17 i 38.
+   Berlin 1930, powiat Schlochau, s. 18, nr 30. Spis z 16 VI 1925 według granic z 1 XII 1930. Wstęp s. XIV–XV, WBC, obrazy 16–17 i 38. Liczbę 275 potwierdzają pozycje 27 i 58; liczby gospodarstw i budynków pozostają bez ponownego odczytu. — Nie otwarto ponownie · XII 2026
 
 35. [Michael Rademacher, Deutsche Verwaltungsgeschichte, Landkreis Schlochau](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
-   Powiat Schlochau, pozycja 27, Geglenfelde. Dla 1925 r. podaje 178 osób. Zob. objaśnienia do urzędowego tomu z 1930 r.
+   Powiat Schlochau, pozycja 27, Geglenfelde. Dla 1925 r. podaje 178 osób. To liczba mieszkańców samego obszaru dworskiego, zob. poz. 72. — Sprawdzono w tekście strony · XII 2026
 
 36. [Ostland. Wochenschrift für die gesamte Ostmark, rocznik 10, nr 10](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10.24926924/page/n14/mode/1up) · DE  
-   Berlin, 8 III 1929, s. 127. Głos właściciela majątku, podpisanego Mackensen-Geglenfelde, o odpływie pracowników rolnych.
+   Berlin, 8 III 1929, s. 127. Przytoczenie z gazety „Der Gesellige”. Głos właściciela dóbr, którego redakcja nazywa „Rittergutsbesitzer Mackensen-Geglenfelde”, o odpływie pracowników rolnych. — Sprawdzono na obrazie strony · XII 2026
 
-37. [Meßtischblatt 2367 (975), Hammerstein](https://igrek.amzp.pl/TK25_2367) · DE  
-   Wykaz wydań arkusza dla Czarnego i okolic, w tym 1910, 1925, 1935 i 1941. Mapster.
+37. [Meßtischblatt 2367 (975), Hammerstein](http://igrek.amzp.pl/TK25_2367) · DE  
+   Wykaz wydań arkusza dla Czarnego i okolic, w tym 1910, 1925, 1935 i 1941. Mapster. Same Wyczechy leżą na sąsiednim arkuszu 2368. — Sprawdzono w tekście strony · XII 2026
 
 38. [Reichsamt für Landesaufnahme, Meßtischblatt 2368 (976), Ruthenberg](https://www.deutschefotothek.de/documents/obj/71052489/df_dk_0010001_2368) · DE  
-   Skala 1∶25 000, wydanie 1934 z uzupełnieniami z 1935 r. Katalog Deutsche Fotothek, sygn. df_dk_0010001_2368.
+   Skala 1∶25 000, wydanie 1934 z uzupełnieniami z 1935 r. Katalog Deutsche Fotothek, sygn. df_dk_0010001_2368. — Nie otwarto ponownie · XII 2026
 
 39. [Archiwum Map Zachodniej Polski, arkusz Ruthenberg](http://igrek.amzp.pl/details.php?id=7233) · DE  
-   Mapster, ten sam arkusz 2368. W czytelni fragment z Loosen i Ruthenberg ze skanu przywołanego w Kronice Biernatki.
+   Mapster, ten sam arkusz 2368. W czytelni dwa wycinki: wieś Geglenfelde oraz Loosen i Ruthenberg. — Sprawdzono na obrazie strony · XII 2026
 
 40. [Kronika Biernatki](https://adamzorib.github.io/biernatka/) · PL  
-   Sąsiednia miejscowość Bärenhütte. Źródło wycinka dawnej mapy.
+   Sąsiednia miejscowość Bärenhütte. Źródło wycinka dawnej mapy. — Sprawdzono w tekście strony · XII 2026
 
 41. [Großdeutschland in Bild und Karte. 194 Abbildungen und 103 Karten](https://archive.org/details/rcin.org.pl.WA51_169630_PANBKS233-r1940_Gro-deutschland-in-_153506/page/n69/mode/1up) · DE  
-   Wyd. 2 zmienione, F. A. Brockhaus, Lipsk 1940, s. 66, ilustracja 6. Cyfryzacja IGiPZ PAN, CBGiOŚ, sygn. B.KS.233, RCIN. Data wykonania fotografii nieustalona.
+   Wyd. 2 zmienione, F. A. Brockhaus, Lipsk 1940, s. 66, ilustracja 6. Cyfryzacja IGiPZ PAN, CBGiOŚ, sygn. B.KS.233, RCIN. Data wykonania fotografii nieustalona. — Sprawdzono na obrazie strony · XII 2026
 
 42. [Reichstelefonbuch, t. IV](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up) · DE  
-   Rok 1942, s. 572. Sekcja Loosen, Kr. Schlochau (Pommern). Internet Archive, obraz 586.
+   Rok 1942, s. 572. Sekcja Loosen, Kr. Schlochau (Pommern). Internet Archive, obraz 586. Dziewiętnaście wpisów, z Geglenfelde jeden. — Sprawdzono na obrazie strony · XII 2026
 
 43. [Państwowy Urząd Repatriacyjny, oddział powiatowy w Człuchowie](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299) · AKTA  
-   Inwentarz archiwalny dotyczący przemian ludnościowych po wojnie w skali powiatu.
+   Inwentarz archiwalny dotyczący przemian ludnościowych po wojnie w skali powiatu. — Nie otwarto ponownie · XII 2026
 
 44. [Gmina wiejska Łoża, zespół 27/804/0](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970) · AKTA  
-   Archiwum Państwowe w Koszalinie, Oddział w Słupsku. Sygn. 1–76, lata 1946–1954, opis zespołu.
+   Archiwum Państwowe w Koszalinie, Oddział w Słupsku. Sygn. 1–76, lata 1946–1954, opis zespołu. — Nie otwarto ponownie · XII 2026
 
 45. [Monitor Polski 1948, nr 14, poz. 55](https://monitorpolski.gov.pl/M1948014005501.pdf#page=4) · PL  
-   Rozporządzenie Ministrów Administracji Publicznej i Ziem Odzyskanych z 9 XII 1947 r. Publikacja 12 II 1948 r., s. 4, Wyczechy.
+   Rozporządzenie Ministrów Administracji Publicznej i Ziem Odzyskanych z 9 XII 1947 r. Publikacja 12 II 1948 r., s. 4, Wyczechy. — Sprawdzono na obrazie strony · XII 2026
 
 46. [Szczeciński Dziennik Wojewódzki, nr 13, poz. 103](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18) · PL  
-   5 VIII 1948, s. 182, część VI. Gmina wiejska Łoża, siedziba Biskupnica. Wyczechy w pozycji nr 10.
+   5 VIII 1948, s. 182, część VI. Gmina wiejska Łoża, siedziba Biskupnica. Gromada Wyczechy w pozycji nr 10, bez miejscowości przynależnych. — Sprawdzono na obrazie strony · XII 2026
 
 47. [Stefan Żurawski, Podziały administracyjne Ziemi Człuchowskiej w latach 1945–1976](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=6) · PL  
-   Słupskie Studia Historyczne 2, 1993, s. 155–162. Zmiany gmin i gromad. Zob. zwłaszcza s. 157–161.
+   Słupskie Studia Historyczne 2, 1993, s. 155–162. Zmiany gmin i gromad. Zob. zwłaszcza s. 157–161. — Sprawdzono w tekście strony · XII 2026
 
 48. [COBORU, Stacja Doświadczalna Oceny Odmian w Karzniczce, Rys historyczny](https://karzniczka.coboru.gov.pl/rys_hist) · PL  
-   Końcowa część poświęcona Wyczechom. Powstanie stacji w 1965 r., zmiany organizacyjne w latach 1975–2011.
+   Końcowa część poświęcona Wyczechom. Powstanie stacji w 1965 r., zmiany organizacyjne w latach 1975, 1982, 1993, 2000, 2005 i 2011. — Sprawdzono w tekście strony · XII 2026
 
 49. [Archiwum Państwowe w Koszalinie, Najwyższa Izba Kontroli, Delegatura w Koszalinie](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/14311644) · AKTA  
-   Sygn. 26/107/0/-/1250, 1968–1969. Kontrola realizacji zadań wychowania technicznego w szkołach województwa koszalińskiego, w tym w Wyczechach. Opis katalogowy.
+   Sygn. 26/107/0/-/1250, 1968–1969. Kontrola realizacji zadań wychowania technicznego w szkołach województwa koszalińskiego, w tym w Wyczechach. Opis katalogowy. — Nie otwarto ponownie · XII 2026
 
 50. [VManteuffel, Rittergut Geglenfelde](https://commons.wikimedia.org/wiki/File:Rittergut_Geglenfelde.jpg) · PL  
-   Wikimedia Commons, fotografia z 2 VIII 2009 r. Zmieniono rozmiar i format na WebP. CC BY-SA 4.0.
+   Wikimedia Commons, fotografia z 2 VIII 2009 r. Zmieniono rozmiar i format na WebP. CC BY-SA 3.0. — Sprawdzono w tekście strony · XII 2026
 
 51. [Wykaz urzędowych nazw miejscowości i ich części](https://bg.pw.edu.pl/dane/dokumenty/spis_miejscowosci_polskich_2019.pdf#page=2308) · PL  
-   Dz.U. 2019, poz. 2360. Wyczechy, SIMC 1005198, dopełniacz i przymiotnik.
+   Dz.U. 2019, poz. 2360. S. 2309. Wyczechy, SIMC 1005198, dopełniacz i przymiotnik. Części miejscowości nie wykazano. — Sprawdzono na obrazie strony · XII 2026
 
 52. [Burmistrz Czarnego, zarządzenie w sprawie konsultacji](https://bip.czarne.pl/dokumenty/7855) · PL  
-   9 IX 2024. Projekt podziału sołectwa Wyczechy–Łoża.
+   9 IX 2024. Projekt podziału sołectwa Wyczechy–Łoża. — Sprawdzono w tekście strony · XII 2026
 
 53. [Rada Miejska w Czarnem, protokół z XVII sesji](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5) · PL  
-   13 VI 2025, pkt 5, s. 5–8. Przebieg debaty, geneza wniosku i wynik głosowania.
+   13 VI 2025, pkt 5, s. 5–8. Przebieg debaty, geneza wniosku, liczby uprawnionych i głosujących w konsultacjach z 29 X 2024 oraz wynik głosowania radnych. — Sprawdzono na obrazie strony · XII 2026
 
 54. [Weekend FM, Wyczechy i Łoża nadal będą tworzyć jedno sołectwo](https://weekendfm.pl/?n=120540&slug=wyczechy-i-oza-w-gminie-czarne-nadal-beda-tworzyc-jedno-soectwo-radni-nie-zgodzili-sie-na-podzia) · PL  
-   Relacja z sesji i wyniki konsultacji społecznych.
+   Artykuł z 20 VI 2025. Relacja z sesji, liczby głosów za i przeciw oraz frekwencja w konsultacjach. — Sprawdzono w tekście strony · XII 2026
 
 55. [COBORU, Dni Pola 2025 w ZDOO Wyczechy](https://karzniczka.coboru.gov.pl/wydarzenia/2025/20250531) · PL  
-   Relacja z 31 V 2025 r. Zboża ozime, rzepak i kukurydza na polach doświadczalnych.
+   Relacja z 31 V 2025 r. Zboża ozime, rzepak i kukurydza na polach doświadczalnych. — Sprawdzono w tekście strony · XII 2026
 
 56. [Urząd Miasta i Gminy Czarne, dane meldunkowe 2021–2025](https://bip.czarne.pl/pobierz/13271#page=11) · PL  
-   Projekt strategii rozwiązywania problemów społecznych 2026–2032, tabela 1, s. 10. Wiersz Wyczechy. Osoby zameldowane na stałe i czasowo, ostatni odczyt 30 IX 2025.
+   Projekt strategii rozwiązywania problemów społecznych 2026–2032, tabela 1, s. 10. Wiersz Wyczechy. Osoby zameldowane na stałe i czasowo, ostatni odczyt 30 IX 2025. — Sprawdzono na obrazie strony · XII 2026
 
 57. [Zarządzenie nr 0050.102.2026 Burmistrza Gminy Czarne](https://czarne-bip2.alfatv.pl/dokumenty/8918) · PL  
-   15 IX 2026, załącznik nr 6. Fundusz sołecki, część I. Sołectwo Wyczechy–Łoża.
+   15 IX 2026, w sprawie zmiany budżetu gminy na 2026 rok, załącznik z funduszem sołeckim. Sołectwo Wyczechy–Łoża, sześć zadań. — Sprawdzono na obrazie strony · XII 2026
 
 58. [AGOFF, Kreis Schlochau](https://agoff.de/?p=94682) · DE  
-   Kreis Schlochau, wiersze Geglenfelde. Parafie i okręg stanu cywilnego.
+   Kreis Schlochau, wiersze Geglenfelde. Jeden wiersz: Geglenfelde, 275 mieszkańców, parafia ewangelicka Elsenau, katolicka Hammerstein, urząd stanu cywilnego Loosen. — Sprawdzono w tekście strony · XII 2026
 
 59. [Westpreussen.de, Standesamtsregister, Loosen](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354) · DE  
-   Karta 354, zakres zachowanych ksiąg stanu cywilnego i miejsca ich przechowywania.
+   Karta 354, zakres zachowanych ksiąg stanu cywilnego i miejsca ich przechowywania: Słupsk, Człuchów, Berlin. — Sprawdzono w tekście strony · XII 2026
 
 60. [Evangelisches Kirchspiel Elsenau (Olszanowo) – Kirchenbücher und Orte](https://poewangelicku.pl/przewodnik/de/kirchspiele/olszanowo-elsenau.html) · DE  
-   Poewangelicku.pl. Powiązania między parafią w Olszanowie, Raciniewem i Wyczechami.
+   Poewangelicku.pl. Parafia w Olszanowie z kościołem w Raciniewie, urząd stanu cywilnego Loosen, losy ksiąg metrykalnych. O samych Wyczechach strona nie mówi. — Sprawdzono w tekście strony · XII 2026
+
+61. [Paul Panske, Handfesten der Komturei Schlochau](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) · DE  
+   Gdańsk 1921. Nr 76, s. 90–91 (obrazy 108–109): „Geglenfelde. Marienburg 5. Oktober 1360”, pełny tekst przywileju ze świadkami. Nr 102, s. 116–117: przywilej dla Hansfelde, Człuchów 28 X 1374, wśród świadków „Clawko von Geylenfelde”. Kujawsko-Pomorska Biblioteka Cyfrowa. Rycina jest zrzutem z czytnika biblioteki. — Sprawdzono na obrazie strony · XII 2026
+
+62. [Codex diplomaticus Warmiensis, t. III](https://archive.org/details/codexdiplomatic00ermlgoog) · DE  
+   Braniewo i Lipsk 1874, nr 239, s. 202–206. Rozgraniczenie między biskupem warmińskim a zakonem, 3 I 1390. S. 203: „Nicolaus de Geylenfeld” i „Clawken vom Geylenfelde” jako rozjemca zakonu. Strony 202–203 na obrazie, s. 206 tylko w tekście maszynowym. — Sprawdzono na obrazie strony · XII 2026
+
+63. [Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/763) · PL  
+   T. V, Warszawa 1884, s. 763, hasło Łoża: „w Gilgenfeldzie luterscy mieszkańcy zbór sobie wystawili”, z odesłaniem do książki ks. Fankidejskiego, s. 335. T. II, 1881, s. 534: hasło „Geglenfelde (niem.), wś i dobra ryc., pow. człuchowski, st. p. Czarne”. Hasła Wyczechy w słowniku nie znaleziono. — Sprawdzono na obrazie strony · XII 2026
+
+64. [Statistisch-Topographisches Adress-Handbuch von Westpreussen, 1858](https://archive.org/details/WestPrussia-AddressBooks) · DE  
+   S. 198 (obraz 345): „Geglenfelde, adl. Gut u. Df., 161 E., Rittergutsbes. Rieck zu Lessen”, parafia ewangelicka Ruthenberg, katolicka i poczta Hammerstein. — Sprawdzono na obrazie strony · XII 2026
+
+65. [C. Leuchs, Adressbuch aller Länder der Erde, tom dla Prus Zachodnich, 1885](https://archive.org/details/17524144128888bsb-11654085) · DE  
+   S. 121 (obraz 187), wykaz właścicieli dóbr: „Geglenfelde (Hammerstein): Rieck, Hermann” oraz „Loosen (Hammerstein): Frau Rieck, Charlotte”. — Sprawdzono na obrazie strony · XII 2026
+
+66. [Stettiner Zeitung, 1890, nr 221 i 225](https://archive.org/details/jbc.bj.uj.edu.pl.0225_NDIGCZAS042923_110225372) · DE  
+   Wydania poranne z 14 i 17 V 1890, obraz 2, rubryka zgonów: „Herr Oekonomierath Ludwig Mackensen (Geglenfelde)”. Odnośnik prowadzi do nr 225; nr 221 w tym samym zbiorze Jagiellońskiej Biblioteki Cyfrowej. — Sprawdzono na obrazie strony · XII 2026
+
+67. [Deutsches Reichs-Adreßbuch für Industrie, Gewerbe und Handel, 1906](https://archive.org/details/Posen) · DE  
+   Tom dla Pomorza, Poznańskiego, Prus Wschodnich i Zachodnich, s. 614 (obraz 699), wykaz dóbr: „Geglenfelde b. Hammerstein. Marie Mackensen.” — Sprawdzono na obrazie strony · XII 2026
+
+68. [Meyers Orts- und Verkehrs-Lexikon des Deutschen Reichs](https://www.meyersgaz.org/place/10549038) · DE  
+   Wyd. 5, 1912, t. 1, s. 549: Geglenfelde, wieś i dobra rycerskie, 103 i 135 mieszkańców, poczta Loosen, kolej 3,8 km Domslaff. Obraz hasła w serwisie meyersgaz.org. — Sprawdzono na obrazie strony · XII 2026
+
+69. [Die Presse, Toruń, 1916, nr 109, drugi arkusz](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_109_169744) · DE  
+   Obraz 2, korespondencja „Hammerstein, 8. Mai”: życiorys Marie Mackensen, córki nadleśniczego Rinka, od 1848 r. żony Ludwiga Mackensena. Rok śmierci męża wydrukowano błędnie jako 1870. Dzień wydania wynika z numeracji: numer 110 nosi datę 11 V. — Sprawdzono na obrazie strony · XII 2026
+
+70. [Die Presse, Toruń, 1911, nr 244](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_244_166400) · DE  
+   Obraz 5, notatka o ukończeniu 85 lat „auf ihrem bei Hammerstein gelegenen Gut Geglenfelde, das sie mit fachmännischer Hilfe bewirtschaftet”. Odczytano koniec notatki; jej początek stoi w poprzedniej szpalcie. Numer z października 1911 r., opis biblioteczny ma błędną datę. — Sprawdzono na obrazie strony · XII 2026
+
+71. [Die Woche, rocznik 17, 1915, nr 43](https://archive.org/details/die-woche-17-155) · DE  
+   S. 1517 (obraz 127). Fotografia z podpisem: „Die Mutter des Feldmarschalls inmitten Verwundeter des Hammersteiner Lazaretts vor ihrem Gutshaus in Geglenfelde”, „Phot. Streich”. Zdjęcia nie przedrukowano, prawa nieustalone. — Sprawdzono na obrazie strony · XII 2026
+
+72. [Zeitschrift des Preußischen Statistischen Landesamts, r. 67, 1927](https://archive.org/details/zpsl-67) · DE  
+   S. 406 (obraz 426), wykaz obszarów dworskich powiatu Schlochau według stanu z 1 I 1928: nr 18 Geglenfelde, 489 ha 82 a 50 m² (stan z 1 IV 1927), 178 mieszkańców według spisu z 16 VI 1925. — Sprawdzono na obrazie strony · XII 2026
+
+73. [P. Gehrke, Danziger Schulalmanach für Westpreussen](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89) · DE  
+   Rocznik VII, 1911, s. 91, Kreis Schlochau. Geglenfelde nie ma w żadnej z grup szkół; Loosen wśród szkół z dwoma nauczycielami. — Sprawdzono na obrazie strony · XII 2026
+
+74. [Die öffentlichen Volksschulen in Preußen nach dem Stande vom 1. Mai 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112) · DE  
+   Cz. 2, s. 72 (obraz 79): po Friedendorf następuje Gemel, wiersza Geglenfelde brak. Brak hasła także w indeksie, sprawdzonym w tekście maszynowym. — Sprawdzono na obrazie strony · XII 2026
+
+75. [Szczeciński Dziennik Wojewódzki, 1947, nr 7, poz. 41](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) · PL  
+   28 IV 1947. Ogłoszenie urzędu wojewódzkiego z 6 III o nazwach miejscowości powiatu człuchowskiego. S. 251, l.p. 26: „Wyczechy, -chów, wyczeski, Geglenfelde”. Nazwy Adamów w wykazie nie ma. — Sprawdzono na obrazie strony · XII 2026
+
+76. [Uchwała nr 43/54 Wojewódzkiej Rady Narodowej w Koszalinie z 5 X 1954 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) · PL  
+   Dziennik Urzędowy WRN 1954, nr 17 z 27 XI, s. 96, powiat człuchowski, pkt 3: gromada Wyczechy z siedzibą gromadzkiej rady narodowej w Wyczechach, z dotychczasowych gromad Wyczechy, Nadziejewo, Raciniewo, Łoża i Zalesie z gminy Łoża. — Sprawdzono na obrazie strony · XII 2026
+
+77. [Uchwała nr 19 Wojewódzkiej Rady Narodowej w Koszalinie z 30 IX 1959 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977) · PL  
+   Dziennik Urzędowy WRN 1959, nr 10 z 16 XII, § 3: z gromady Bińcze wieś Biernatka do gromady Wyczechy. W życie z dniem 31 XII 1959 r. — Sprawdzono na obrazie strony · XII 2026
+
+78. [Uchwały nr XIII/38/71 i XIII/39/71 Wojewódzkiej Rady Narodowej w Koszalinie](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) · PL  
+   29 IX 1971. Dziennik Urzędowy WRN 1971, nr 9. Poz. 82: zniesienie gromad Sierpowo i Wyczechy, utworzenie gromady Czarne. Poz. 81: Gockowo, Gockówko i Zalesie do gromady Rzeczenica. W życie z dniem 31 XII 1971 r. — Sprawdzono na obrazie strony · XII 2026
+
+79. [Uchwała nr XXIII/77/72 Wojewódzkiej Rady Narodowej w Koszalinie](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430) · PL  
+   9 XII 1972. Dziennik Urzędowy WRN 1972, nr 13: gmina Czarne z dziewięciu sołectw, wśród nich Wyczechy. Łoży jako osobnego sołectwa brak. — Sprawdzono na obrazie strony · XII 2026
+
+80. [Narodowy Instytut Dziedzictwa, rejestr zabytków nieruchomych, województwo pomorskie](https://nid.pl/wp-content/uploads/2026/08/POM-rej_13.08.2026.pdf) · PL  
+   Wykaz według stanu z 30 VI 2026, s. 11: „Wyczechy – zespół pałacowy”, pałac i park, nr rej. A-1581 (dawny A-340) z 13 II 1996. — Sprawdzono na obrazie strony · XII 2026
+
+81. [Gminny program opieki nad zabytkami na lata 2015–2018](https://bip.czarne.pl/pobierz/3140) · PL  
+   Załącznik do uchwały Rady Miejskiej w Czarnem nr 0007.88.2015 z 29 XII 2015. S. 28: pałac wykreślony z rejestru. S. 30: cmentarz, około 70 mogił. S. 32: pałac z końca XIX w. Załącznik archeologiczny: dziewięć stanowisk w obrębie Wyczechów. — Sprawdzono na obrazie strony · XII 2026
+
+82. [Raport o stanie Gminy Czarne za 2025 rok](https://bip.czarne.pl/pobierz/13669) · PL  
+   S. 12: Wyczechy 664 osoby na koniec 2024 r. i 647 na 31 XII 2025. S. 10: wykaz sołectw i jednostek, w tym Szkoła Podstawowa w Wyczechach. — Sprawdzono na obrazie strony · XII 2026
+
+83. [Główny Urząd Statystyczny, ludność w miejscowościach statystycznych, NSP 2011](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx) · PL  
+   Arkusz kalkulacyjny GUS. Wyczechy: 791 osób według stanu z 31 III 2011. — Sprawdzono w tekście strony · XII 2026
+
+84. [Diecezja koszalińsko-kołobrzeska, parafia Świętej Rodziny w Bińczu](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze) · PL  
+   Kościoły parafii: Bińcze, Raciniewo i Wyczechy, kościół filialny pw. Podwyższenia Krzyża Świętego. Daty kupna domu, pierwszej mszy i remontu za stroną parafii. — Sprawdzono w tekście strony · XII 2026
+
+85. [Statut sołectwa Wyczechy-Łoża](https://bip.czarne.pl/pobierz/8238) · PL  
+   Załącznik nr 2 do uchwały nr XII/79/07 Rady Miejskiej w Czarnem z 21 XI 2007 r., § 1 ust. 2: sołectwo obejmuje miejscowości Wyczechy i Łoża. — Sprawdzono na obrazie strony · XII 2026
+
+86. [Baza dworów i pałaców, pałac w Wyczechach](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-wyczechy) · PL  
+   Opis pałacu z początku XX w., pożar w 2007 r., „strażacy dogaszali go kilka dni”. Opracowanie bez wskazania źródeł. — Sprawdzono w tekście strony · XII 2026
+
+87. [Uchwała nr 0007.69.2017 Rady Miejskiej w Czarnem z 27 XI 2017 r.](https://bip.czarne.pl/dokumenty/3814) · PL  
+   W sprawie stwierdzenia przekształcenia sześcioletniej Szkoły Podstawowej w Wyczechach w ośmioletnią. Odczytano tytuł uchwały w biuletynie. — Sprawdzono w tekście strony · XII 2026
+
+88. [Kronika Bińcza](https://adamzorib.github.io/bincze/) · PL  
+   Siostrzana kronika sąsiedniej wsi. Tam źródła do walk w lutym 1945 r. i do dziejów parafii, do której należy dziś kościół w Wyczechach. — Sprawdzono w tekście strony · XII 2026
+
+89. [Kronika Łoży](https://adamzorib.github.io/loza/) · PL  
+   Siostrzana kronika wsi tworzącej z Wyczechami jedno sołectwo. Tam Rieckowie w Łoży, młyn nazwany od Mackensenów, szkoła i ewidencja parku z 1979 r. — Sprawdzono w tekście strony · XII 2026
+
+90. [Kronika Raciniewa](https://adamzorib.github.io/raciniewo/) · PL  
+   Siostrzana kronika. Tam Przywidzcy w wykazie Bära, parafia ewangelicka w Raciniewie i księgi metrykalne. — Sprawdzono w tekście strony · XII 2026
 
 ## O opracowaniu
 
-**O opracowaniu** · Grudzień 2026 To niezależna kronika lokalna. Tekst opracowano z pomocą sztucznej inteligencji na podstawie wymienionych materiałów. Ilustrację otwierającą wykonano z pomocą AI na podstawie widokówki udostępnionej przez JakubEdit. Kolorystyka, postacie i otoczenie są wyobrażone. Ilustracja, reprodukcja pocztówki i fotografia VManteuffel są dostępne na licencji [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). W czytelni publikujemy wycinki dawnych druków, mapy i dokumentów. W niektórych tabelach zestawiono nagłówki i wiersze z różnych stron tej samej publikacji.
+**O opracowaniu** · Wydanie drugie, grudzień 2026 To niezależna kronika lokalna. W wydaniu drugim sprawdzono ponownie wszystkie źródła, poprawiono kilkanaście odczytów i dodano trzydzieści pozycji, w tym tekst przywileju z 1360 roku. Czego nie udało się ustalić, zebrano w części Tropy do sprawdzenia. Tekst opracowano z pomocą sztucznej inteligencji na podstawie wymienionych materiałów. Ilustrację otwierającą wykonano z pomocą AI na podstawie widokówki udostępnionej przez JakubEdit. Kolorystyka, postacie i otoczenie są wyobrażone. Ilustracja i reprodukcja pocztówki są dostępne na licencji [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), fotografia VManteuffel na licencji [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). W czytelni publikujemy wycinki dawnych druków, mapy i dokumentów. W niektórych tabelach zestawiono nagłówki i wiersze z różnych stron tej samej publikacji.

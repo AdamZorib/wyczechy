@@ -16,7 +16,7 @@ one('#close').onclick=()=>modal.close();
 modal.onclick=e=>{if(e.target===modal){let r=modal.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)modal.close()}};
 one('#credit').onclick=()=>show('O ilustracji','<p>Ilustrację otwierającą wykonano z pomocą AI na podstawie <a href="#ref-karta">widokówki udostępnionej przez JakubEdit</a>. Kolorystyka, postacie i otoczenie są wyobrażone. Ilustracja, reprodukcja pocztówki i <a href="#ref-palac">fotografia VManteuffel</a> są dostępne na licencji <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</p><a href="#doc-karta">Zobacz dawną pocztówkę</a>');
 const filters=all('[data-filter]'),sources=all('#zrodla li');
-function filter(by){sources.forEach(li=>li.hidden=by!=='ALL'&&li.dataset.type!==by);filters.forEach(b=>b.setAttribute('aria-pressed',String(by===b.dataset.filter)))}
+function filter(by){sources.forEach(li=>li.hidden=by!=='ALL'&&li.dataset.type!==by&&li.dataset.check!==by);filters.forEach(b=>b.setAttribute('aria-pressed',String(by===b.dataset.filter)))}
 filters.forEach(b=>b.onclick=()=>filter(b.dataset.filter));
 const figures=all('figure');
 let docIndex=0;

@@ -43,3 +43,5 @@ dialog{background:var(--paper);width:min(620px,93vw);max-height:88dvh;max-width:
 @media(min-width:1151px) and (max-width:1290px){header .wrap{width:93%;gap:1.3vw}header .brand{font-size:1.54rem}nav{gap:1.4vw;font-size:.92rem}}
 @media(max-width:455px){header .brand{font-size:1.26rem}header .wrap{width:93%}header .brand svg{width:32px}.intro .former{font-size:1.28rem}}
 @media(max-width:368px){header .brand{font-size:1.1rem}.tools button{width:32px}.families{grid-template-columns:1fr 1fr}.actions{gap:10px}}
+.chk{display:inline-block;margin-left:.25em;padding:1px 8px;border-radius:3px;font:700 .74rem/1.7 DM,sans-serif;letter-spacing:.02em;white-space:normal}.chk.ok{background:#e3ead8;color:#2c5140}.chk.no{background:#f3dfc4;color:#7a4312}
+@media print{.chk{border:1px solid #999;background:none!important;color:black!important}}
