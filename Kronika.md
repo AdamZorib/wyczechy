@@ -8,7 +8,7 @@ Kiedy trzeba było wskazać granicę ziemi człuchowskiej, wśród ludzi gotowyc
 
 ### Cztery imiona i pięćdziesiąt włók
 
-Wystarczy wyjechać z Czarnego drogą na Człuchów, by dotrzeć do Wyczechów. Dzisiejsza szosa przecina okolicę zasiedloną na długo przed powstaniem zachowanych dokumentów. Gminny program opieki nad zabytkami wylicza w obrębie wsi dziewięć stanowisk archeologicznych: osady pradziejowe, wczesnośredniowieczne i późnośredniowieczne. Nie wiemy, czy przez cały ten czas domy stały w tym samym miejscu. [81](https://bip.czarne.pl/pobierz/3140) [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html)
+Wystarczy wyjechać z Czarnego drogą na Człuchów, by dotrzeć do Wyczech. Dzisiejsza szosa przecina okolicę zasiedloną na długo przed powstaniem zachowanych dokumentów. Gminny program opieki nad zabytkami wylicza w obrębie wsi dziewięć stanowisk archeologicznych: osady pradziejowe, wczesnośredniowieczne i późnośredniowieczne. Nie wiemy, czy przez cały ten czas domy stały w tym samym miejscu. [81](https://bip.czarne.pl/pobierz/3140) [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html)
 
 **5 października 1360 roku** w Malborku wielki mistrz Winrich von Kniprode wystawił przywilej dla czterech ludzi. Tekst ogłosił drukiem w 1921 roku Paul Panske. Odbiorcami byli „Kayand und Woyczech von Polnitz, Mycolai und Clawse”. Dostali wieś Geylenfelde, która miała liczyć pięćdziesiąt włók, na prawie chełmińskim, dziedzicznie i na zawsze. Gdyby pomiar wykazał mniej, zakon nie zamierzał niczego dopełniać. [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
@@ -24,7 +24,7 @@ Tak nadanie streścił w 1926 roku Friedrich Lorentz. Pisze „Pollnitz” przez
 
 Lorentz zaliczył Geglenfelde do pięciu dóbr w południowo-zachodniej części komturstwa, które jego zdaniem pozostawały w rękach słowiańskich. Obok wymienił Raciniewo. To wniosek badacza; sam przywilej o pochodzeniu odbiorców nie mówi nic. [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=55) [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
-W gminnym opisie sołectwa zdanie o powstaniu wsi w drugiej połowie XVI wieku sąsiaduje z wiadomością o nadaniu z 1360 roku. Dokumenty rozstrzygają to na rzecz daty wcześniejszej. 28 października 1374 roku komtur człuchowski wystawił przywilej dla Nadziejewa. Wśród świadków, zaraz po braciach zakonnych, stoi „unsir getruwen Clawko von Geylenfelde”, nasz wierny Clawko z Wyczechów. Kolejny ślad prowadzi z Wyczechów do Klausfelde, dzisiejszego Jaromierza. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=55) [75](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087)
+W gminnym opisie sołectwa zdanie o powstaniu wsi w drugiej połowie XVI wieku sąsiaduje z wiadomością o nadaniu z 1360 roku. Dokumenty rozstrzygają to na rzecz daty wcześniejszej. 28 października 1374 roku komtur człuchowski wystawił przywilej dla Nadziejewa. Wśród świadków, zaraz po braciach zakonnych, stoi „unsir getruwen Clawko von Geylenfelde”, nasz wierny Clawko z Wyczech. Kolejny ślad prowadzi z Wyczech do Klausfelde, dzisiejszego Jaromierza. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=55) [75](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087)
 
 ### Czterdzieści włók, w tym szesnaście kupionych
 
@@ -34,13 +34,13 @@ W dokumencie nr 141, wydanym przez Paula Panskego, Claws z Geylenfelde otrzymał
 
 U dołu s. 149 wydawca postawił pytajnik przy roku 1382. W tekście nadania czytamy o Clawsie z Geylenfelde. Powierzchnię dóbr zapisano cyframi rzymskimi. [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
-Jak datować przywilej? W zachowanym przekazie data odpowiada rokowi 1372. Wydawca opatrzył ją wykrzyknikiem, a nad dokumentem zaproponował **3 grudnia 1382 roku** ze znakiem zapytania. Także powiązanie tego Clawsa z ostatnim spośród czterech odbiorców nadania Wyczechów w 1360 roku przedstawił jako przypuszczenie. Lorentz przyjął rok 1382. Warto zachować ostrożność Panskego. [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=55)
+Jak datować przywilej? W zachowanym przekazie data odpowiada rokowi 1372. Wydawca opatrzył ją wykrzyknikiem, a nad dokumentem zaproponował **3 grudnia 1382 roku** ze znakiem zapytania. Także powiązanie tego Clawsa z ostatnim spośród czterech odbiorców nadania Wyczech w 1360 roku przedstawił jako przypuszczenie. Lorentz przyjął rok 1382. Warto zachować ostrożność Panskego. [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=55)
 
 ![Rok z wykrzyknikiem](assets/klausfeld2.jpg)
 
-W drugim wierszu widać zapis odpowiadający rokowi 1372. W komentarzu poniżej Paul Panske odsyła do przywileju dla Wyczechów, dokumentu nr 76. [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+W drugim wierszu widać zapis odpowiadający rokowi 1372. W komentarzu poniżej Paul Panske odsyła do przywileju dla Wyczech, dokumentu nr 76. [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
-3 stycznia 1390 roku człowiek o tym imieniu wystąpił daleko od domu. W sporze o granicę między biskupem warmińskim a zakonem obie strony wybrały rozjemców. Zakon reprezentowali kapłan Johannes z Malborka i „Clawke vom Geylenfelde”, w łacińskiej części dokumentu *Nicolaus de Geylenfeld*. Że to ten sam Clawko, jest wnioskiem z imienia i nazwy. Wydawcy opisu granicy podają, że sędzia ziemski Klauco z Wyczechów występuje w źródłach w latach 1360–1409. [62](https://archive.org/details/codexdiplomatic00ermlgoog) [3](https://zapiskihistoryczne.pl/files/issues/f2de2d610f5c6ddbed0be3d3c433cdf8_ZH_2018_83-2_06_Dlugokecki_Siminski_N.pdf#page=18)
+3 stycznia 1390 roku człowiek o tym imieniu wystąpił daleko od domu. W sporze o granicę między biskupem warmińskim a zakonem obie strony wybrały rozjemców. Zakon reprezentowali kapłan Johannes z Malborka i „Clawke vom Geylenfelde”, w łacińskiej części dokumentu *Nicolaus de Geylenfeld*. Że to ten sam Clawko, jest wnioskiem z imienia i nazwy. Wydawcy opisu granicy podają, że sędzia ziemski Klauco z Wyczech występuje w źródłach w latach 1360–1409. [62](https://archive.org/details/codexdiplomatic00ermlgoog) [3](https://zapiskihistoryczne.pl/files/issues/f2de2d610f5c6ddbed0be3d3c433cdf8_ZH_2018_83-2_06_Dlugokecki_Siminski_N.pdf#page=18)
 
 ### Sędzia, Marcin i ludzie z lasu
 
@@ -52,7 +52,7 @@ Na liście osób gotowych złożyć przysięgę widnieją obok siebie Clauco i M
 
 Nazwa urywa się na końcu wiersza. Cztery ostatnie litery przeszły do następnego wiersza druku. [3](https://zapiskihistoryczne.pl/files/issues/f2de2d610f5c6ddbed0be3d3c433cdf8_ZH_2018_83-2_06_Dlugokecki_Siminski_N.pdf#page=18)
 
-Dalej lista zmienia charakter. Po urzędnikach i mieszczanach pojawiają się mieszkańcy okolicznych wsi wymienieni całymi grupami. Wśród nich *dy butener von Geilenfelt*, bartnicy z Wyczechów. Zajmowali się pszczołami w leśnych barciach. Można zrozumieć, dlaczego w sprawie granicy liczyło się zdanie ludzi, którzy znali drzewa i drogi w lesie. Pisarz nie uznał jednak za potrzebne zanotować ich imion. [3](https://zapiskihistoryczne.pl/files/issues/f2de2d610f5c6ddbed0be3d3c433cdf8_ZH_2018_83-2_06_Dlugokecki_Siminski_N.pdf#page=18)
+Dalej lista zmienia charakter. Po urzędnikach i mieszczanach pojawiają się mieszkańcy okolicznych wsi wymienieni całymi grupami. Wśród nich *dy butener von Geilenfelt*, bartnicy z Wyczech. Zajmowali się pszczołami w leśnych barciach. Można zrozumieć, dlaczego w sprawie granicy liczyło się zdanie ludzi, którzy znali drzewa i drogi w lesie. Pisarz nie uznał jednak za potrzebne zanotować ich imion. [3](https://zapiskihistoryczne.pl/files/issues/f2de2d610f5c6ddbed0be3d3c433cdf8_ZH_2018_83-2_06_Dlugokecki_Siminski_N.pdf#page=18)
 
 ![Bartnicy z dwóch sąsiednich wsi](assets/bartnicy.webp)
 
@@ -72,7 +72,7 @@ W tej samej wsi, *eodem*, Jakub Becker wykazał osiem łanów, z których cztery
 
 ![Trzy wsie jednego dziedzica](assets/herbarz.webp)
 
-Herbarz pod nazwiskiem Luzińskich von Walde zestawia dawne nazwy Łoży, Raciniewa i Wyczechów. W ostatniej nazwie warto zwrócić uwagę na pisownię Gilgenfeld. [6](https://bc.radom.pl/Content/44457/53-2764.pdf#page=137)
+Herbarz pod nazwiskiem Luzińskich von Walde zestawia dawne nazwy Łoży, Raciniewa i Wyczech. W ostatniej nazwie warto zwrócić uwagę na pisownię Gilgenfeld. [6](https://bc.radom.pl/Content/44457/53-2764.pdf#page=137)
 
 ### Gdzie stała świątynia
 
@@ -82,7 +82,7 @@ Tuż przy nazwie wsi poborca dopisał, że jest w niej kościół. Jeszcze więc
 
 Pierwsze słowa następnego wpisu w rejestrze z 1570 roku pozwalają odczytać zasięg parafii. [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
 
-Ernst Bahr, rekonstruując granice dekanatów, zaliczył Wyczechy i Raciniewo do Łoży zarówno w 1570, jak i w 1653 roku. Dla roku 1570 powołał jednak stronę rejestru z wpisami Łoży i Raciniewa, a wpis Wyczechów stoi kilka stron wcześniej i mówi o własnym kościele. Dla wcześniejszej daty zachowujemy więc brzmienie rejestru; zdanie Bahra może dotyczyć 1653 roku. W rejestrze podatkowym z 1682 roku, który Bahr streszcza, Geglenfelde stoi wśród wsi szlacheckich okręgu człuchowskiego. [7](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=158) [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
+Ernst Bahr, rekonstruując granice dekanatów, zaliczył Wyczechy i Raciniewo do Łoży zarówno w 1570, jak i w 1653 roku. Dla roku 1570 powołał jednak stronę rejestru z wpisami Łoży i Raciniewa, a wpis Wyczech stoi kilka stron wcześniej i mówi o własnym kościele. Dla wcześniejszej daty zachowujemy więc brzmienie rejestru; zdanie Bahra może dotyczyć 1653 roku. W rejestrze podatkowym z 1682 roku, który Bahr streszcza, Geglenfelde stoi wśród wsi szlacheckich okręgu człuchowskiego. [7](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=158) [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
 
 Pozostaje pytanie o tutejszy kościół ewangelicki. Według badań Aleksandra Klempa powstał pod koniec XVI albo w pierwszej połowie XVII wieku i zanikł po 1653 roku. Słownik geograficzny w haśle o Łoży przekazuje, że Raciniewo i „Gilgenfeld” dawały dawniej proboszczowi w Łoży tacę, ale w Gilgenfeldzie „luterscy mieszkańcy zbór sobie wystawili i nie chcieli dla tego nic płacić”. Nie wiadomo, czy zbór stał dokładnie tam, gdzie poprzednia świątynia. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [63](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/763)
 
@@ -99,7 +99,7 @@ W 1718 roku majątek zmienił właściciela, pozostając w rodzinie. Tak podają
 
 ### Elżbieta i Piotr Ewald
 
-Elżbieta Perpetua, zapisywana też jako Petronela, była wdową po Broniewskim. Wyczechy odkupił od niej Peter Ewald von Manteuffel-Kiełpiński. Tak przedstawiają transakcję oba opracowania. Nie podają ceny ani warunków spłaty i nie wskazują dokumentu. W pruskim wykazie z lat 1774–1776 wypisu z księgi hipotecznej dla Łoży i Wyczechów nie ma. Tę datę, podobnie jak późniejszą sprzedaż z 1804 roku, znamy więc wyłącznie z drugiej ręki. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/) [11](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33)
+Elżbieta Perpetua, zapisywana też jako Petronela, była wdową po Broniewskim. Wyczechy odkupił od niej Peter Ewald von Manteuffel-Kiełpiński. Tak przedstawiają transakcję oba opracowania. Nie podają ceny ani warunków spłaty i nie wskazują dokumentu. W pruskim wykazie z lat 1774–1776 wypisu z księgi hipotecznej dla Łoży i Wyczech nie ma. Tę datę, podobnie jak późniejszą sprzedaż z 1804 roku, znamy więc wyłącznie z drugiej ręki. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/) [11](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33)
 
 Dwa człony nazwiska potrafią zmylić podczas poszukiwań. W polskich opisach występują Manteufflowie i Kiełpińscy, w historii transakcji nazwiska łączy się ze sobą, a w późniejszym pruskim spisie właścicieli pojawia się krótsza forma *von Manteuffel*. Najpewniejszą wskazówką jest wówczas para nazw miejscowych, która powraca w wykazach przez całe pokolenia. To Loosen i Geglenfelde. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [11](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33)
 
@@ -122,7 +122,7 @@ Pruski wykaz wasali z lat 1774–1776 odpowiada na pytanie, gdzie mieszkał ówc
 
 Pozycja 555 zawiera dobra ojca, miejsce jego zamieszkania i wykaz synów. W pozycji 556 wraca imię Franz. [11](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33)
 
-Młodszy Franz miał trzydzieści lat i gospodarował w Olszanowie. Starszy od niego Karl, kapitan w stanie spoczynku, dzierżawił pod Gdańskiem „Cartensche Häuser”, a więc domy, nie dobra ziemskie. August i Ludwig byli porucznikami; pierwszego zapisano przy Frankfurcie, drugiego przy Głogowie. Właśnie dzięki wiekowi można odróżnić dwóch Franzów i zrozumieć, dlaczego obok Wyczechów w miejscowych dziejach występują obie sąsiednie wsie. Przy Olszanowie wykaz wylicza kolejnych posiadaczy: Joachim von Manteufel, od 1756 roku jego syn Joachim Ernst, od 1759 Ignatius von Wieziolowski, od 1772 Franz Ewald von Manteufel. [11](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html)
+Młodszy Franz miał trzydzieści lat i gospodarował w Olszanowie. Starszy od niego Karl, kapitan w stanie spoczynku, dzierżawił pod Gdańskiem „Cartensche Häuser”, a więc domy, nie dobra ziemskie. August i Ludwig byli porucznikami; pierwszego zapisano przy Frankfurcie, drugiego przy Głogowie. Właśnie dzięki wiekowi można odróżnić dwóch Franzów i zrozumieć, dlaczego obok Wyczech w miejscowych dziejach występują obie sąsiednie wsie. Przy Olszanowie wykaz wylicza kolejnych posiadaczy: Joachim von Manteufel, od 1756 roku jego syn Joachim Ernst, od 1759 Ignatius von Wieziolowski, od 1772 Franz Ewald von Manteufel. [11](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html)
 
 ### Jedenaście dymów
 
@@ -142,7 +142,7 @@ W drugiej połowie XIX wieku właściciel większej części tutejszych gruntów
 
 Według opisu przedrukowanego na stronie gminy w 1821 roku rozpoczęto regulację stosunków między gospodarstwami chłopskimi a dworem. Wieś wydzielono z majątku. W późniejszych spisach spotkamy dwa urzędowe określenia. *Landgemeinde* oznacza gminę wiejską, *Gutsbezirk* osobny obszar dworski. Ich granice miały znaczenie przy rozliczaniu ziemi i ludności przez następne sto lat. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [18](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
-W słowniku z 1835 roku J. C. Müller zmieścił opis całych Wyczechów w trzech linijkach. Przy nagłówku *Geglenfelde* odczytujemy 14 domów i 129 mieszkańców. Sprawy sądowe kierowały ludzi do Czarnego, pocztę wskazano w Człuchowie, a przy skrócie *Ksp.*, czyli parafia, widnieje Ruthenberg. [13](https://sbc.org.pl/Content/657990/PDF/Ea62-1835-02-0001.pdf#page=154)
+W słowniku z 1835 roku J. C. Müller zmieścił opis całych Wyczech w trzech linijkach. Przy nagłówku *Geglenfelde* odczytujemy 14 domów i 129 mieszkańców. Sprawy sądowe kierowały ludzi do Czarnego, pocztę wskazano w Człuchowie, a przy skrócie *Ksp.*, czyli parafia, widnieje Ruthenberg. [13](https://sbc.org.pl/Content/657990/PDF/Ea62-1835-02-0001.pdf#page=154)
 
 ![Czternaście domów w słowniku Müllera](assets/muller.webp)
 
@@ -187,7 +187,7 @@ Zupełnie inną skalę pokazuje sierpniowe ogłoszenie z 1869 roku. Spadkobiercy
 
 W punkcie 112 pogrubiono termin spotkania i dzień ogłoszenia rozstrzygnięcia. Numer hipoteczny identyfikuje nieruchomość. [17](https://pbc.gda.pl/Content/75418/Nr_031_1.pdf#page=4)
 
-### Dlaczego akt z Wyczechów jest w księdze Łoży
+### Dlaczego akt z Wyczech jest w księdze Łoży
 
 18 czerwca 1874 roku zorganizowano okręg urzędowy Loosen. Pierwszym naczelnikiem został na sześć lat Rieck, właściciel dóbr w Geglenfelde. W styczniu 1876 roku podpisał jako urzędnik stanu cywilnego pierwszy akt w księdze zgonów. Zmarła 86-letnia wdowa po pasterzu; zgon zgłosił jej syn, robotnik, który nie umiał pisać. W listopadzie 1884 roku, po śmierci Riecka, na drugiego zastępcę urzędnika powołano Schmidta, przełożonego obszaru dworskiego w Łoży. [18](https://www.territorial.de/pommern/schlocha/loosen.htm) [19](https://metryki.genealodzy.pl/id5347) [20](https://pbc.gda.pl/Content/76306/Nr_48.pdf#page=2)
 
@@ -211,7 +211,7 @@ Spis z grudnia 1885 roku pokazał, jak różniło się życie po obu stronach ad
 
 Na widokówce z napisem „Gruss aus Geglenfelde” kilka osób pozuje przed jasnym budynkiem. Dwie postacie siedzą nisko na trawniku. Nad koronami młodych drzew widać ząbkowane zwieńczenie fasady. [25](https://commons.wikimedia.org/wiki/File:Obrazzwyczechff.jpg)
 
-![Pozdrowienia z Wyczechów](assets/karta.webp)
+![Pozdrowienia z Wyczech](assets/karta.webp)
 
 Widok od strony ogrodu. Pod fotografią nadawca wykorzystał wolne miejsce na wiadomość. Nie ustalono daty wykonania zdjęcia ani nazwisk osób na trawniku. [25](https://commons.wikimedia.org/wiki/File:Obrazzwyczechff.jpg)
 
@@ -307,7 +307,7 @@ Ilustracja nr 6 na stronie 66 atlasu wydanego w Lipsku w 1940 roku. Rok druku je
 
 ### Dwie liczby dla jednego roku
 
-Spis z 16 czerwca 1925 roku dał dwie odpowiedzi na pytanie o ludność Wyczechów. Gminna historia i zestawienie Michaela Rademachera podają 178 osób. W pruskim leksykonie gmin, w wierszu 30 na stronie 18, widnieje 275 osób. Taką samą liczbę przytaczają AGoFF i szkic rodzinny. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [35](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [34](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [58](https://agoff.de/?p=94682) [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article)
+Spis z 16 czerwca 1925 roku dał dwie odpowiedzi na pytanie o ludność Wyczech. Gminna historia i zestawienie Michaela Rademachera podają 178 osób. W pruskim leksykonie gmin, w wierszu 30 na stronie 18, widnieje 275 osób. Taką samą liczbę przytaczają AGoFF i szkic rodzinny. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [35](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [34](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [58](https://agoff.de/?p=94682) [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article)
 
 Sprawę rozstrzyga rocznik pruskiego urzędu statystycznego z 1927 roku. W wykazie obszarów dworskich powiatu pod numerem 18 stoi Geglenfelde: 489 hektarów 82 ary 50 metrów kwadratowych i **178** mieszkańców według spisu z 1925 roku. Liczba 178 dotyczy zatem samego majątku. Liczba 275 to gmina w granicach z 1 grudnia 1930 roku, czyli wieś razem z majątkiem, który włączono do niej **30 września 1928 roku**. [72](https://archive.org/details/zpsl-67) [34](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [18](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
@@ -346,7 +346,7 @@ W marcu 1929 roku berliński tygodnik „Ostland” przytoczył za gazetą „De
 
 Tekst jest przytoczeniem z innej gazety. Autor opisuje sytuację w powiecie z perspektywy pracodawcy. Wspomina dwanaście rodzin opuszczających jedną wieś, ale nie podaje jej nazwy. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10.24926924/page/n14/mode/1up)
 
-Pola wokół Wyczechów obsiewano żytem i owsem. Osobną gałęzią produkcji były ziemniaki przeznaczone do dalszego sadzenia. Tekst na stronie gminy podaje, że tutejsze sadzeniaki były znane poza granicami kraju już w 1930 roku. Po latach rolnicza specjalizacja gospodarstwa pojawiła się nawet w książce telefonicznej. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [42](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
+Pola wokół Wyczech obsiewano żytem i owsem. Osobną gałęzią produkcji były ziemniaki przeznaczone do dalszego sadzenia. Tekst na stronie gminy podaje, że tutejsze sadzeniaki były znane poza granicami kraju już w 1930 roku. Po latach rolnicza specjalizacja gospodarstwa pojawiła się nawet w książce telefonicznej. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [42](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
 
 ### Wieś na mapie z 1935 roku
 
@@ -358,7 +358,7 @@ Majątek po zachodniej stronie, pomnik przy skrzyżowaniu na północy, staw w p
 
 Drugi wycinek tego samego arkusza pokazuje Łożę, oznaczoną jako Loosen, i leżące na południe od niej Raciniewo, czyli Ruthenberg. Przy zachodnim krańcu Łoży mapa ma napis „Mackensenmühle”; o młynie pisze Kronika Łoży. W interaktywnym schemacie poniżej można przełączać nazwy wszystkich siedmiu miejscowości. [39](http://igrek.amzp.pl/details.php?id=7233) [89](https://adamzorib.github.io/loza/) [40](https://adamzorib.github.io/biernatka/)
 
-![Po wschodniej stronie Wyczechów](assets/mapa.webp)
+![Po wschodniej stronie Wyczech](assets/mapa.webp)
 
 Fragment arkusza 2368 z Łożą i Raciniewem pochodzi z materiału kartograficznego wykorzystanego w Kronice Biernatki. [39](http://igrek.amzp.pl/details.php?id=7233)
 
@@ -372,7 +372,7 @@ Tu w porządku alfabetycznym należałoby szukać nazwy Geglenfelde. Wykaz nie w
 
 ![Szkoła w Łoży](assets/loza1927.jpg)
 
-Czwarty wiersz od dołu na s. 74. Wśród 57 uczniów szkoły w Łoży mogli być uczniowie z Wyczechów. Ich miejsca zamieszkania nie wpisano. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112)
+Czwarty wiersz od dołu na s. 74. Wśród 57 uczniów szkoły w Łoży mogli być uczniowie z Wyczech. Ich miejsca zamieszkania nie wpisano. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112)
 
 W spisie akt przechowywanych w Pile sprawa budowy nowej szkoły w Wyczechach obejmuje lata 1935–1940. Kolejna teczka pochodzi z lat 1938–1941. Zachowały się opisy katalogowe. Treści obu teczek nie udostępniono w postaci skanów. [91](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/16659647) [92](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/16659676)
 
@@ -394,7 +394,7 @@ Książka telefoniczna pozwala dopisać do historii miejscowości imię Elisabet
 
 W lutym 1945 roku przez okolicę przeszedł front. Walki pod Olszanowem i Bińczem opisuje, ze źródłami, Kronika Bińcza. [88](https://adamzorib.github.io/bincze/)
 
-## 1945–2026 · Z Adamowa do Wyczechów
+## 1945–2026 · Z Adamowa do Wyczech
 
 Po wojnie gospodarstwa wokół Czarnego podlegały komendanturze w Wyczechach. W miejscowej pamięci pozostał życzliwy dla pierwszych osadników kapitan. Zapamiętano, że był Czechem. Jego nazwiska nie podano. [4](https://czarne.pl/solectwo-wyczechy-loza.html)
 
@@ -413,7 +413,7 @@ Pozycja 26: nazwa polska, dopełniacz z przymiotnikiem i dawna nazwa niemiecka. 
 5 sierpnia 1948 roku w wykazie gminy Łoża z siedzibą w Biskupnicy zestawiono nazwy Wyczechy i Geglenfelde. Wiersz wyżej stoi osiedle Gockowy, dawne Gotzkau. Gromada Wyczechy nie ma w wykazie miejscowości przynależnych. [46](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
 
 > **Do Wyczechów czy do Wyczech?**  
-> W lokalnych tekstach można spotkać obie formy. Urzędowe wykazy podają końcówkę „-chów” i przymiotnik „wyczeski”, i to już od 1947 roku. Stąd tytuł tej kroniki. Regionalna opowieść łączy polską nazwę z imieniem Woyczech z przywileju z 1360 roku. Rozporządzenie tej etymologii nie objaśnia, a źródła sprzed 1945 roku polskiej nazwy wsi nie znają: Słownik geograficzny ma tylko hasło Geglenfelde. [51](https://bg.pw.edu.pl/dane/dokumenty/spis_miejscowosci_polskich_2019.pdf#page=2308) [75](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [45](https://monitorpolski.gov.pl/M1948014005501.pdf#page=4) [63](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/763)
+> W lokalnych tekstach można spotkać obie formy. Urzędowe wykazy podają końcówkę „-chów” i przymiotnik „wyczeski”, i to już od 1947 roku. Mieszkańcy mówią jednak „do Wyczech” i tę miejscową formę przyjmuje ta kronika. Regionalna opowieść łączy polską nazwę z imieniem Woyczech z przywileju z 1360 roku. Rozporządzenie tej etymologii nie objaśnia, a źródła sprzed 1945 roku polskiej nazwy wsi nie znają: Słownik geograficzny ma tylko hasło Geglenfelde. [51](https://bg.pw.edu.pl/dane/dokumenty/spis_miejscowosci_polskich_2019.pdf#page=2308) [75](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [45](https://monitorpolski.gov.pl/M1948014005501.pdf#page=4) [63](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/763)
 
 ### Kiedy w Wyczechach załatwiano sprawy sąsiadów
 
@@ -435,13 +435,13 @@ Po przejęciu gruntów od radzieckiej administracji wojskowej w Wyczechach urzą
 
 Według opisu archiwalnego w aktach koszalińskiej delegatury Najwyższej Izby Kontroli z lat 1968–1969 miejscowa szkoła pojawia się obok szkół ze Szczecinka, Czarnego i Człuchowa. Kontrolerów interesowało wychowanie techniczne. To ślad działalności szkoły jeszcze przed budową nowego obiektu z halą sportową, którą opracowanie gminne umieszcza w latach siedemdziesiątych. Szkoła Podstawowa w Wyczechach działa do dziś. W 2017 roku z sześcioletniej stała się ośmioletnią. [49](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/14311644) [4](https://czarne.pl/solectwo-wyczechy-loza.html) [87](https://bip.czarne.pl/dokumenty/3814) [82](https://bip.czarne.pl/pobierz/13669)
 
-Jak wyglądały szkolne dojazdy z perspektywy sąsiedniej wsi? W lutym 1986 roku mieszkańcy mówili o trudnościach z dowozem zimą. U nich były cztery klasy, starsi uczniowie jeździli do Wyczechów. W maju 2001 roku Bińcze było jeszcze filią tutejszej szkoły. We wrześniu tamtejsze dzieci rozpoczęły naukę pod opieką stowarzyszenia. [100](https://bibliotekacyfrowa.eu/Content/3557/Image001.pdf#page=8) [104](https://bibliotekacyfrowa.eu/Content/7498/Image001.pdf#page=8) [105](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=2)
+Jak wyglądały szkolne dojazdy z perspektywy sąsiedniej wsi? W lutym 1986 roku mieszkańcy mówili o trudnościach z dowozem zimą. U nich były cztery klasy, starsi uczniowie jeździli do Wyczech. W maju 2001 roku Bińcze było jeszcze filią tutejszej szkoły. We wrześniu tamtejsze dzieci rozpoczęły naukę pod opieką stowarzyszenia. [100](https://bibliotekacyfrowa.eu/Content/3557/Image001.pdf#page=8) [104](https://bibliotekacyfrowa.eu/Content/7498/Image001.pdf#page=8) [105](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=2)
 
 Dzieci z pobliskich wsi i osiedli przywoził zakładowy autokar. Bywało, że pod szkołę podjeżdżał pojazd nazywany przez mieszkańców **„bonanzą”**. Była to naczepa przystosowana do przewozu pasażerów. Poza godzinami lekcji zakładowy transport pozwalał rodzinom pojechać na zawody, imprezy kulturalne i wycieczki. [4](https://czarne.pl/solectwo-wyczechy-loza.html)
 
 ### Cztery wiązałki na rzepaku
 
-W 1967 roku gazety opisywały zarówno zbiórkę pieniędzy na szkoły, jak i pracę na polach Wyczechów. Do 20 lutego mieszkańcy całej gromady zebrali 20 065 zł na Społeczny Fundusz Budowy Szkół i Internatów. Plan przekroczyli o 65 zł. Zapis dotyczy wpłat na fundusz. Nie ma w nim informacji, na budowę której szkoły trafiły pieniądze. [94](https://bibliotekacyfrowa.eu/Content/66581/PDF/72566-0001.pdf#page=1)
+W 1967 roku gazety opisywały zarówno zbiórkę pieniędzy na szkoły, jak i pracę na polach Wyczech. Do 20 lutego mieszkańcy całej gromady zebrali 20 065 zł na Społeczny Fundusz Budowy Szkół i Internatów. Plan przekroczyli o 65 zł. Zapis dotyczy wpłat na fundusz. Nie ma w nim informacji, na budowę której szkoły trafiły pieniądze. [94](https://bibliotekacyfrowa.eu/Content/66581/PDF/72566-0001.pdf#page=1)
 
 W lipcu reporter zastał brygadę PGR na pięćdziesięciu hektarach rzepaku. Cztery wiązałki rozpoczęły zbiór jeszcze przed pełną dojrzałością nasion, żeby zdążyć przed żniwami zbóż. Gospodarstwo zajmowało się między innymi produkcją kwalifikowanego ziarna siewnego na ponad pięciuset hektarach. [95](https://bibliotekacyfrowa.eu/Content/66687/PDF/72699-0011.pdf#page=3)
 
@@ -453,7 +453,7 @@ Reportaż rozróżnia to, co już zbudowano, i zamiary dyrekcji. W samych Wyczec
 
 ### Osiem kombajnów i wizyta z Warszawy
 
-Gminna historia wymienia czterech gości. Dla dwóch z nich znamy datę podróży po gospodarstwach regionu. **18 sierpnia 1977 roku** Edward Gierek i ówczesny sekretarz KC PZPR Józef Pińkowski odwiedzali żniwiarzy. Relacja wydrukowana następnego dnia wymienia Buchowo, Uniechówek i kompleks rolny Wyczechy. Tu osiem kombajnów brygady Jerzego Drozda zbierało zboże na dwustu hektarach. Z tekstu nie wynika, w której wsi leżało pole ani czy goście odwiedzili pałac. Przyjazdy Piotra Jaroszewicza i Stanisława Gucwy do samych Wyczechów pozostają do sprawdzenia. [97](https://www.wbc.poznan.pl/Content/567701/PDF/GW_1977_Wyd.A_0187.pdf#page=1) [4](https://czarne.pl/solectwo-wyczechy-loza.html)
+Gminna historia wymienia czterech gości. Dla dwóch z nich znamy datę podróży po gospodarstwach regionu. **18 sierpnia 1977 roku** Edward Gierek i ówczesny sekretarz KC PZPR Józef Pińkowski odwiedzali żniwiarzy. Relacja wydrukowana następnego dnia wymienia Buchowo, Uniechówek i kompleks rolny Wyczechy. Tu osiem kombajnów brygady Jerzego Drozda zbierało zboże na dwustu hektarach. Z tekstu nie wynika, w której wsi leżało pole ani czy goście odwiedzili pałac. Przyjazdy Piotra Jaroszewicza i Stanisława Gucwy do samych Wyczech pozostają do sprawdzenia. [97](https://www.wbc.poznan.pl/Content/567701/PDF/GW_1977_Wyd.A_0187.pdf#page=1) [4](https://czarne.pl/solectwo-wyczechy-loza.html)
 
 ### Gdzie po części, gdzie po pomoc w remoncie
 
@@ -463,11 +463,11 @@ W 1984 roku dziennikarz „Zbliżeń” zajął się stanem pałacu w Gockowie. 
 
 ### Wyczechy przeciwko reszcie gminy
 
-Latem 1988 roku na boisku w Bińczu rywalizowało dziewięć wsi. Wyczechy wygrały zawody strażackie, a w całym turnieju uplasowały się między Krzemieniewem a Bińczem, na drugim miejscu. Gazeta odnotowała nawet rozstrzygnięcie meczu Wyczechów z reprezentacją pozostałych miejscowości. Po rzutach karnych wygrała reszta gminy. [101](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8)
+Latem 1988 roku na boisku w Bińczu rywalizowało dziewięć wsi. Wyczechy wygrały zawody strażackie, a w całym turnieju uplasowały się między Krzemieniewem a Bińczem, na drugim miejscu. Gazeta odnotowała nawet rozstrzygnięcie meczu Wyczech z reprezentacją pozostałych miejscowości. Po rzutach karnych wygrała reszta gminy. [101](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8)
 
 ### Pałac, waga wozowa i stacja paliw
 
-24 lutego 1995 roku Agencja Własności Rolnej Skarbu Państwa ogłosiła pisemny przetarg na dzierżawę części mienia po zlikwidowanym PGR. Pierwszą pozycję zajmowały Wyczechy z powierzchnią 663,01 ha. Obok zespołu pałacowo-parkowego wymieniono dwie obory udojowe, cielętnik na 120 stanowisk, bukaciarnię na 100, chlewnię, magazyny, warsztat, stodołę, garaże, wagę wozową i stację paliw. Drugą pozycją była Łoża z 213,15 ha. Wymagane dla Wyczechów 15 tysięcy złotych stanowiło wadium. Ogłoszenie nie podaje wyniku przetargu ani wysokości uzgodnionego czynszu. [103](https://bibliotekacyfrowa.eu/Content/29346/29469-0001.pdf#page=4)
+24 lutego 1995 roku Agencja Własności Rolnej Skarbu Państwa ogłosiła pisemny przetarg na dzierżawę części mienia po zlikwidowanym PGR. Pierwszą pozycję zajmowały Wyczechy z powierzchnią 663,01 ha. Obok zespołu pałacowo-parkowego wymieniono dwie obory udojowe, cielętnik na 120 stanowisk, bukaciarnię na 100, chlewnię, magazyny, warsztat, stodołę, garaże, wagę wozową i stację paliw. Drugą pozycją była Łoża z 213,15 ha. Wymagane dla Wyczech 15 tysięcy złotych stanowiło wadium. Ogłoszenie nie podaje wyniku przetargu ani wysokości uzgodnionego czynszu. [103](https://bibliotekacyfrowa.eu/Content/29346/29469-0001.pdf#page=4)
 
 Przetarg wyznaczono na 15 marca na godzinę dziesiątą w Słupsku. Szczegóły wywieszono również w Czarnem i w siedzibie gospodarstwa w Wyczechach, telefon 23. W ofercie należało określić planowane zatrudnienie i inwestycje, a czynsz obliczyć w kwintalach pszenicy. Osobno wyceniano grunty, osobno budynki i budowle. [103](https://bibliotekacyfrowa.eu/Content/29346/29469-0001.pdf#page=4)
 
@@ -505,7 +505,7 @@ Fragment strony 8 protokołu. Wynik dotyczy głosowania radnych w czerwcu 2025 r
 
 ### Sześć dróg do jednej szkoły
 
-Na początku 2020 roku w Bińczu padł pomysł zachowania przedszkola jako filii szkoły w Wyczechach. To jeden z postulatów mieszkańców. Sprawozdanie gminy odnotowuje zakończenie działalności szkoły w Bińczu z dniem 31 sierpnia 2020 roku. Pięć lat później właśnie z Bińcza przyjeżdżała do Wyczechów największa grupa dzieci. [106](https://weekendfm.pl/?n=82314&slug=gmina_czarne-czy_szkola_w_binczu_w_gminie_czarne_zostanie_zamknieta) [107](https://bip.czarne.pl/dokumenty/6023) [82](https://bip.czarne.pl/pobierz/13669)
+Na początku 2020 roku w Bińczu padł pomysł zachowania przedszkola jako filii szkoły w Wyczechach. To jeden z postulatów mieszkańców. Sprawozdanie gminy odnotowuje zakończenie działalności szkoły w Bińczu z dniem 31 sierpnia 2020 roku. Pięć lat później właśnie z Bińcza przyjeżdżała do Wyczech największa grupa dzieci. [106](https://weekendfm.pl/?n=82314&slug=gmina_czarne-czy_szkola_w_binczu_w_gminie_czarne_zostanie_zamknieta) [107](https://bip.czarne.pl/dokumenty/6023) [82](https://bip.czarne.pl/pobierz/13669)
 
 *Uczniowie dowożeni do szkoły w Wyczechach · stan na 30 września*
 
@@ -604,7 +604,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **30 IX 1928** — Włączenie majątku do gminy wiejskiej. [18](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
-**1929** — Głos z Wyczechów w dyskusji o odpływie robotników. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10.24926924/page/n14/mode/1up)
+**1929** — Głos z Wyczech w dyskusji o odpływie robotników. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10.24926924/page/n14/mode/1up)
 
 **16 XII 1937** — Ukazuje się wiadomość o zawieszeniu wiechy na nowej szkole. [93](https://bibliotekacyfrowa.pl/Content/13884/PDF/document.pdf#page=12)
 
@@ -720,7 +720,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **Caspary, Robert** — Botanik, w sierpniu 1887 roku przejeżdżał przez wieś.
 
-**Clauco z Wyczechów** — Sędzia ziemski. Świadek w 1374 roku, rozjemca w 1390, wymieniony w opisie granicy.
+**Clauco z Wyczech** — Sędzia ziemski. Świadek w 1374 roku, rozjemca w 1390, wymieniony w opisie granicy.
 
 **Drozd, Jerzy** — Jego brygada zbierała zboże w sierpniu 1977 roku.
 
@@ -744,7 +744,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **Manteuffel-Kiełpiński, Piotr Ewald** — Według opracowań nabywca dóbr w 1718 roku.
 
-**Mertin z Wyczechów** — Występuje obok sędziego na liście świadków.
+**Mertin z Wyczech** — Występuje obok sędziego na liście świadków.
 
 **Mycolai i Claws** — Odbiorcy przywileju z 1360 roku. Claws dostał osobno osiem mórg łąki.
 
@@ -846,7 +846,7 @@ W 1887 roku botanik Robert Caspary wracał przez Wyczechy i hutę szkła w stron
 
 ### Łoża (Loosen)
 
-Tutaj mieściły się szkoła, urząd stanu cywilnego i centrala telefoniczna dla Wyczechów. Dziś obie wsie tworzą wspólne sołectwo. [16](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) [19](https://metryki.genealodzy.pl/id5347) [42](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up) [57](https://czarne-bip2.alfatv.pl/dokumenty/8918)
+Tutaj mieściły się szkoła, urząd stanu cywilnego i centrala telefoniczna dla Wyczech. Dziś obie wsie tworzą wspólne sołectwo. [16](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) [19](https://metryki.genealodzy.pl/id5347) [42](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up) [57](https://czarne-bip2.alfatv.pl/dokumenty/8918)
 
 ### Bińcze (Bärenwalde)
 
@@ -862,7 +862,7 @@ Przez Wyczechy i Domisław prowadziła szosa z Gockowa. W 1911 roku powiat otrzy
 
 ### Olszanowo (Elsenau)
 
-Tutaj gospodarował młodszy Franz von Manteuffel. W wykazie z 1789 roku Goldbeck wskazuje w tej wsi kościół dla Wyczechów. [11](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) [12](https://archive.org/details/10000859bsb/page/n207/mode/1up)
+Tutaj gospodarował młodszy Franz von Manteuffel. W wykazie z 1789 roku Goldbeck wskazuje w tej wsi kościół dla Wyczech. [11](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) [12](https://archive.org/details/10000859bsb/page/n207/mode/1up)
 
 ## Od majątku do cmentarza
 
@@ -909,7 +909,7 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
    Zeitschrift des Westpreußischen Geschichtsvereins, z. 66, 1926, s. 53. Omówienie nadania z 1360 r. i wzmianki z 1374 r. z odesłaniem do edycji Panskego, s. 90–91, 117. S. 54: Klausfelde nadane w 1382 r. Clausowi von Geglenfelde. S. 57: Geglenfelde wśród pięciu dóbr „w rękach słowiańskich”. O 50 włókach i służbie Lorentz nie pisze. — Sprawdzono na obrazie strony · XII 2026
 
 3. [Wiesław Długokęcki i Rafał Simiński, Opisy granicy państwa zakonu krzyżackiego w Prusach z Księstwem Słupskim z XIV i XV wieku](https://zapiskihistoryczne.pl/files/issues/f2de2d610f5c6ddbed0be3d3c433cdf8_ZH_2018_83-2_06_Dlugokecki_Siminski_N.pdf#page=18) · PL  
-   Zapiski Historyczne 83 (2018), z. 2, dokument 4, s. 186–187, przyp. 11, 12, 24 i 27. Datowanie na s. 174–175. DOI 10.15762/ZH.2018.27. Dwa wycinki tekstu źródłowego. Przyp. 11: Klauco z Wyczechów, sędzia ziemski, w źródłach 1360–1409, za K. Bruskim. — Sprawdzono na obrazie strony · XII 2026
+   Zapiski Historyczne 83 (2018), z. 2, dokument 4, s. 186–187, przyp. 11, 12, 24 i 27. Datowanie na s. 174–175. DOI 10.15762/ZH.2018.27. Dwa wycinki tekstu źródłowego. Przyp. 11: Klauco z Wyczech, sędzia ziemski, w źródłach 1360–1409, za K. Bruskim. — Sprawdzono na obrazie strony · XII 2026
 
 4. [Urząd Miasta i Gminy Czarne, Sołectwo Wyczechy–Łoża](https://czarne.pl/solectwo-wyczechy-loza.html) · PL  
    Według książki T. Gasztolda, W. i M. Zybajłów, Miasto i gmina Czarne. Zarys dziejów, 2001. Szkoła, wojna, osadnictwo, gospodarstwo państwowe. Wątpliwości co do dat zaznaczono w tekście. — Sprawdzono w tekście strony · XII 2026
@@ -921,7 +921,7 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
    T. XV, Warszawa 1912, s. 129, hasło Luzińscy von Walde. Maciej a Walde w trzech wsiach powiatu człuchowskiego. — Sprawdzono na obrazie strony · XII 2026
 
 7. [Ernst Bahr, Die Verwaltungsgebiete Königlich-Preußens 1454–1772](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=158) · DE  
-   Zeitschrift des Westpreußischen Geschichtsvereins, z. 74, 1938, s. 101 i 158. S. 101: Geglenfelde wśród wsi szlacheckich rejestru z 1682 r. S. 158: przynależność do Łoży w 1570 i 1653 r., z powołaniem strony rejestru, na której wpisu Wyczechów nie ma. — Sprawdzono na obrazie strony · XII 2026
+   Zeitschrift des Westpreußischen Geschichtsvereins, z. 74, 1938, s. 101 i 158. S. 101: Geglenfelde wśród wsi szlacheckich rejestru z 1682 r. S. 158: przynależność do Łoży w 1570 i 1653 r., z powołaniem strony rejestru, na której wpisu Wyczech nie ma. — Sprawdzono na obrazie strony · XII 2026
 
 8. [Łukasz Sikorra, Geglenfelde (Wyczechy) – evangelischer Friedhof](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) · DE  
    Dzieje kościoła według A. Klempa, s. 219, karty cmentarza z 1992 r. i wykazów dóbr. Informacje o cmentarzu odnoszą się do daty sporządzenia karty. Tam też almanach parafialny z 1913 r., księgi adresowe dóbr z lat 1891–1922 i wiadomość o robotnikach przymusowych. — Sprawdzono w tekście strony · XII 2026
@@ -1143,7 +1143,7 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
    Wykaz według stanu z 30 VI 2026, s. 11: „Wyczechy – zespół pałacowy”, pałac i park, nr rej. A-1581 (dawny A-340) z 13 II 1996. — Sprawdzono na obrazie strony · XII 2026
 
 81. [Gminny program opieki nad zabytkami na lata 2015–2018](https://bip.czarne.pl/pobierz/3140) · PL  
-   Załącznik do uchwały Rady Miejskiej w Czarnem nr 0007.88.2015 z 29 XII 2015. S. 28: pałac wykreślony z rejestru. S. 30: cmentarz, około 70 mogił. S. 32: pałac z końca XIX w. Załącznik archeologiczny: dziewięć stanowisk w obrębie Wyczechów. — Sprawdzono na obrazie strony · XII 2026
+   Załącznik do uchwały Rady Miejskiej w Czarnem nr 0007.88.2015 z 29 XII 2015. S. 28: pałac wykreślony z rejestru. S. 30: cmentarz, około 70 mogił. S. 32: pałac z końca XIX w. Załącznik archeologiczny: dziewięć stanowisk w obrębie Wyczech. — Sprawdzono na obrazie strony · XII 2026
 
 82. [Raport o stanie Gminy Czarne za 2025 rok](https://bip.czarne.pl/pobierz/13669) · PL  
    Strony 10 i 12, jednostki i meldunki. S. 115, placówki oświatowe. S. 147 (obraz 149), tabela dowozów na 30 IX 2024 i 30 IX 2025. S. 152, klub seniora. [Otwórz tabelę dowozów](https://bip.czarne.pl/pobierz/13669#page=149). — Sprawdzono na obrazie strony · XII 2026
@@ -1203,7 +1203,7 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
    Zebranie w Bińczu. Dojazdy starszych dzieci do szkoły w Wyczechach i pomoc szkole. — Odczyt tekstu cyfrowego · XII 2026
 
 101. [„Głos Pomorza”, 1 VIII 1988, s. 8](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8) · PL  
-   Turniej dziewięciu wsi na boisku w Bińczu. Wyniki, zawody strażackie i piłkarski mecz Wyczechów z reprezentacją pozostałych miejscowości. — Odczyt tekstu cyfrowego · XII 2026
+   Turniej dziewięciu wsi na boisku w Bińczu. Wyniki, zawody strażackie i piłkarski mecz Wyczech z reprezentacją pozostałych miejscowości. — Odczyt tekstu cyfrowego · XII 2026
 
 102. [„Głos Pomorza”, 26 X 1990, s. 2](https://bibliotekacyfrowa.eu/Content/15985/PDF/5156-0001.pdf#page=2) · PL  
    Pożar obory Zakładu Rolnego w Wyczechach. Budynek znajdował się w Bińczu. — Odczyt tekstu cyfrowego · XII 2026
