@@ -58,6 +58,10 @@ Dalej lista zmienia charakter. Po urzędnikach i mieszczanach pojawiają się mi
 
 Tuż przed ludźmi z Geilenfelt wymieniono bartników z Hannsfelt, dzisiejszego Nadziejewa. [3](https://zapiskihistoryczne.pl/files/issues/f2de2d610f5c6ddbed0be3d3c433cdf8_ZH_2018_83-2_06_Dlugokecki_Siminski_N.pdf#page=18)
 
+W pierwszej połowie XV wieku zakon spisywał swoje dochody i ludzi winnych mu służbę. Lotar Weber zestawił z takich ksiąg majątki komturii człuchowskiej. Wieś Wyczechy stoi wśród dóbr lennych, czyli takich, których posiadacze służyli zakonowi. Wsie płacące czynsz mają osobną listę. Nazwę wydrukował jako *Gegenfeld*, ale obok podał późniejszą, Geglenfelde. Ważnym źródłem był spis z lat 1437–1438, lecz przy samych nazwach Weber nie podaje daty. [129](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_021_06_255251/page/n380/mode/1up)
+
+Był to zły czas. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. Cztery lata później we wsiach należących do samego zakonu zajęta była niewiele ponad jedna czwarta gospodarstw. Historyk Karl Kasiske przypuszcza, że dobra rycerskie ucierpiały podobnie. Liczb dla Wyczech nie podaje i my ich nie znamy. [130](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up)
+
 ### Ile kosztowała karczma
 
 Po pokoju toruńskim z 1466 roku wieś znalazła się w granicach Prus Królewskich. W rejestrze podatkowym z 1570 roku można zajrzeć do rachunków dwóch właścicieli. Pisarza interesowała różnica między tym, ile kto posiadał, a tym, od czego można było pobrać pieniądze. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [7](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=158) [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
@@ -629,6 +633,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **3 I 1390** — Clawke rozjemcą zakonu w sporze granicznym na Warmii. [62](https://archive.org/details/codexdiplomatic00ermlgoog)
 
 **1382–1405** — Sędzia, Marcin i bartnicy w opisie granicy. [3](https://zapiskihistoryczne.pl/files/issues/f2de2d610f5c6ddbed0be3d3c433cdf8_ZH_2018_83-2_06_Dlugokecki_Siminski_N.pdf#page=18)
+
+**XV wiek** — Wieś wśród dóbr lennych komturii człuchowskiej. [129](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_021_06_255251/page/n380/mode/1up)
 
 **1570** — Rejestr poborowy: wieś z kościołem, 24 łany, Maciej a Walde i Jakub Becker. [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
 
@@ -1410,6 +1416,12 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 128. [Dziennik Urzędowy WRN w Koszalinie, nr 4 z 6 IX 1952 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n14/mode/1up) · PL  
    Uchwała Prezydium PRN w Człuchowie z sierpnia 1952 r. o obwodach głosowania, gmina Łoża, obwód z siedzibą w Wyczechach. — Odczyt ze skanu · XII 2026
+
+129. [Lotar Weber, Preussen vor 500 Jahren](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_021_06_255251/page/n380/mode/1up) · DE  
+   Gdańsk 1878. Komturia człuchowska, s. 368–371. Dobra lenne, s. 369, „Gegenfeld”. O spisie z lat 1437–1438 i jego lukach początek rozdziału 14. — Odczyt ze skanu · XII 2026
+
+130. [Karl Kasiske, Ordenskomturei Schlochau](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up) · DE  
+   Elbing 1937. S. 45–46, najazdy i pustki z 1437 roku. Dobra rycerskie tylko ogólnie, bez nazw wsi. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
