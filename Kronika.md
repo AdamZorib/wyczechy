@@ -1342,7 +1342,7 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
    Załącznik nr 3, obraz 6 pliku. Fundusz sołecki, część I, Wyczechy–Łoża. Plan wydatków po zmianach. — Sprawdzono na obrazie strony · XII 2026
 
 109. [A. A. Mützell, L. Krug, Neues topographisch-statistisch-geographisches Wörterbuch des preussischen Staats, t. 2, Halle 1821](https://archive.org/details/10000946bsb/page/n19/mode/1up) · DE  
-   Poz. 482, Geglenfelde. T. 3, poz. 2986, Loosen: https://archive.org/details/10000947bsb/page/n133/mode/1up. Rok wydania tomu 2 widać na skanie tylko w przebiciu. — Odczyt ze skanu · XII 2026
+   Poz. 482, Geglenfelde. T. 3, Halle 1822, poz. 2986, Loosen: https://archive.org/details/10000947bsb/page/n133/mode/1up. Rok wydania tomu 2 widać na skanie tylko w przebiciu. — Odczyt ze skanu · XII 2026
 
 110. [„Posener Zeitung”, nr 94, 7 II 1880 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0093_NDIGCZAS040439_106849872/page/n7/mode/1up) · DE  
    Wiadomości rodzinne. Zgon Anny Rieck z domu von Zitzewitz. — Odczyt ze skanu · XII 2026
