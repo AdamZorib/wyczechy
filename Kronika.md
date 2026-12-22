@@ -579,7 +579,7 @@ Uchwałami z 29 września 1971 roku zniesiono gromady Sierpowo i Wyczechy i utwo
 
 Uchwała z 9 grudnia 1972 roku. Wyczechy zamykają wyliczenie w punkcie 2. Łoży w nim nie ma. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
-Od 1 stycznia 1972 roku rolnicy indywidualni z dotychczasowej gromady Wyczechy płacili obniżony podatek gruntowy. Stawka wynosiła 135 złotych od hektara przeliczeniowego gruntów ornych. Obniżono ją tam, gdzie wcześniej obowiązywały niższe dostawy zboża, ziemniaków i zwierząt rzeźnych. [169](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up)
+Od 1 stycznia 1972 roku rolnicy indywidualni z dotychczasowej gromady Wyczechy płacili obniżony podatek gruntowy. Stawka wynosiła 135 złotych od hektara przeliczeniowego gruntów ornych. Obniżono ją tam, gdzie wcześniej obowiązywały niższe normy obowiązkowych dostaw zboża, ziemniaków i zwierząt rzeźnych. [169](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up)
 
 ### Do szkoły „bonanzą”
 
