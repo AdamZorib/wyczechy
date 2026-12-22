@@ -265,6 +265,10 @@ Zapowiedź z lipca 1897 roku. Geglenfelde stoi w wykazie miejscowości między H
 
 W sierpniu 1898 roku zapowiedź powtórzono dla 36. pułku. Strzelanie wyznaczono na 15 sierpnia, od piątej do jedenastej rano. Obie notatki podają tylko termin i teren. Nie wiadomo, czy ludzie musieli na ten czas zejść z pól ani czy były szkody. [113](https://archive.org/details/pbc.gda.pl.X_533_2_1898_nr188/page/n9/mode/1up)
 
+### Linia tak, transformator nie
+
+Elektrownia Lottin nad Gwdą pracowała od 1 stycznia 1904 roku. Należała do spółdzielni założonej w maju 1902 roku. Na planie sieci, według stanu z 1 lipca 1906 roku, linia z Czarnego i Nadziejewa rozdziela się tuż przy Wyczechach. Jedna gałąź idzie na północ, w stronę Łoży i Gockowa, druga w stronę dzisiejszej Biernatki i Bińcza. Znaku transformatora przy Geglenfelde nie ma. To nie dowodzi, że prądu nie było we wsi później. [125](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up)
+
 ### Wdowa Marie i zarządca Buchholz
 
 Kto był właścicielem pałacu? Część opracowań przypisuje Wyczechy Augustowi von Mackensenowi. Tymczasem w księdze adresowej z 1903 roku w kolumnie właściciela widnieje **Witwe Marie Mackensen**. W sąsiedniej kolumnie podano zarządcę, Buchholza. Marie występuje także w ogólnoniemieckiej księdze adresowej z 1906 roku: „Geglenfelde b. Hammerstein. Marie Mackensen.” W październiku 1911 roku toruńska gazeta odnotowała ukończenie przez nią 85 lat i dodała, że gospodaruje w Geglenfelde „z fachową pomocą”. August był jej synem. [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/) [28](https://archive.org/details/WestPrussia-AddressBooks) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [67](https://archive.org/details/Posen) [70](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_244_166400)
@@ -327,11 +331,11 @@ Relacja z 11 maja ukazała się 14 maja 1916 roku. Pod koniec tekstu koresponden
 
 ### Geglenfelde na listach strat
 
-Niemieckie wojsko drukowało listy rannych, zaginionych, wziętych do niewoli i poległych. W indeksie tych list do Geglenfelde przypisano 51 wpisów. Jeden pominęliśmy, bo w druku stoi Gailenfelde z dopiskiem „i. M.”, bez naszego powiatu. Przy nazwisku podawano zwykle miejsce urodzenia, a nie adres. Data to dzień wydania listy, a nie dzień rany czy śmierci. Od grudnia 1916 do końca 1918 roku nie drukowano oddziałów. [124](https://des.genealogy.net/eingabe-verlustlisten/search)
+Niemieckie wojsko drukowało listy rannych, zaginionych, wziętych do niewoli i poległych. W indeksie tych list do Geglenfelde przypisano 51 wpisów. Jeden pominęliśmy, bo w druku stoi Gailenfelde z dopiskiem „i. M.”, bez naszego powiatu. Przy nazwisku podawano zwykle miejsce urodzenia, a nie adres. Data to dzień wydania listy, a nie dzień rany czy śmierci. Od grudnia 1916 do listopada 1918 roku nie drukowano oddziałów. [124](https://des.genealogy.net/eingabe-verlustlisten/search)
 
 Zostaje 50 wpisów: 29 o rannych, 6 o zaginionych, 4 o jeńcach, 2 o powrocie i 9 o poległych i zmarłych. To nie jest liczba ludzi, bo jedna osoba mogła trafić na listy kilka razy. Różnych osób jest około trzydziestu. Najczęściej powtarza się nazwisko Balkow, jedenaście razy, przy sześciu różnych imionach. Nazwisk z tych list nie znaleźliśmy w innych rozdziałach kroniki. [124](https://des.genealogy.net/eingabe-verlustlisten/search)
 
-*Polegli i zmarli urodzeni w Geglenfelde, według list. Kolejność według daty listy.*
+*Polegli i zmarli, przy których listy podają Geglenfelde. Kolejność według daty listy.*
 
 | Nazwisko | Data listy | Co wydrukowano |
 |---|---|---|
@@ -464,7 +468,7 @@ Książka telefoniczna pozwala dopisać do historii miejscowości imię Elisabet
 
 Ten zapis wskazuje, że większość mieszkańców wyjechała najpewniej przed 14 lutego. Kto wydał polecenie, którego dnia i dokąd ruszyli, z dziennika się nie dowiemy. [120](https://archive.org/details/courage_202505)
 
-Radzieckie natarcie dotarło w te strony pod koniec miesiąca. 25 lutego o jedenastej radziecki 3. korpus pancerny generała Panfiłowa uderzył na północ, w kierunku Geglenfelde i Fernheide. Tak piszą zgodnie marszałek Rokossowski i autorzy radzieckiego opracowania operacji. Według Rokossowskiego do czternastej czołówki doszły na linię Elsenau–Bärenhütte. W natarciu na Czarne grupa żołnierzy 577. pułku piechoty jechała na działach samobieżnych drogą od strony Geglenfelde. Żaden z tych opisów nie podaje, kiedy zajęto samą wieś ani co stało się z ludźmi, którzy w niej zostali. [121](http://militera.lib.ru/h/zavialov_kalyadin/04.html) [122](http://militera.lib.ru/memo/russian/rokossovsky/23.html)
+Radzieckie natarcie dotarło w te strony pod koniec miesiąca. 25 lutego o jedenastej radziecki 3. gwardyjski korpus pancerny generała Panfiłowa uderzył na północ, w kierunku Geglenfelde i Fernheide. Tak piszą zgodnie marszałek Rokossowski i autorzy radzieckiego opracowania operacji. Według obu relacji do czternastej czołówki doszły na linię Elsenau–Bärenhütte. W natarciu na Czarne grupa żołnierzy 577. pułku piechoty jechała na działach samobieżnych drogą od strony Geglenfelde. Żaden z tych opisów nie podaje, kiedy zajęto samą wieś ani co stało się z ludźmi, którzy w niej zostali. [121](http://militera.lib.ru/h/zavialov_kalyadin/04.html) [122](http://militera.lib.ru/memo/russian/rokossovsky/23.html)
 
 Walki pod Olszanowem i Bińczem opisuje, ze źródłami, Kronika Bińcza. [88](https://adamzorib.github.io/bincze/)
 
@@ -650,9 +654,9 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **22 IX 1869** — Termin licytacji gospodarstwa po Andreasie Roście. [17](https://pbc.gda.pl/Content/75418/Nr_031_1.pdf#page=4)
 
-**18 VI 1874** — Utworzenie okręgu Loosen z naczelnikiem w Wyczechach. [18](https://www.territorial.de/pommern/schlocha/loosen.htm)
-
 **25 I 1873** — W Geglenfelde rodzi się Hermann Döring, później autor podręcznika i sztuk. [111](https://archive.org/details/kurschnersdeutsc2230unse_3/page/n197/mode/1up)
+
+**18 VI 1874** — Utworzenie okręgu Loosen z naczelnikiem w Wyczechach. [18](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
 **1876** — Pierwszy akt w księdze zgonów USC Łoża sporządzono w Wyczechach. Podpisał go Rieck. [19](https://metryki.genealodzy.pl/id5347)
 
@@ -673,6 +677,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1903** — Księga majątków wymienia Marie Mackensen i zarządcę Buchholza. [28](https://archive.org/details/WestPrussia-AddressBooks)
 
 **1905** — Trzy osoby z polskim jako językiem ojczystym. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
+
+**1 VII 1906** — Linia elektryczna rozdziela się przy wsi, transformatora na planie nie ma. [125](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up)
 
 **1910** — W dwóch częściach miejscowości mieszka 238 osób. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
@@ -706,7 +712,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **II 1945** — Uwolnienie jeńców według historii sołectwa. [4](https://czarne.pl/solectwo-wyczechy-loza.html)
 
-**25 II 1945** — Radziecki korpus pancerny naciera w kierunku wsi. [121](http://militera.lib.ru/h/zavialov_kalyadin/04.html) [122](http://militera.lib.ru/memo/russian/rokossovsky/23.html)
+**25 II 1945** — Radziecki gwardyjski korpus pancerny naciera w kierunku wsi. [121](http://militera.lib.ru/h/zavialov_kalyadin/04.html) [122](http://militera.lib.ru/memo/russian/rokossovsky/23.html)
 
 **28 IV 1947** — Nazwa Wyczechy w „Szczecińskim Dzienniku Wojewódzkim”. [75](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087)
 
@@ -1001,13 +1007,13 @@ Das Vasallenverzeichnis von 1774–1776 führt Franz von Manteuffel als Besitzer
 
 Das Gemeindelexikon von 1930 führt für Geglenfelde in den damaligen Gemeindegrenzen 275 Einwohner auf, davon 258 evangelisch und 17 katholisch. Die Zählung vom 16. Juni 1925 ergab 53 Haushaltungen in 27 bewohnten Wohnhäusern. Das Schulverzeichnis von 1927 nennt in Loosen eine Schule mit 57 Kindern. Am 16. Dezember 1937 berichtete die „Ostdeutsche Bau-Zeitung“ vom Richtfest des Schulneubaus in Geglenfelde. Das Datum der Eröffnung ist noch unbekannt. [34](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [72](https://archive.org/details/zpsl-67) [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112) [91](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/16659647) [93](https://bibliotekacyfrowa.pl/Content/13884/PDF/document.pdf#page=12)
 
-Seit Oktober 1939 mussten Kriegsgefangene aus dem Stalag II B Hammerstein auf dem Gut arbeiten. Am 14. Februar 1945 fand eine Flüchtlingsfrau das Dorf „vollkommen verlassen und tot“. Am 25. Februar griff das sowjetische 3. Panzerkorps in Richtung Geglenfelde an. Das Bundesarchiv verwahrt in Ost-Dok 3 zwei Seelenlisten und einen Ortsplan. [120](https://archive.org/details/courage_202505) [121](http://militera.lib.ru/h/zavialov_kalyadin/04.html) [123](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49) Nach Kriegsende soll das Dorf zunächst Adamów geheißen haben; in amtlichen Drucken ist dieser Name nicht belegt. Der Name Wyczechy wurde am 28. April 1947 im Stettiner Woiwodschaftsamtsblatt und 1948 im Monitor Polski veröffentlicht. Später prägten der staatliche Landwirtschaftsbetrieb und die 1965 gegründete Sortenprüfstation das Dorf. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [75](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [45](https://monitorpolski.gov.pl/M1948014005501.pdf#page=4) [48](https://karzniczka.coboru.gov.pl/rys_hist)
+Seit Oktober 1939 mussten Kriegsgefangene aus dem Stalag II B Hammerstein auf dem Gut arbeiten. Am 14. Februar 1945 fand eine Flüchtlingsfrau das Dorf „vollkommen verlassen und tot“. Am 25. Februar griff das sowjetische 3. Garde-Panzerkorps in Richtung Geglenfelde an. Das Bundesarchiv verwahrt in Ost-Dok 3 zwei Seelenlisten und einen Ortsplan. [120](https://archive.org/details/courage_202505) [121](http://militera.lib.ru/h/zavialov_kalyadin/04.html) [123](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49) Nach Kriegsende soll das Dorf zunächst Adamów geheißen haben; in amtlichen Drucken ist dieser Name nicht belegt. Der Name Wyczechy wurde am 28. April 1947 im Stettiner Woiwodschaftsamtsblatt und 1948 im Monitor Polski veröffentlicht. Später prägten der staatliche Landwirtschaftsbetrieb und die 1965 gegründete Sortenprüfstation das Dorf. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [75](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [45](https://monitorpolski.gov.pl/M1948014005501.pdf#page=4) [48](https://karzniczka.coboru.gov.pl/rys_hist)
 
 1974 leitete Tadeusz Sroczyński den landwirtschaftlichen Betriebskomplex Wyczechy mit rund 8.000 Hektar in mehreren Orten. 1995 bot die staatliche Agentur die Liegenschaft Wyczechy mit 663,01 Hektar einschließlich Gutshaus und Park zur Pacht an. Die beiden Flächenangaben beziehen sich auf unterschiedliche Einheiten. [96](https://bibliotekacyfrowa.eu/Content/74756/PDF/80266.pdf#page=6) [103](https://bibliotekacyfrowa.eu/Content/29346/29469-0001.pdf#page=4)
 
 ## Źródła i opracowania
 
-Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy opisy katalogowe. Pięć starszych pozycji pozostaje do ponownego sprawdzenia. Dotyczy to również opisu kontroli z lat 1968–1969. W tym wydaniu doszły pozycje 91–108 oraz nowe odczyty źródeł 34, 61, 74 i 82. 22 grudnia 2026 roku dopisano pozycje 109–123. W starszych numerach zachowujemy oznaczenia z poprzedniego wydania.
+Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy opisy katalogowe. Pięć starszych pozycji pozostaje do ponownego sprawdzenia. Dotyczy to również opisu kontroli z lat 1968–1969. W tym wydaniu doszły pozycje 91–108 oraz nowe odczyty źródeł 34, 61, 74 i 82. 22 grudnia 2026 roku dopisano pozycje 109–125. W starszych numerach zachowujemy oznaczenia z poprzedniego wydania.
 
 1. [Urząd Miasta i Gminy Czarne, Galeria sołectwa Wyczechy–Łoża](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) · PL  
    Rozwinięty opis wsi na stronie urzędu. To przedruk wpisu grupy „Człuchowska Grupa Eksploracyjna II”, opartego na zestawieniu AGoFF, a nie opracowanie urzędu. Nadanie z 1360 r., zmiany własności, młyn, park, lokalne hipotezy o pochodzeniu nazwy. — Sprawdzono w tekście strony · XII 2026
@@ -1380,6 +1386,9 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 124. [Deutsche Verlustlisten 1914–1919, indeks i skany Verein für Computergenealogie](https://des.genealogy.net/eingabe-verlustlisten/search) · DE  
    Wpisy z miejscowością Geglenfelde. Na skanach sprawdzono 26 z 51, w tym wszystkie o poległych i zmarłych. Baza na licencji CC0, doi 10.5281/zenodo.18330751. — Odczyt ze skanu · XII 2026
+
+125. [Adolf Ludin, Die Wasserkräfte, t. 1](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up) · DE  
+   Berlin 1913, s. 364, ryc. 179, plan sieci elektrowni Lottin; s. 368, stan z 1 lipca 1906 r. Ten sam plan: „Elektrotechnische Zeitschrift”, 24 X 1907, s. 1028. Przy Geglenfelde rozwidlenie linii, bez znaku transformatora. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
