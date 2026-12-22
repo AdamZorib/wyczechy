@@ -587,7 +587,7 @@ Po przejęciu gruntów od radzieckiej administracji wojskowej w Wyczechach urzą
 
 Według opisu archiwalnego w aktach koszalińskiej delegatury Najwyższej Izby Kontroli z lat 1968–1969 miejscowa szkoła pojawia się obok szkół ze Szczecinka, Czarnego i Człuchowa. Kontrolerów interesowało wychowanie techniczne. To ślad działalności szkoły jeszcze przed budową nowego obiektu z halą sportową, którą opracowanie gminne umieszcza w latach siedemdziesiątych. Szkoła Podstawowa w Wyczechach działa do dziś. W 2017 roku z sześcioletniej stała się ośmioletnią. [49](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/14311644) [4](https://czarne.pl/solectwo-wyczechy-loza.html) [87](https://bip.czarne.pl/dokumenty/3814) [82](https://bip.czarne.pl/pobierz/13669)
 
-Jak wyglądały szkolne dojazdy z perspektywy sąsiedniej wsi? W lutym 1986 roku mieszkańcy mówili o trudnościach z dowozem zimą. U nich były cztery klasy, starsi uczniowie jeździli do Wyczech. W maju 2001 roku Bińcze było jeszcze filią tutejszej szkoły. We wrześniu tamtejsze dzieci rozpoczęły naukę pod opieką stowarzyszenia. [100](https://bibliotekacyfrowa.eu/Content/3557/Image001.pdf#page=8) [104](https://bibliotekacyfrowa.eu/Content/7498/Image001.pdf#page=8) [105](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=2)
+W lutym 1986 roku mieszkańcy Bińcza mówili o trudnościach z dowozem zimą. U nich były cztery klasy, starsi uczniowie jeździli do Wyczech. W maju 2001 roku Bińcze było jeszcze filią tutejszej szkoły. We wrześniu tamtejsze dzieci rozpoczęły naukę pod opieką stowarzyszenia. [100](https://bibliotekacyfrowa.eu/Content/3557/Image001.pdf#page=8) [104](https://bibliotekacyfrowa.eu/Content/7498/Image001.pdf#page=8) [105](https://bibliotekacyfrowa.eu/Content/67609/74219.pdf#page=2)
 
 Dzieci z pobliskich wsi i osiedli przywoził zakładowy autokar. Bywało, że pod szkołę podjeżdżał pojazd nazywany przez mieszkańców **„bonanzą”**. Była to naczepa przystosowana do przewozu pasażerów. Poza godzinami lekcji zakładowy transport pozwalał rodzinom pojechać na zawody, imprezy kulturalne i wycieczki. [4](https://czarne.pl/solectwo-wyczechy-loza.html)
 
@@ -1089,7 +1089,7 @@ Tych rzeczy nie udało się ustalić albo znamy je tylko z drugiej ręki. Każda
 
 13. Księgi adresowe dóbr z lat 1891, 1909, 1912 i 1922 znamy tylko z atlasu cmentarzy. Atlas podaje za nimi właściciela „Louis Mackensen” w 1891 roku i zarządców Buchholza i Viehstaedta. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html)
 
-14. Spis z 2021 roku. W serwisach statystycznych krąży liczba 691 mieszkańców; nie udało się jej potwierdzić w Banku Danych Lokalnych. [83](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
+14. Spis z 2021 roku. Wyjaśnione: Bank Danych Lokalnych podaje 691 mieszkańców. [159](https://bdl.stat.gov.pl/bdl/start) [83](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
 
 15. Ewidencja parku w Łoży z 1979 roku twierdzi bez wskazania źródeł, że do 1648 roku Łoża była połączona z Wyczechami, a w 1700 roku obie wsie miał Joachim Gottfried von Puttkammer. [89](https://adamzorib.github.io/loza/)
 
@@ -1165,7 +1165,7 @@ Seit Oktober 1939 mussten Kriegsgefangene aus dem Stalag II B Hammerstein auf de
 
 ## Źródła i opracowania
 
-Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy opisy katalogowe. Pięć starszych pozycji pozostaje do ponownego sprawdzenia. Dotyczy to również opisu kontroli z lat 1968–1969. W tym wydaniu doszły pozycje 91–108 oraz nowe odczyty źródeł 34, 61, 74 i 82. 22 grudnia 2026 roku dopisano pozycje 109–125. W starszych numerach zachowujemy oznaczenia z poprzedniego wydania.
+Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy opisy katalogowe. Pięć starszych pozycji pozostaje do ponownego sprawdzenia. Dotyczy to również opisu kontroli z lat 1968–1969. W tym wydaniu doszły pozycje 91–108 oraz nowe odczyty źródeł 34, 61, 74 i 82. 22 grudnia 2026 roku dopisano pozycje od 109 do końca listy. W starszych numerach zachowujemy oznaczenia z poprzedniego wydania.
 
 1. [Urząd Miasta i Gminy Czarne, Galeria sołectwa Wyczechy–Łoża](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) · PL  
    Rozwinięty opis wsi na stronie urzędu. To przedruk wpisu grupy „Człuchowska Grupa Eksploracyjna II”, opartego na zestawieniu AGoFF, a nie opracowanie urzędu. Nadanie z 1360 r., zmiany własności, młyn, park, lokalne hipotezy o pochodzeniu nazwy. — Sprawdzono w tekście strony · XII 2026
