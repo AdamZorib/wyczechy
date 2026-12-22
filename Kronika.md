@@ -132,7 +132,7 @@ W 1789 roku Johann Friedrich Goldbeck opisał Geglenfelde jako wieś szlachecką
 
 Czytając od nazwy ku prawej krawędzi, można przejść od rodzaju osady przez liczbę dymów aż do związku z Loosen. [12](https://archive.org/details/10000859bsb/page/n207/mode/1up)
 
-Według tych samych opracowań w 1804 roku Manteufflowie-Kiełpińscy sprzedali dobra Przytarskim. W pruskim wykazie takiego nazwiska w okolicy nie ma. W sąsiednim Raciniewie siedzieli wtedy Przywidzcy i być może to ich nazwisko zniekształcono. To przypuszczenie, które rozstrzygnie dopiero księga gruntowa. Związek z Łożą przeżył tę sprzedaż. Jeszcze w połowie XIX wieku obie miejscowości występowały razem na jednym dokumencie kredytowym. O jego istnieniu dowiadujemy się, ponieważ spłonął. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/) [90](https://adamzorib.github.io/raciniewo/) [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS018713_67332498/page/n3/mode/1up)
+Według tych samych opracowań w 1804 roku Manteufflowie-Kiełpińscy sprzedali dobra Przytarskim. W pruskim wykazie takiego nazwiska w okolicy nie ma. Sąsiednie Raciniewo należało wcześniej do Przywidzkich i być może to ich nazwisko zniekształcono. W 1789 roku miał je już jednak baron von Mehling. To przypuszczenie, które rozstrzygnie dopiero księga gruntowa. Związek z Łożą przeżył tę sprzedaż. Jeszcze w połowie XIX wieku obie miejscowości występowały razem na jednym dokumencie kredytowym. O jego istnieniu dowiadujemy się, ponieważ spłonął. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/) [90](https://adamzorib.github.io/raciniewo/) [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS018713_67332498/page/n3/mode/1up)
 
 ## 1805–1886 · Dwie części jednej wsi
 
@@ -227,7 +227,7 @@ Widok od strony ogrodu. Pod fotografią nadawca wykorzystał wolne miejsce na wi
 
 ### Przez wieś w sierpniu 1887 roku
 
-22 sierpnia botanik Robert Caspary wracał z Czarnego przez Nadziejewo, Wyczechy i hutę szkła w stronę Bińcza. W notatkach z drogi zapisał kolejność mijanych miejsc. Przy majątku z hutą przyciągnął jego uwagę dąb. W druku jego obwód podano jako „6113 m”, co wskazuje na błąd w zapisie. Właściwej wartości nie znamy. Przy szosie zanotował rozchodnik. Dzięki tej wyprawie można dziś odtworzyć drogę łączącą wsie. [22](https://upload.wikimedia.org/wikipedia/commons/2/2e/Schriften_der_physikalisch-%C3%B6konomischen_Gesellschaft_zu_K%C3%B6nigsberg_in_Pr._Jg._29%2C_1888_%28IA_schriftenderphys29phys%29.pdf#page=103) [40](https://adamzorib.github.io/biernatka/)
+22 sierpnia botanik Robert Caspary wracał z Czarnego przez Nadziejewo, Wyczechy i hutę szkła w stronę Bińcza. W notatkach z drogi zapisał kolejność mijanych miejsc. Przy majątku z hutą przyciągnął jego uwagę dąb. W druku jego obwód podano jako „6113 m”, co wskazuje na błąd w zapisie. Może chodziło o 6,13 metra, ale pewności nie ma. Przy szosie zanotował rozchodnik. Dzięki tej wyprawie można dziś odtworzyć drogę łączącą wsie. [22](https://upload.wikimedia.org/wikipedia/commons/2/2e/Schriften_der_physikalisch-%C3%B6konomischen_Gesellschaft_zu_K%C3%B6nigsberg_in_Pr._Jg._29%2C_1888_%28IA_schriftenderphys29phys%29.pdf#page=103) [40](https://adamzorib.github.io/biernatka/)
 
 ![Z dziennika wyprawy botanicznej](assets/rosliny.webp)
 
