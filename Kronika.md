@@ -524,7 +524,7 @@ Po wojnie gospodarstwa wokół Czarnego podlegały komendanturze w Wyczechach. W
 
 Koniec wojny oznaczał rozpad dawnej wspólnoty i napływ polskich rodzin. Powiatowe dokumenty dotyczące osadnictwa gromadził między innymi oddział Państwowego Urzędu Repatriacyjnego w Człuchowie. Dla samej wsi drugim miejscem poszukiwań są akta powojennej gminy Łoża, przechowywane w Słupsku. Dopiero zestawienie tych archiwaliów z relacjami rodzinnymi pozwoliłoby przypisać nazwiska pierwszych osadników konkretnym domom. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [43](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299) [44](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970)
 
-W 1947 roku do powiatu człuchowskiego przywieziono 1662 rodziny ukraińskie, wysiedlone przymusowo z południowo-wschodniej Polski w ramach akcji „Wisła”. Starostwo spisało wsie, w których je osiedlono, według stanu z 14 września 1947 roku. Wyczech w tym wykazie nie ma. Przypis wyjaśnia, że pominięto miejscowości nieobjęte tym osadnictwem. Do tego dnia nie kierowano więc tu rodzin z tej akcji. Późniejszych przeprowadzek wykaz nie obejmuje. [157](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=11)
+W 1947 roku do powiatu człuchowskiego przywieziono 1662 rodziny ukraińskie, wysiedlone przymusowo z południowo-wschodniej Polski w ramach akcji „Wisła”. Starostwo spisało wsie, w których je osiedlono, według stanu z 14 września 1947 roku. Wyczech w tym wykazie nie ma. Przypis wyjaśnia, że pominięto miejscowości nieobjęte tym osadnictwem. Do tego dnia najpewniej nie skierowano więc tu rodzin z tej akcji. Nie jest to jednak dowód, bo małe osady mogły być liczone razem z większą wsią. Późniejszych przeprowadzek wykaz nie obejmuje. [157](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=11)
 
 Po nazwie Geglenfelde miał przyjść przejściowy **Adamów**. Tak podaje opracowanie gminne; w urzędowych drukach z lat 1947–1948 tej nazwy nie znaleźliśmy. Pierwszą znaną nam urzędową publikacją nazwy Wyczechy jest „Szczeciński Dziennik Wojewódzki” z **28 kwietnia 1947 roku**. W ogłoszeniu z 6 marca, pod numerem 26 wykazu wsi powiatu człuchowskiego, stoi: Wyczechy, -chów, wyczeski, dawniej Geglenfelde. Rozporządzenie ministrów z 9 grudnia 1947 roku, ogłoszone w „Monitorze Polskim” 12 lutego 1948 roku, powtórzyło tę nazwę. Opracowanie gminne datuje jej używanie na 1946 rok. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [75](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [45](https://monitorpolski.gov.pl/M1948014005501.pdf#page=4)
 
@@ -902,7 +902,10 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 | 1925 | 275 | Gmina w granicach z 1 XII 1930, czyli wieś i majątek. Sam majątek 178 osób. [34](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [72](https://archive.org/details/zpsl-67) |
 | 1933 | 211 | Gmina po połączeniu z majątkiem. [35](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [18](https://www.territorial.de/pommern/schlocha/loosen.htm) |
 | 1939 | 179 | Przedwojenna gmina. [35](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1998 | 856 | Dane GUS dla miejscowości. [159](https://bdl.stat.gov.pl/bdl/dane/podgrup/temat) |
+| 2002 | 857 | Narodowy spis powszechny. [159](https://bdl.stat.gov.pl/bdl/dane/podgrup/temat) |
 | 2011 | 791 | Spis powszechny, mieszkańcy. [83](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx) |
+| 2021 | 691 | Narodowy spis powszechny. [159](https://bdl.stat.gov.pl/bdl/dane/podgrup/temat) |
 | 2021 | 693 | Zameldowani na koniec roku. [56](https://bip.czarne.pl/pobierz/13271#page=11) |
 | 2025 | 647 | Zameldowani 31 grudnia. [82](https://bip.czarne.pl/pobierz/13669) |
 
@@ -1613,6 +1616,9 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 158. [Spis telefonów szczecińskiego i koszalińskiego okręgu poczty i telekomunikacji na rok 1954](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up) · PL  
    Warszawa 1954. S. 52, sieć Czarne k. Szczecinka: PGR, zespół Wyczechy, centrala, nr 13; niżej Idaszewo 9, Sokole 2 nr 17, Sokole 1 nr 19. S. 57, sieć Domisław: PGR, zespół Wyczechy, nr 2. — Sprawdzono na obrazie strony · XII 2026
+
+159. [GUS, Bank Danych Lokalnych, ludność miejscowości Wyczechy w 1998 i 2002 roku](https://bdl.stat.gov.pl/bdl/dane/podgrup/temat) · PL  
+   Miejscowość o identyfikatorze 0742687, tematy P2883 i P2867. 1998: 856 osób, 2002: 857 osób. W 2021 roku 691 osób (temat P4182). — Odczyt danych · XII 2026
 
 ## O opracowaniu
 
