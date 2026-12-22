@@ -613,6 +613,14 @@ Fotografia użytkownika VManteuffel. Nad pustymi oknami widać pozostałości po
 
 Przy drodze w kierunku Raciniewa, pośród pól, znajduje się dawny cmentarz ewangelicki. W karcie z 30 września 1992 roku odnotowano fundamenty kamiennego muru i sześć nagrobków. Najstarszy datowano na 1889 rok. Rosła tu lipa o obwodzie pnia 360 centymetrów. Gminny program opieki nad zabytkami mówi z kolei o około siedemdziesięciu mogiłach. Mogiła może być widoczna w terenie długo po zniszczeniu nagrobka. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [81](https://bip.czarne.pl/pobierz/3140)
 
+### Kanalizacja, biblioteka i woda w butelkach
+
+W grudniu 2009 roku podpisano umowę o unijnym wsparciu dla rozbudowy kanalizacji na obszarze nazwanym aglomeracją Wyczechy. W marcu 2011 roku rada zgodziła się na pożyczkę do 1 711 759 zł, żeby zapłacić za roboty przed zwrotem pieniędzy z Unii. [141](https://bip.czarne.pl/dokumenty/1742)
+
+W 2018 roku otwarto nowoczesną bibliotekę. Obok niej powstał amfiteatr z zadaszoną widownią. Plan odnowy wsi z grudnia 2021 roku podaje, że do miejscowej szkoły chodziło wtedy 110 dzieci. Wieś zajmowała 737,95 hektara. [142](https://bip.czarne.pl/rada/uchwaly/1/2021/105/676)
+
+Na przełomie sierpnia i września 2024 roku w wodociągu wykryto bakterie z grupy coli. Mieszkańcom Wyczech, Biernatki i Raciniewa dowożono wodę butelkowaną. W hydroforni w Wyczechach wymieniono złoża filtracyjne i wyremontowano jeden z dwóch zbiorników. [143](https://bip.czarne.pl/pobierz/12746)
+
 ### Czy Wyczechy i Łoża miały się rozdzielić
 
 Jesienią 2024 roku mieszkańcy wspólnego sołectwa wypowiadali się w konsultacjach o utworzeniu dwóch osobnych jednostek. Wniosek w tej sprawie złożono w lipcu. Konsultacje odbyły się 29 października. Według Weekend FM padły 42 głosy za podziałem i 36 przeciw, a frekwencja wyniosła 13,5 procent. Protokół sesji podaje liczby osobno dla każdej wsi: w Łoży głosowały 24 osoby z 72 uprawnionych, w Wyczechach 58 z 536. [52](https://bip.czarne.pl/dokumenty/7855) [53](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5) [54](https://weekendfm.pl/?n=120540&slug=wyczechy-i-oza-w-gminie-czarne-nadal-beda-tworzyc-jedno-soectwo-radni-nie-zgodzili-sie-na-podzia)
@@ -811,6 +819,12 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **2007** — Pożar pałacu. [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [86](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-wyczechy)
 
 **2011** — Stacja przekształcona w Zakład Doświadczalny Oceny Odmian. [48](https://karzniczka.coboru.gov.pl/rys_hist)
+
+**28 III 2011** — Pożyczka na rozbudowę kanalizacji. [141](https://bip.czarne.pl/dokumenty/1742)
+
+**2018** — Otwarcie biblioteki z amfiteatrem. [142](https://bip.czarne.pl/rada/uchwaly/1/2021/105/676)
+
+**VIII–IX 2024** — Bakterie w wodociągu, woda w butelkach. [143](https://bip.czarne.pl/pobierz/12746)
 
 **29 X 2024** — Konsultacje w sprawie granic sołectwa. [53](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5) [54](https://weekendfm.pl/?n=120540&slug=wyczechy-i-oza-w-gminie-czarne-nadal-beda-tworzyc-jedno-soectwo-radni-nie-zgodzili-sie-na-podzia)
 
@@ -1497,6 +1511,15 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 140. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1848, nr 44](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n917/mode/1up) · DE  
    S. 264, poz. 937, wykaz wpłat z 22–28 października 1848 r.: „Patrimonialgericht Loosen und Geglerfelde zu Hammerstein für die minorenne Caroline Prodöhl”, 20 talarów. — Odczyt ze skanu · XII 2026
+
+141. [Uchwała nr 0007.31.2011 w sprawie pożyczki na kanalizację](https://bip.czarne.pl/dokumenty/1742) · PL  
+   Rada Miejska w Czarnem, 28 III 2011 r. Rozbudowa kanalizacji sanitarnej na obszarze aglomeracji Wyczechy. — Odczyt ze skanu · XII 2026
+
+142. [Plan Odnowy Miejscowości Wyczechy na lata 2022–2030](https://bip.czarne.pl/rada/uchwaly/1/2021/105/676) · PL  
+   Uchwała nr 0007.62.2021 Rady Miejskiej w Czarnem z 29 XII 2021 r. Powierzchnia na s. 5, szkoła i biblioteka na s. 7. — Odczyt ze skanu · XII 2026
+
+143. [Raport o stanie Gminy Czarne za 2024 rok](https://bip.czarne.pl/pobierz/12746) · PL  
+   S. 142–143, obrazy 146–147. Bakterie w wodociągach Wyczechy i Biernatka, woda butelkowana. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
