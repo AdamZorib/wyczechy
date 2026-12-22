@@ -184,6 +184,8 @@ W grudniu 1847 roku w Rathsthal doszło do pożaru. Według zgłoszenia von Topo
 
 Rok później Wyczechy miały wspólny sąd dworski z Łożą. Jesienią 1848 roku urzędowy wykaz dobrowolnych wpłat na potrzeby państwa wymienia sąd patrymonialny „Loosen und Geglerfelde” z siedzibą w Czarnem. Wpłacił on 20 talarów w imieniu nieletniej Caroline Prodöhl. Wspólny sąd sugeruje, że oba majątki miały wtedy jednego właściciela. Nazwiska wykaz nie podaje. Nie mówi też, w której wsi mieszkała Caroline. [140](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n917/mode/1up)
 
+O wcześniejszych latach mówi ogłoszenie z grudnia 1826 roku. Oba majątki, Łoża i Wyczechy, należały wtedy do Landschaftu, czyli ziemskiego towarzystwa kredytowego Prus Zachodnich. Przysądzono mu je, najpewniej za niespłacony dług poprzedniego właściciela. Jego nazwiska ogłoszenie nie podaje. Towarzystwo chciało sprzedać dobra razem, 5 kwietnia 1827 roku o dziesiątej rano w Czarnem. W 1824 roku wyceniono je na 19 046 talarów. Do folwarku w Wyczechach należało ponad dwa tysiące mórg pola i 303 morgi lasu. Obie wsie były już oddzielone od gruntów dworskich. Ich mieszkańcy płacili rocznie 39 talarów i odrabiali 1567 dni pracy ręcznej oraz 260 dni z zaprzęgiem. Kto wygrał licytację, nie wiemy. [148](https://www.digitale-sammlungen.de/de/view/bsb10795738?page=62)
+
 Pierwsze pewne nazwisko z tych lat to Rieck. Wykaz dóbr rycerskich Prus z 1857 roku podaje go przy Geglenfelde. Nazwiska zebrano według stanu z początku 1856 roku, a dla dużej części dóbr późniejsze zmiany właścicieli uzupełniono. Rieck miał więc Wyczechy najpóźniej w 1857 roku, a może już na początku 1856 roku. Osobnej Łoży w wykazie dla powiatu nie ma. Dlaczego ją pominięto, nie wiemy. [144](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
 W lutym 1848 roku w gazecie wydawanej w Poznaniu ukazało się wezwanie z Kwidzyna. Gdyby ktoś miał w rękach zaginiony dokument, mógł się jeszcze zgłosić przed jego umorzeniem. Obwieszczenie bywa czytane od nazwy miejscowości. Dopiero kilka słów dalej widać, że pożar wydarzył się gdzie indziej. [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS018713_67332498/page/n3/mode/1up)
@@ -713,6 +715,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1821** — Początek regulacji między wsią a majątkiem. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html)
 
 **1821** — Słownik Mützella i Kruga podaje 47 osób. [109](https://archive.org/details/10000946bsb/page/n19/mode/1up)
+
+**5 IV 1827** — Termin sprzedaży Wyczech i Łoży przez towarzystwo kredytowe. [148](https://www.digitale-sammlungen.de/de/view/bsb10795738?page=62)
 
 **1835** — Słownik odnotowuje 14 domów i 129 mieszkańców. [13](https://sbc.org.pl/Content/657990/PDF/Ea62-1835-02-0001.pdf#page=154)
 
@@ -1550,6 +1554,9 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 147. [Raport o stanie Gminy Czarne za 2022 rok](https://bip.czarne.pl/pobierz/10945) · PL  
    S. 131–132, obrazy 135–136. Dzieje i zamknięcie oczyszczalni w Wyczechach. — Odczyt ze skanu · XII 2026
+
+148. [Amts-Blatt der Königlichen Regierung zu Cöslin, 1827, dodatek z ogłoszeniami](https://www.digitale-sammlungen.de/de/view/bsb10795738?page=62) · DE  
+   Ogłoszenie dyrekcji prowincjonalnej Landschaftu z Bydgoszczy, 25 grudnia 1826 r. S. 2–3 dodatku, obrazy 62–63. Powtórzone na obrazach 132–133. Folwark Geglenfelde: 530 i 1501 mórg pola, 303 morgi lasu, wszystko w mierze reńskiej. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
