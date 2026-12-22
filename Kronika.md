@@ -545,7 +545,7 @@ Pozycja 26: nazwa polska, dopełniacz z przymiotnikiem i dawna nazwa niemiecka. 
 
 Latem 1947 roku powiat podzielono na cztery okręgi kominiarskie. Wyczechy znalazły się w drugim, z Łożą, Raciniewem i Olszanowem. [127](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038538_106406091/page/n12/mode/1up)
 
-W maju 1951 roku wagi i odważniki z gminy Łoża, także z Wyczech, miano sprawdzać w Czarnem. Wyznaczono na to trzy dni, od 21 do 23 maja. Za używanie niesprawdzonych groziła grzywna do 1500 złotych, areszt do sześciu tygodni albo obie kary naraz. [166](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up)
+W maju 1951 roku wagi i odważniki z gminy Łoża, także z Wyczech, miano sprawdzać w Czarnem. Wyznaczono na to trzy dni, od 21 do 23 maja. Za używanie w handlu niesprawdzonych groziła grzywna do 1500 złotych, areszt do sześciu tygodni albo obie kary naraz. [166](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up)
 
 W 1948 roku Wyczechy były jedną z gromad w gminie Łoża. Uchwałą z 5 października 1954 roku Wojewódzka Rada Narodowa w Koszalinie utworzyła gromadę Wyczechy z siedzibą gromadzkiej rady narodowej w Wyczechach. Weszły do niej dotychczasowe gromady Wyczechy, Nadziejewo, Raciniewo, Łoża i Zalesie. Z końcem 1959 roku doszła Biernatka, przeniesiona z gromady Bińcze. Nazwa „gromada” pozostała w obiegu, lecz zmieniły się zarówno jej granice, jak i zadania. [46](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18) [76](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [77](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977) [47](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=6)
 
@@ -565,7 +565,7 @@ Jesienią 1954 roku nowej gromadzkiej radzie w Wyczechach wyznaczono dziesięciu
 
 W 1957 roku we wsi było koło Ludowych Zespołów Sportowych. Znamy je z drobnej sprawy. Koło nie zapłaciło prenumeraty, więc redakcja biuletynu komitetu kultury fizycznej w Koszalinie wstrzymała mu wysyłkę pisma. [163](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS050988_1957_014/page/n5/mode/1up)
 
-Śluby i narodziny zgłaszano w mieście. Od 1 stycznia 1960 roku urząd stanu cywilnego w Czarnem prowadził księgi także dla gromad Wyczechy i Sierpowo. Tak samo postanowiono w uchwale ogłoszonej w maju 1968 roku. [167](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) [133](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038477_106116500/page/n1/mode/1up)
+Śluby i narodziny zgłaszano w mieście. Od 1 stycznia 1960 roku urząd stanu cywilnego w Czarnem miał prowadzić księgi także dla gromad Wyczechy i Sierpowo. Tak samo postanowiono w uchwale ogłoszonej w maju 1968 roku. [167](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) [133](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038477_106116500/page/n1/mode/1up)
 
 W 1961 roku rada gromadzka w Wyczechach nadal liczyła piętnaście osób. Tyle samo miało Sierpowo i kilka innych gromad. Mniejszej rady w powiecie nie było. [131](https://archive.org/details/jbc.bj.uj.edu.pl.0002_NDIGCZAS038477_106116149/page/n2/mode/1up)
 
@@ -579,7 +579,7 @@ Uchwałami z 29 września 1971 roku zniesiono gromady Sierpowo i Wyczechy i utwo
 
 Uchwała z 9 grudnia 1972 roku. Wyczechy zamykają wyliczenie w punkcie 2. Łoży w nim nie ma. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
-Od 1 stycznia 1972 roku rolnicy indywidualni z dotychczasowej gromady Wyczechy płacili obniżony podatek gruntowy. Stawka wynosiła 135 złotych od hektara przeliczeniowego gruntów ornych. Obniżono ją tam, gdzie wcześniej obowiązywały niższe normy obowiązkowych dostaw zboża, ziemniaków i zwierząt rzeźnych. [169](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up)
+Od 1 stycznia 1972 roku rolnicy indywidualni z dotychczasowej gromady Wyczechy mieli płacić obniżony podatek gruntowy. Stawka wynosiła 135 złotych od hektara gruntów ornych, liczonego według urzędowego przelicznika. Obniżkę dostały miejsca, w których wcześniej rolnicy mieli mniejsze obowiązkowe dostawy zboża, ziemniaków i zwierząt rzeźnych. [169](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up)
 
 ### Do szkoły „bonanzą”
 
