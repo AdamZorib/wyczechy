@@ -497,7 +497,11 @@ Pozycja 26: nazwa polska, dopełniacz z przymiotnikiem i dawna nazwa niemiecka. 
 
 ### Kiedy w Wyczechach załatwiano sprawy sąsiadów
 
+Latem 1947 roku powiat podzielono na cztery okręgi kominiarskie. Wyczechy znalazły się w drugim, z Łożą, Raciniewem i Olszanowem. [127](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038538_106406091/page/n12/mode/1up)
+
 W 1948 roku Wyczechy były jedną z gromad w gminie Łoża. Uchwałą z 5 października 1954 roku Wojewódzka Rada Narodowa w Koszalinie utworzyła gromadę Wyczechy z siedzibą gromadzkiej rady narodowej w Wyczechach. Weszły do niej dotychczasowe gromady Wyczechy, Nadziejewo, Raciniewo, Łoża i Zalesie. Z końcem 1959 roku doszła Biernatka, przeniesiona z gromady Bińcze. Nazwa „gromada” pozostała w obiegu, lecz zmieniły się zarówno jej granice, jak i zadania. [46](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18) [76](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [77](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977) [47](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=6)
+
+Wyczechy były ważnym miejscem dla sąsiadów już wcześniej. W sierpniu 1952 roku, przed wyborami do Sejmu, w siedzibie tutejszego zespołu PGR wyznaczono lokal wyborczy. Mieli do niego przyjść mieszkańcy dziesięciu gromad, między innymi Łoży, Nadziejewa, Raciniewa i Olszanowa. [128](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n14/mode/1up)
 
 ![Gromada Wyczechy w uchwale z 5 października 1954 roku](assets/gromada54.webp)
 
@@ -719,6 +723,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **28 IV 1947** — Nazwa Wyczechy w „Szczecińskim Dzienniku Wojewódzkim”. [75](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087)
 
 **12 II 1948** — Nazwa ogłoszona w „Monitorze Polskim”. [45](https://monitorpolski.gov.pl/M1948014005501.pdf#page=4)
+
+**VIII 1952** — Lokal wyborczy dla dziesięciu gromad w zespole PGR. [128](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n14/mode/1up)
 
 **5 X 1954** — Uchwała o gromadzie Wyczechy z siedzibą rady we wsi. [76](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
@@ -1398,6 +1404,12 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 126. [Eugen Huhn, Topographisch-statistisch-historisches Lexikon von Deutschland, t. 2](https://archive.org/details/11121973bsb/page/n528/mode/1up) · DE  
    Hildburghausen 1845, s. 499. „Geglenfelde”, powiat Schlochau, majątek główny w parafii Ruthenberg, własność szlachecka, 14 domów i 129 mieszkańców. — Odczyt ze skanu · XII 2026
+
+127. [Szczeciński Dziennik Wojewódzki, nr 10 z 15 VIII 1947 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038538_106406091/page/n12/mode/1up) · PL  
+   Poz. 80, zarządzenie wojewody z 27 VII 1947 r. o podziale powiatu człuchowskiego na okręgi kominiarskie. — Odczyt ze skanu · XII 2026
+
+128. [Dziennik Urzędowy WRN w Koszalinie, nr 4 z 6 IX 1952 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n14/mode/1up) · PL  
+   Uchwała Prezydium PRN w Człuchowie z sierpnia 1952 r. o obwodach głosowania, gmina Łoża, obwód z siedzibą w Wyczechach. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

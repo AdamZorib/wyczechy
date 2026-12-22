@@ -12,7 +12,7 @@ Otwórz Claude Code w lokalnym repozytorium `wyczechy` i wskaż mu rozpakowany f
 
 ## Co się zmieniło
 
-- Kronika zawiera 6 głównych części, kalendarium, indeks, wskazówki genealogiczne, schemat okolicy, interaktywny arkusz z 1935 roku, streszczenie niemieckie i 51 materiałów w czytelni. Wyszukiwanie tekstowe działa pod Ctrl+K lub Cmd+K. Spis 126 źródeł ma własną wyszukiwarkę i filtry. Numer można wpisać np. jako `#93`.
+- Kronika zawiera 6 głównych części, kalendarium, indeks, wskazówki genealogiczne, schemat okolicy, interaktywny arkusz z 1935 roku, streszczenie niemieckie i 51 materiałów w czytelni. Wyszukiwanie tekstowe działa pod Ctrl+K lub Cmd+K. Spis 128 źródeł ma własną wyszukiwarkę i filtry. Numer można wpisać np. jako `#93`.
 - Opowieść ma prolog, 16 rozdziałów i epilog, około 6,4 tys. słów. Czas 30–35 minut odnosi się do cichej lektury w tempie mniej więcej 180–210 słów na minutę. Kliknięcie przypisu otwiera tę samą pozycję w kronice. Zachowano dawne identyfikatory rozdziałów i źródeł dla istniejących linków.
 - Do bibliografii dopisano pozycje 91–108. Wśród nich są dokumentacja budowy szkoły, doniesienia niemieckie, prasa regionalna z lat 1967–2001 i gminny plan funduszu po zmianach z grudnia 2026 roku. Rozszerzono opisy pozycji 34, 61, 74 i 82.
 - Nowe reprodukcje to dwie strony wydania Paula Panskego z 1921 roku, dwie strony pruskiego wykazu szkół według stanu z 1 maja 1927 roku i strona 18 leksykonu gmin z 1930 roku. Pliki zawierają całe strony. W podglądach zestawiono fragmenty tych samych stron. Podświetlenie wiersza w powiększeniu i punkty na mapie są pomocą redakcyjną. Oryginał otwiera się bez oznaczeń.
