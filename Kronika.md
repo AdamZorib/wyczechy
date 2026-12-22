@@ -68,7 +68,7 @@ Był to zły czas. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorz
 
 Osiem brakujących łanów trzymał szlachcic Thomas Becker. Król dał mu na nie osobny przywilej, razem z połową Gockowa. [136](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html) W 1570 roku od ośmiu łanów w Wyczechach rozliczał się Jakub Becker, a od pozostałych Maciej a Walde. Podział wsi między te dwie rodziny trwał więc co najmniej czterdzieści cztery lata. Pokrewieństwa obu Beckerów źródła nie podają, choć jest bardzo prawdopodobne. [136](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html) [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
 
-31 października 1557 roku Zygmunt August potwierdził przywilej Henningowi a Walde z Łoży i jego czterem braciom. Osiem łanów Beckera znów z niego wyłączono. [137](http://agadd2.home.net.pl/metrykalia/MK/0091/PL_1_4_1-091_0026.html)
+31 października 1557 roku Zygmunt August potwierdził przywilej Henningowi a Walde z Łoży i jego czterem braciom. Osiem łanów Beckera znów z niego wyłączono. Koniec wpisu w księdze się nie zachował. Datę znamy tylko z drukowanego streszczenia. [137](http://agadd2.home.net.pl/metrykalia/MK/0091/PL_1_4_1-091_0026.html)
 
 ![Osiem łanów Thomasa Beckera](assets/mk1526.webp)
 
@@ -1483,7 +1483,7 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
    Archiwum Główne Akt Dawnych w Warszawie. Przywilej Zygmunta Starego dla Henninga de Wolde, Gdańsk, 21 czerwca 1526 r. Wpis dla Thomasa Beckera: s. 93, poz. 14631 w streszczeniu. Tekst łaciński. Streszczenie: „Matricularum Regni Poloniae summaria”, cz. 4, poz. 14634. — Odczyt ze skanu · XII 2026
 
 137. [Metryka Koronna, księga MK 91, k. 20–21v](http://agadd2.home.net.pl/metrykalia/MK/0091/PL_1_4_1-091_0026.html) · PL  
-   Archiwum Główne Akt Dawnych w Warszawie. Zygmunt August potwierdza przywilej braciom a Walde, Wilno, 31 października 1557 r. (data za streszczeniem). Tekst łaciński. Drukowane streszczenie, „Matricularum Regni Poloniae summaria”, cz. 5, poz. 8126, datuje starszy przywilej na 1506 rok. W księdze stoi 1526. — Odczyt ze skanu · XII 2026
+   Archiwum Główne Akt Dawnych w Warszawie. Zygmunt August potwierdza przywilej braciom a Walde, Wilno, 31 października 1557 r. (data i miejsce za streszczeniem, koniec wpisu w księdze się nie zachował). Tekst łaciński. Drukowane streszczenie, „Matricularum Regni Poloniae summaria”, cz. 5, poz. 8126, datuje starszy przywilej na 1506 rok. W księdze stoi 1526. — Odczyt ze skanu · XII 2026
 
 138. [Theophil von Barsewisch, Geschichte des Großherzoglich Badischen Leib-Grenadier-Regiments](https://archive.org/details/bub_gb_QuugAAAAMAAJ/page/n46/mode/1up) · DE  
    Karlsruhe 1893. S. 43–44, marsz spod Szczecina do Starogardu Gdańskiego w lutym 1807 roku. — Odczyt ze skanu · XII 2026
