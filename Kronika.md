@@ -549,6 +549,10 @@ W 1948 roku Wyczechy były jedną z gromad w gminie Łoża. Uchwałą z 5 paźdz
 
 Wyczechy były ważnym miejscem dla sąsiadów już wcześniej. W sierpniu 1952 roku, przed wyborami do Sejmu, w siedzibie tutejszego zespołu PGR wyznaczono lokal wyborczy. Mieli do niego przyjść mieszkańcy 35 miejscowości, między innymi Łoży, Nadziejewa, Raciniewa, Olszanowa i Biernatki. [128](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n14/mode/1up)
 
+![Gromada Wyczechy w uchwale z 5 października 1954 roku](assets/gromada54.webp)
+
+Punkt 3 wskazuje Wyczechy jako siedzibę rady i wylicza pięć dotychczasowych gromad gminy Łoża. [76](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+
 W grudniu 1952 roku gazety pisały o traktorzyście z zespołu PGR w Wyczechach. Dostał Srebrny Krzyż Zasługi. Według gazet zapoczątkował w województwie współzawodnictwo traktorzystów o dłuższą jazdę bez remontu. Jego Ursus miał przepracować od 1949 roku 6500 godzin bez naprawy głównej. Gazety nagłaśniały wtedy rekordy pracy, a tej liczby nie możemy sprawdzić. [161](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-089310_268309/page/n0/mode/1up)
 
 W sierpniu 1953 roku w gospodarstwach zespołu pracowali junacy z województwa łódzkiego. Była to 238. brygada „Służby Polsce”, organizacji, w której młodzież wykonywała prace na rzecz państwa. List wymienia pracę przy kombajnie i w magazynie. 24 sierpnia brygadę rozwiązano, a następnego dnia junacy wyjechali. Opisał to jeden z nich w liście do łódzkiej gazety. [162](https://archive.org/details/bc.wbp.lodz.pl.Express_Ilustrowany1953_nr206_z_118710/page/n4/mode/1up)
@@ -556,10 +560,6 @@ W sierpniu 1953 roku w gospodarstwach zespołu pracowali junacy z województwa �
 Zespół PGR w Wyczechach miał w spisie telefonów na rok 1954 własną centralę, pod numerem 13 w sieci Czarnego. Pod tym samym hasłem wpisano trzy gospodarstwa: Idaszewo pod numerem 9, „Sokole 2” pod 17 i „Sokole 1” pod 19. Drugi telefon zespołu, numer 2, był w sieci Domisławia. Osobnej sieci Wyczechy nie miały. Spis mówi tylko o tym, kto miał telefon, a nie o wszystkim, co działało we wsi. [158](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up)
 
 W 1957 roku we wsi było koło Ludowych Zespołów Sportowych. Znamy je z drobnej sprawy. Koło nie zapłaciło prenumeraty, więc redakcja biuletynu komitetu kultury fizycznej w Koszalinie wstrzymała mu wysyłkę pisma. [163](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS050988_1957_014/page/n5/mode/1up)
-
-![Gromada Wyczechy w uchwale z 5 października 1954 roku](assets/gromada54.webp)
-
-Punkt 3 wskazuje Wyczechy jako siedzibę rady i wylicza pięć dotychczasowych gromad gminy Łoża. [76](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
 W 1961 roku rada gromadzka w Wyczechach liczyła piętnaście osób. Tyle samo miało Sierpowo i kilka innych gromad. Mniejszej rady w powiecie nie było. [131](https://archive.org/details/jbc.bj.uj.edu.pl.0002_NDIGCZAS038477_106116149/page/n2/mode/1up)
 
