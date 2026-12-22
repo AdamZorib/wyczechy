@@ -102,6 +102,8 @@ Ernst Bahr, rekonstruując granice dekanatów, zaliczył Wyczechy i Raciniewo do
 
 Pozostaje pytanie o tutejszy kościół ewangelicki. Według badań Aleksandra Klempa powstał pod koniec XVI albo w pierwszej połowie XVII wieku i zanikł po 1653 roku. Słownik geograficzny w haśle o Łoży przekazuje, że Raciniewo i „Gilgenfeld” dawały dawniej proboszczowi w Łoży tacę, ale w Gilgenfeldzie „luterscy mieszkańcy zbór sobie wystawili i nie chcieli dla tego nic płacić”. Nie wiadomo, czy zbór stał dokładnie tam, gdzie poprzednia świątynia. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [63](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/763)
 
+Lech Łbik wskazuje wcześniejszy czas. Zalicza Wyczechy do osiemnastu miejscowości powiatu, w których luteranie wznieśli kościoły w drugiej połowie XVI wieku. [160](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_13_242955/page/n68/mode/1up)
+
 ![Wyczechy w opracowaniu Ernsta Bahra](assets/loza.webp)
 
 Zestawienie opublikowane w 1938 roku można porównać z widocznym wyżej wpisem poborcy. [7](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=158)
@@ -180,7 +182,7 @@ Dokładnie te same liczby, 14 domów i 129 mieszkańców, powtórzył w 1845 rok
 
 ### Spadek po landracie Gerdesie
 
-W kwietniu 1825 roku Wyczechy i Łoża należały do spadku po „zmarłym landracie Gerdesie”. Landrat stał na czele powiatu. Gerdes zmarł przed październikiem 1823 roku, bo wtedy wyprzedawano jego rzeczy. [151](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341) Dobra były już pod zarządem przymusowym. Kurator, czyli wyznaczony zarządca, Konietzka chciał je wydzierżawić na trzy lata, od świętego Jana, z obsianymi polami i całym inwentarzem. Dzierżawca przejmował też owczarnię, świadczenia chłopów, polowanie na drobną i średnią zwierzynę oraz wypas świń w lesie. Licytację wyznaczono na 16 maja we dworze w Hammersteinie. Kiedy Gerdes kupił Wyczechy, nie wiemy. Późniejsze opracowania podają go jako właściciela sąsiedniej Łoży pod 1816 rokiem. [149](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=265)
+W kwietniu 1825 roku Wyczechy i Łoża należały do spadku po „zmarłym landracie Gerdesie”. Landrat stał na czele powiatu. 4 września 1823 roku Gerdes już nie żył. Tego dnia ogłoszono wyprzedaż jego rzeczy. [151](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341) Dobra były już pod zarządem przymusowym. Kurator, czyli wyznaczony zarządca, Konietzka chciał je wydzierżawić na trzy lata, od świętego Jana, z obsianymi polami i całym inwentarzem. Dzierżawca przejmował też owczarnię, świadczenia chłopów, polowanie na drobną i średnią zwierzynę oraz wypas świń w lesie. Licytację wyznaczono na 16 maja we dworze w Hammersteinie. Kiedy Gerdes kupił Wyczechy, nie wiemy. Późniejsze opracowania podają go jako właściciela sąsiedniej Łoży pod 1816 rokiem. [149](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=265)
 
 W grudniu 1826 roku oba majątki, Łoża i Wyczechy, należały już do Landschaftu, czyli ziemskiego towarzystwa kredytowego Prus Zachodnich. Przysądzono mu je, najpewniej za długi po Gerdesie. Samo ogłoszenie nie podaje jego nazwiska. Towarzystwo chciało sprzedać dobra razem, 5 kwietnia 1827 roku o dziesiątej rano w Czarnem. W 1824 roku wyceniono je na 19 046 talarów. Do folwarku w Wyczechach należało ponad dwa tysiące mórg pola i 303 morgi lasu. Obie wsie były już oddzielone od gruntów dworskich. Ich mieszkańcy płacili rocznie 39 talarów i odrabiali 1567 dni pracy ręcznej oraz 260 dni z zaprzęgiem. Kto wygrał licytację, nie wiemy. [148](https://www.digitale-sammlungen.de/de/view/bsb10795738?page=62)
 
@@ -547,7 +549,13 @@ W 1948 roku Wyczechy były jedną z gromad w gminie Łoża. Uchwałą z 5 paźdz
 
 Wyczechy były ważnym miejscem dla sąsiadów już wcześniej. W sierpniu 1952 roku, przed wyborami do Sejmu, w siedzibie tutejszego zespołu PGR wyznaczono lokal wyborczy. Mieli do niego przyjść mieszkańcy 35 miejscowości, między innymi Łoży, Nadziejewa, Raciniewa, Olszanowa i Biernatki. [128](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n14/mode/1up)
 
+W grudniu 1952 roku gazety pisały o traktorzyście z zespołu PGR w Wyczechach. Dostał Srebrny Krzyż Zasługi. Namawiał kolegów z całego województwa, żeby dłużej jeździli bez remontu. Jego własny Ursus przepracował od 1949 roku 6500 godzin bez naprawy głównej. Gazety nagłaśniały wtedy rekordy pracy, a tej liczby nie możemy sprawdzić. [161](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-089310_268309/page/n0/mode/1up)
+
+W sierpniu 1953 roku w gospodarstwach zespołu pracowali junacy z województwa łódzkiego. Była to 238. brygada „Służby Polsce”, organizacji, w której młodzież wykonywała prace na rzecz państwa. Obsługiwali kombajn i magazyn. 24 sierpnia brygadę rozwiązano, a następnego dnia junacy wyjechali. Opisał to jeden z nich w liście do łódzkiej gazety. [162](https://archive.org/details/bc.wbp.lodz.pl.Express_Ilustrowany1953_nr206_z_118710/page/n4/mode/1up)
+
 Zespół PGR w Wyczechach miał w spisie telefonów na rok 1954 własną centralę, pod numerem 13 w sieci Czarnego. Pod tym samym hasłem wpisano trzy gospodarstwa: Idaszewo pod numerem 9 i dwa w Sokolu, pod 17 i 19. Drugi telefon zespołu, numer 2, był w sieci Domisławia. Osobnej sieci Wyczechy nie miały. Spis mówi tylko o tym, kto miał telefon, a nie o wszystkim, co działało we wsi. [158](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up)
+
+W 1957 roku we wsi było koło Ludowych Zespołów Sportowych. Znamy je z drobnej sprawy. Koło nie zapłaciło prenumeraty, więc komitet kultury fizycznej w Koszalinie wstrzymał mu wysyłkę swojego biuletynu. [163](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS050988_1957_014/page/n5/mode/1up)
 
 ![Gromada Wyczechy w uchwale z 5 października 1954 roku](assets/gromada54.webp)
 
@@ -820,9 +828,15 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **VIII 1952** — Lokal wyborczy dla 35 miejscowości w zespole PGR. [128](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n14/mode/1up)
 
+**XII 1952** — Traktorzysta z zespołu PGR dostaje Srebrny Krzyż Zasługi. [161](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-089310_268309/page/n0/mode/1up)
+
+**VIII 1953** — Brygada „Służby Polsce” z łódzkiego pracuje w gospodarstwach zespołu. [162](https://archive.org/details/bc.wbp.lodz.pl.Express_Ilustrowany1953_nr206_z_118710/page/n4/mode/1up)
+
 **1954** — Zespół PGR w Wyczechach ma centralę pod numerem 13 w sieci Czarnego. [158](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up)
 
 **5 X 1954** — Uchwała o gromadzie Wyczechy z siedzibą rady we wsi. [76](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+
+**X 1957** — Koło LZS w Wyczechach. [163](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS050988_1957_014/page/n5/mode/1up)
 
 **31 XII 1959** — Biernatka przechodzi do gromady Wyczechy. [77](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977)
 
@@ -995,7 +1009,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **Sroczyński, Tadeusz** — Kierownik kompleksu Wyczechy w reportażu z 1974 roku.
 
-**Gerdes** — Landrat. Łoża i Wyczechy należały do spadku po nim. Zmarł przed październikiem 1823 roku.
+**Gerdes** — Landrat. Łoża i Wyczechy należały do spadku po nim. 4 września 1823 roku już nie żył.
 
 **Stiemert** — Zastępca przełożonego obszaru dworskiego w 1880 roku.
 
@@ -1594,7 +1608,7 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
    Archiwum Główne Akt Dawnych w Warszawie. K. 21, dawna s. 41, 3 XI 1722, komisja w sprawie granicy między Nadziejewem a Łożą, przy Łoży podpułkownik de Manteuffel Kiełpiński. — Odczyt ze skanu · XII 2026
 
 151. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1823, dodatek z ogłoszeniami](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341) · DE  
-   S. 297 (obraz 341): „Mobiliar-Nachlaß des verstorbenen Landrath Gerdes”. — Odczyt ze skanu · XII 2026
+   S. 297–298 (obrazy 341–342). Ogłoszenie z 4 września 1823 r.: „Mobiliar-Nachlaß des verstorbenen Landrath Gerdes”. — Odczyt ze skanu · XII 2026
 
 152. [Königlich Preußischer Staats-Anzeiger, 12 IV 1853](https://www.digitale-sammlungen.de/de/view/bsb10486465?page=596) · DE  
    Obraz 596, ogłoszenie nr 488, Marienwerder, 23 III 1853 r. List nr 10 „Loosen und Geglenfelde” na 1000 talarów umorzony wyrokiem sądu z 2 II 1853 r. — Odczyt ze skanu · XII 2026
@@ -1619,6 +1633,18 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 159. [GUS, Bank Danych Lokalnych, ludność miejscowości Wyczechy w 1998 i 2002 roku](https://bdl.stat.gov.pl/bdl/dane/podgrup/temat) · PL  
    Miejscowość o identyfikatorze 0742687, tematy P2883 i P2867. 1998: 856 osób, 2002: 857 osób. W 2021 roku 691 osób (temat P4182). — Odczyt danych · XII 2026
+
+160. [Lech Łbik, Średniowieczne parafie w Ostrowitem i Silnie koło Chojnic](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_13_242955/page/n68/mode/1up) · PL  
+   Baszta 13, Chojnice 2016, s. 67 i przypis 7. Wykaz osiemnastu kościołów wzniesionych przez luteranów w powiecie człuchowskim w drugiej połowie XVI wieku. — Sprawdzono na obrazie strony · XII 2026
+
+161. [Ilustrowany Kurier Polski, 17 XII 1952, nr 302](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-089310_268309/page/n0/mode/1up) · PL  
+   S. 1, „Krzyże Zasługi dla przodowników pracy z PGR”. Traktorzysta z zespołu PGR Wyczechy. Tę samą wiadomość podała „Trybuna Ludu”, 1952, nr 351 (tekst rozpoznany maszynowo). — Sprawdzono na obrazie strony · XII 2026
+
+162. [Express Ilustrowany, 29 VIII 1953, nr 206](https://archive.org/details/bc.wbp.lodz.pl.Express_Ilustrowany1953_nr206_z_118710/page/n4/mode/1up) · PL  
+   List czytelnika „Spełniliśmy obowiązek…”, obraz 5. Brygada nr 238 „Służby Polsce” w gospodarstwach zespołu PGR Wyczechy. — Sprawdzono na obrazie strony · XII 2026
+
+163. [Biuletyn Sportowy WKKF w Koszalinie, 12 X 1957, nr 14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS050988_1957_014/page/n5/mode/1up) · PL  
+   Komunikat redakcji, poz. 29: koło sportowe LZS Wyczechy. — Sprawdzono na obrazie strony · XII 2026
 
 ## O opracowaniu
 
