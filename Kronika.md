@@ -204,6 +204,8 @@ List z tym samym numerem i na tę samą kwotę trafił potem przed najwyższy s�
 
 Pierwszy pewny właściciel po licytacji z 1827 roku to Rieck. W październiku 1852 roku urzędowa lista wyborców nazywa go właścicielem dóbr w Łoży. Wyczech nie wymienia. [154](https://www.digitale-sammlungen.de/de/view/bsb10014924?page=327) Wykaz dóbr rycerskich Prus z 1857 roku podaje go przy Geglenfelde. Nazwiska zebrano według stanu z początku 1856 roku, a dla dużej części dóbr późniejsze zmiany właścicieli uzupełniono. Rieck miał więc Wyczechy najpóźniej w 1857 roku, a może już na początku 1856 roku. Osobnej Łoży w wykazie dla powiatu nie ma. Dlaczego ją pominięto, nie wiemy. [144](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
+Około 1870 roku Wyczechy i Łoża miały już dwóch różnych Riecków. Na liście udziałowców przyszłej kolei stoi H. Rieck z Wyczech, najpewniej Hermann, z kwotą 600 talarów i D. Rieck z Łoży z tysiącem. Czy zapłacili, nie wiemy, bo wielu podpisanych po cichu zwolniono z wpłaty. [170](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=60)
+
 ### Komu przysługiwał opał
 
 W opisie akt z 1862 roku pod nazwą wsi pojawia się drewno opałowe. Następne jednostki dotyczą prawa wypasu i podziału gruntów wydzielonych w zamian za korzystanie z pastwisk. W jednym z opisów mowa wprost o wypasie w lesie. Samo rozgraniczenie wsi i dworu pozostawiło więc do rozstrzygnięcia całkiem przyziemne sprawy. [15](https://www.szukajwarchiwach.gov.pl/de/seria?_Seria_cur=1&_Seria_delta=200&_Seria_id_serii=486374&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
@@ -1673,6 +1675,9 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 169. [Dziennik Urzędowy WRN w Koszalinie, nr 10 z 1971 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up) · PL  
    S. 2, poz. 87. Uchwała Prezydium WRN nr 81/740/71 z 8 XII 1971 r. o obniżonych stawkach podatku gruntowego. Gromada Wyczechy: 135 zł. — Odczyt ze skanu · XII 2026
+
+170. [Haus der Abgeordneten, sesja 1873/74, druk nr 11, lista udziałowców kolei Wangerin–Konitz](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=60) · DE  
+   S. 37–57. Poz. 373: H. Rieck, właściciel dóbr rycerskich, Geglenfelde, 600 talarów. Poz. 433: D. Rieck, Loosen, 1000 talarów. Podpisy zbierano po odezwie z listopada 1869 r., listę oddano ministrowi w kwietniu 1870 r. Lista nie podaje powiatów. Na s. 28: wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
