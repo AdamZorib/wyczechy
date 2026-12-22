@@ -182,6 +182,8 @@ Dokładnie te same liczby, 14 domów i 129 mieszkańców, powtórzył w 1845 rok
 
 W grudniu 1847 roku w Rathsthal doszło do pożaru. Według zgłoszenia von Toporskiego ogień strawił list zastawny nr 10 wystawiony na dobrach Łoża i Wyczechy. Był wart tysiąc talarów. Razem z nim miały spłonąć kupony odsetkowe sięgające Bożego Narodzenia 1850 roku. [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS018713_67332498/page/n3/mode/1up)
 
+Rok później Wyczechy miały wspólny sąd dworski z Łożą. Jesienią 1848 roku urzędowy wykaz wpłat na potrzeby państwa wymienia sąd patrymonialny „Loosen und Geglerfelde” z siedzibą w Czarnem. Wpłacił on 20 talarów w imieniu nieletniej Caroline Prodöhl. Wspólny sąd sugeruje, że oba majątki miały wtedy jednego właściciela. Nazwiska wykaz nie podaje. Nie mówi też, w której wsi mieszkała Caroline. [140](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n917/mode/1up)
+
 W lutym 1848 roku w gazecie wydawanej w Poznaniu ukazało się wezwanie z Kwidzyna. Gdyby ktoś miał w rękach zaginiony dokument, mógł się jeszcze zgłosić przed jego umorzeniem. Obwieszczenie bywa czytane od nazwy miejscowości. Dopiero kilka słów dalej widać, że pożar wydarzył się gdzie indziej. [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS018713_67332498/page/n3/mode/1up)
 
 ![Spalony list zastawny](assets/list.webp)
@@ -695,6 +697,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1835** — Słownik odnotowuje 14 domów i 129 mieszkańców. [13](https://sbc.org.pl/Content/657990/PDF/Ea62-1835-02-0001.pdf#page=154)
 
 **1847–1848** — Pożar i wezwanie dotyczące listu zastawnego. [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS018713_67332498/page/n3/mode/1up)
+
+**X 1848** — Wspólny sąd patrymonialny Łoży i Wyczech w Czarnem. [140](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n917/mode/1up)
 
 **1858** — 161 mieszkańców, właścicielem Rieck. [64](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n345/mode/1up)
 
@@ -1490,6 +1494,9 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 139. [Geschichte der Organisation der Landwehr in Pommern und Westpreußen im Jahre 1813](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up) · DE  
    Beiheft zum Militair-Wochenblatt, Berlin 1858. S. 87, 92, 105, 143 i 162–163, powiat chojnicki. — Odczyt ze skanu · XII 2026
+
+140. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1848, nr 44](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n917/mode/1up) · DE  
+   S. 264, poz. 937, wykaz wpłat z 22–28 października 1848 r.: „Patrimonialgericht Loosen und Geglerfelde zu Hammerstein für die minorenne Caroline Prodöhl”, 20 talarów. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
