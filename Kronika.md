@@ -545,6 +545,8 @@ Pozycja 26: nazwa polska, dopełniacz z przymiotnikiem i dawna nazwa niemiecka. 
 
 Latem 1947 roku powiat podzielono na cztery okręgi kominiarskie. Wyczechy znalazły się w drugim, z Łożą, Raciniewem i Olszanowem. [127](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038538_106406091/page/n12/mode/1up)
 
+W maju 1951 roku wagi i odważniki z gminy Łoża, także z Wyczech, miano sprawdzać w Czarnem. Wyznaczono na to trzy dni, od 21 do 23 maja. Za używanie niesprawdzonych groziła grzywna do 1500 złotych, areszt do sześciu tygodni albo obie kary naraz. [166](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up)
+
 W 1948 roku Wyczechy były jedną z gromad w gminie Łoża. Uchwałą z 5 października 1954 roku Wojewódzka Rada Narodowa w Koszalinie utworzyła gromadę Wyczechy z siedzibą gromadzkiej rady narodowej w Wyczechach. Weszły do niej dotychczasowe gromady Wyczechy, Nadziejewo, Raciniewo, Łoża i Zalesie. Z końcem 1959 roku doszła Biernatka, przeniesiona z gromady Bińcze. Nazwa „gromada” pozostała w obiegu, lecz zmieniły się zarówno jej granice, jak i zadania. [46](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18) [76](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [77](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977) [47](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=6)
 
 Wyczechy były ważnym miejscem dla sąsiadów już wcześniej. W sierpniu 1952 roku, przed wyborami do Sejmu, w siedzibie tutejszego zespołu PGR wyznaczono lokal wyborczy. Mieli do niego przyjść mieszkańcy 35 miejscowości, między innymi Łoży, Nadziejewa, Raciniewa, Olszanowa i Biernatki. [128](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n14/mode/1up)
@@ -559,13 +561,15 @@ W sierpniu 1953 roku w gospodarstwach zespołu pracowali junacy z województwa �
 
 Zespół PGR w Wyczechach miał w spisie telefonów na rok 1954 własną centralę, pod numerem 13 w sieci Czarnego. Pod tym samym hasłem wpisano trzy gospodarstwa: Idaszewo pod numerem 9, „Sokole 2” pod 17 i „Sokole 1” pod 19. Drugi telefon zespołu, numer 2, był w sieci Domisławia. Osobnej sieci Wyczechy nie miały. Spis mówi tylko o tym, kto miał telefon, a nie o wszystkim, co działało we wsi. [158](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up)
 
+Jesienią 1954 roku nowej gromadzkiej radzie w Wyczechach wyznaczono dziesięciu członków. W grudniu 1957 roku miało ich być już piętnastu. [164](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109765/page/n1/mode/1up) [165](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038477_106109932/page/n1/mode/1up)
+
 W 1957 roku we wsi było koło Ludowych Zespołów Sportowych. Znamy je z drobnej sprawy. Koło nie zapłaciło prenumeraty, więc redakcja biuletynu komitetu kultury fizycznej w Koszalinie wstrzymała mu wysyłkę pisma. [163](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS050988_1957_014/page/n5/mode/1up)
 
-W 1961 roku rada gromadzka w Wyczechach liczyła piętnaście osób. Tyle samo miało Sierpowo i kilka innych gromad. Mniejszej rady w powiecie nie było. [131](https://archive.org/details/jbc.bj.uj.edu.pl.0002_NDIGCZAS038477_106116149/page/n2/mode/1up)
+Śluby i narodziny zgłaszano w mieście. Od 1 stycznia 1960 roku urząd stanu cywilnego w Czarnem prowadził księgi także dla gromad Wyczechy i Sierpowo. Tak samo postanowiono w uchwale ogłoszonej w maju 1968 roku. [167](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) [133](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038477_106116500/page/n1/mode/1up)
+
+W 1961 roku rada gromadzka w Wyczechach nadal liczyła piętnaście osób. Tyle samo miało Sierpowo i kilka innych gromad. Mniejszej rady w powiecie nie było. [131](https://archive.org/details/jbc.bj.uj.edu.pl.0002_NDIGCZAS038477_106116149/page/n2/mode/1up)
 
 W kwietniu 1967 roku władze wojewódzkie wybrały wsie, w których miały powstawać usługi dla całej okolicy. Pod Czarnem wskazano dwie, Wyczechy i Domisław. W takiej wsi przewidywano między innymi ośmioklasową szkołę, przedszkole, bibliotekę, ośrodek zdrowia, pocztę i wodociąg. Co z tego planu wykonano w Wyczechach, uchwała nie mówi. [132](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up)
-
-Śluby i narodziny zgłaszano w mieście. Według ogłoszenia z maja 1968 roku urząd stanu cywilnego w Czarnem obejmował także gromady Wyczechy i Sierpowo. [133](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038477_106116500/page/n1/mode/1up)
 
 W spisie dróg lokalnych z końca 1966 roku z Wyczech wychodziły trzy: do Domisławia i Krzemieniewa, do Gockowa oraz przez Łożę do Biskupnicy. W 1971 roku dwie pierwsze miały już wspólny numer 430. [134](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up) [135](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n5/mode/1up)
 
@@ -574,6 +578,8 @@ Uchwałami z 29 września 1971 roku zniesiono gromady Sierpowo i Wyczechy i utwo
 ![Dziewięć sołectw gminy Czarne](assets/gmina72.webp)
 
 Uchwała z 9 grudnia 1972 roku. Wyczechy zamykają wyliczenie w punkcie 2. Łoży w nim nie ma. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
+
+Od 1 stycznia 1972 roku rolnicy indywidualni z dotychczasowej gromady Wyczechy płacili obniżony podatek gruntowy. Stawka wynosiła 135 złotych od hektara przeliczeniowego gruntów ornych. Obniżono ją tam, gdzie wcześniej obowiązywały niższe dostawy zboża, ziemniaków i zwierząt rzeźnych. [169](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up)
 
 ### Do szkoły „bonanzą”
 
@@ -840,6 +846,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **31 XII 1959** — Biernatka przechodzi do gromady Wyczechy. [77](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977)
 
+**1 I 1960** — Metryki z gromady Wyczechy prowadzi urząd w Czarnem. [167](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up)
+
 **1965** — Powstanie stacji oceny odmian. [48](https://karzniczka.coboru.gov.pl/rys_hist)
 
 **19 IV 1967** — Wyczechy wśród wsi wybranych do rozbudowy usług. [132](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up)
@@ -1044,6 +1052,8 @@ Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po 
 Dla katolików punktem wyjścia jest parafia **Hammerstein** w Czarnem. Warto szukać także pod nazwą Hansfelde. W Nadziejewie działał kościół filialny, do którego według schematyzmu z 1867 roku należeli tutejsi katolicy. Tak samo przypisuje ich spis z 1910 roku. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [58](https://agoff.de/?p=94682) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
 Dla akt cywilnych użyj hasła **Standesamt Loosen**. Karta nr 354 w serwisie Westpreussen.de podaje roczniki i miejsca przechowywania: w Słupsku urodzenia 1903–1905, śluby 1939 oraz zgony 1876 i 1939, w urzędzie stanu cywilnego w Człuchowie urodzenia 1939, w Berlinie akta z lat 1940–1943. W Skanotece wybierz USC Łoża, zgony 1876, jednostkę 1876c i plik 001.jpg. W nagłówku aktu nr 1 zobaczysz Geglenfelde. [59](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354) [19](https://metryki.genealodzy.pl/id5347)
+
+Metryk z lat po 1959 roku szukaj w urzędzie w Czarnem. [167](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) W sierpniu 1969 roku ogłoszono, że dla gromady Wyczechy założono ewidencję gruntów. Może pomóc w szukaniu powojennych właścicieli ziemi. [168](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038527_106116539/page/n1/mode/1up)
 
 Po wojnie pierwszych rodzin szukaj w dokumentach oddziału PUR w Człuchowie oraz gminy Łoża. Warto zanotować obie polskie nazwy wsi, Adamów i Wyczechy, oraz dawną nazwę gospodarstwa. Opis zespołu gminy obejmuje lata 1946–1954. [43](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299) [44](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970) [4](https://czarne.pl/solectwo-wyczechy-loza.html)
 
@@ -1645,6 +1655,24 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 163. [Biuletyn Sportowy WKKF w Koszalinie, 12 X 1957, nr 14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS050988_1957_014/page/n5/mode/1up) · PL  
    Komunikat redakcji, poz. 29: koło sportowe LZS Wyczechy. — Sprawdzono na obrazie strony · XII 2026
+
+164. [Dziennik Urzędowy WRN w Koszalinie, nr 12 z X 1954 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109765/page/n1/mode/1up) · PL  
+   S. 68, poz. 35. Uchwała Prezydium Powiatowej Rady Narodowej w Człuchowie z 5 X 1954 r. o liczbie członków gromadzkich rad narodowych. Wyczechy: 10. — Odczyt ze skanu · XII 2026
+
+165. [Dziennik Urzędowy WRN w Koszalinie, nr 11 z 7 XII 1957 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038477_106109932/page/n1/mode/1up) · PL  
+   S. 1–2, poz. 45. Uchwała Powiatowej Rady Narodowej w Człuchowie nr 31/V/57 z 2 XII 1957 r. o liczbie członków gromadzkich rad narodowych. Wyczechy: 15. — Odczyt ze skanu · XII 2026
+
+166. [Dziennik Urzędowy WRN w Koszalinie, nr 2 z 1951 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up) · PL  
+   S. 3–4, poz. 13. Zarządzenie Naczelnika Okręgowego Urzędu Miar w Poznaniu z 14 IV 1951 r. o legalizacji narzędzi mierniczych. Gmina Łoża: Czarne, 21–23 V. — Odczyt ze skanu · XII 2026
+
+167. [Dziennik Urzędowy WRN w Koszalinie, nr 12 z 31 XII 1959 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) · PL  
+   Poz. 60, uchwała Prezydium WRN nr XXXI/334 z 31 XII 1959 r. o rejonowych urzędach stanu cywilnego. § 3 pkt 2: urząd w Czarnem dla miasta oraz gromad Wyczechy i Sierpowo. § 17: wspólne księgi. § 21: w życie od 1 I 1960 r. — Odczyt ze skanu · XII 2026
+
+168. [Dziennik Urzędowy WRN w Koszalinie, nr 11 z 1969 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038527_106116539/page/n1/mode/1up) · PL  
+   S. 2, poz. 91. Obwieszczenie Wydziału Rolnictwa i Leśnictwa Prezydium WRN z 25 VIII 1969 r. o założeniu ewidencji gruntów, między innymi dla gromady Wyczechy. — Odczyt ze skanu · XII 2026
+
+169. [Dziennik Urzędowy WRN w Koszalinie, nr 10 z 1971 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up) · PL  
+   S. 2, poz. 87. Uchwała Prezydium WRN nr 81/740/71 z 8 XII 1971 r. o obniżonych stawkach podatku gruntowego. Gromada Wyczechy: 135 zł. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
