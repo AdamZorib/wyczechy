@@ -194,9 +194,13 @@ W lutym 1848 roku w gazecie wydawanej w Poznaniu ukazało się wezwanie z Kwidzy
 
 Obie nazwy majątków stoją tuż pod nagłówkiem. Kwotę i rok ostatnich kuponów wydrukowano cyframi. [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS018713_67332498/page/n3/mode/1up)
 
+Sprawę listu zakończył sąd w Kwidzynie. 2 lutego 1853 roku umorzył dokument nr 10, czyli uznał go za nieważny. [152](https://www.digitale-sammlungen.de/de/view/bsb10486465?page=596)
+
+List z tym samym numerem i na tę samą kwotę trafił potem przed najwyższy sąd pruski. Zajęli go wierzyciele „byłego właściciela dóbr T.”. Żona T. twierdziła, że papier kupiono dla niej, za pieniądze od jej zmarłego ojca. Przegrała w dwóch sądach, a 8 października 1856 roku oddalono także jej ostatnią skargę. „T.” to najpewniej von Toporski, ale druk podaje tylko pierwszą literę. Czy zajęto stary dokument, czy wystawiony w jego miejsce, z wyroku nie wynika. [153](https://www.digitale-sammlungen.de/de/view/bsb10396819?page=413) [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS018713_67332498/page/n3/mode/1up)
+
 W tym samym roku Wyczechy miały wspólny sąd dworski z Łożą. Jesienią 1848 roku urzędowy wykaz dobrowolnych wpłat na potrzeby państwa wymienia sąd patrymonialny „Loosen und Geglerfelde” z siedzibą w Czarnem. Wpłacił on 20 talarów w imieniu nieletniej Caroline Prodöhl. Wspólny sąd sugeruje, że oba majątki miały wtedy jednego właściciela. Nazwiska wykaz nie podaje. Nie mówi też, w której wsi mieszkała Caroline. [140](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n917/mode/1up)
 
-Pierwszy pewny właściciel po licytacji z 1827 roku to Rieck. Wykaz dóbr rycerskich Prus z 1857 roku podaje go przy Geglenfelde. Nazwiska zebrano według stanu z początku 1856 roku, a dla dużej części dóbr późniejsze zmiany właścicieli uzupełniono. Rieck miał więc Wyczechy najpóźniej w 1857 roku, a może już na początku 1856 roku. Osobnej Łoży w wykazie dla powiatu nie ma. Dlaczego ją pominięto, nie wiemy. [144](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
+Pierwszy pewny właściciel po licytacji z 1827 roku to Rieck. W październiku 1852 roku urzędowa lista wyborców nazywa go właścicielem dóbr w Łoży. Wyczech nie wymienia. [154](https://www.digitale-sammlungen.de/de/view/bsb10014924?page=327) Wykaz dóbr rycerskich Prus z 1857 roku podaje go przy Geglenfelde. Nazwiska zebrano według stanu z początku 1856 roku, a dla dużej części dóbr późniejsze zmiany właścicieli uzupełniono. Rieck miał więc Wyczechy najpóźniej w 1857 roku, a może już na początku 1856 roku. Osobnej Łoży w wykazie dla powiatu nie ma. Dlaczego ją pominięto, nie wiemy. [144](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
 ### Komu przysługiwał opał
 
@@ -246,6 +250,8 @@ Księga adresowa z 1885 roku wymienia przy Geglenfelde Hermanna Riecka, a przy �
 Wykaz właścicieli dóbr powiatu. W nawiasie poczta. Geglenfelde: Hermann Rieck, niżej Loosen: pani Charlotte Rieck. [65](https://archive.org/details/17524144128888bsb-11654085)
 
 Z rodziny Riecków znamy jeszcze jedno imię. 7 lutego 1880 roku poznańska gazeta wymieniła wśród zmarłych Annę Rieck z domu von Zitzewitz, z Geglenfelde koło Czarnego. Czyją była żoną, nie podano. [110](https://archive.org/details/jbc.bj.uj.edu.pl.0093_NDIGCZAS040439_106849872/page/n7/mode/1up)
+
+W tym samym miesiącu urząd ogłosił zmianę w okręgu stanu cywilnego. Zastępcą urzędnika został Stiemert, który zastępował też w Wyczechach przełożonego obszaru dworskiego. Zajął miejsce von Zitzewitza, który wyprowadził się z Bińcza. [155](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=113)
 
 Spis z grudnia 1885 roku pokazał, jak różniło się życie po obu stronach administracyjnej granicy. Gmina wiejska miała 183 hektary, majątek 490. W gminie na 14 budynków mieszkalnych przypadały 82 osoby, wszystkie wyznania ewangelickiego. W majątku w ośmiu takich budynkach spisano aż 152 osoby, w tym ośmioro katolików. Średnio na jeden budynek przypadało tu dziewiętnaście osób, we wsi niespełna sześć. W obrębie jednego domu mogło mieszkać kilka rodzin. [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
@@ -309,7 +315,7 @@ Elektrownia Lottin nad Gwdą pracowała od 1 stycznia 1904 roku. Należała do s
 
 ### Wdowa Marie i zarządca Buchholz
 
-Kto był właścicielem pałacu? Część opracowań przypisuje Wyczechy Augustowi von Mackensenowi. Tymczasem w księdze adresowej z 1903 roku w kolumnie właściciela widnieje **Witwe Marie Mackensen**. W sąsiedniej kolumnie podano zarządcę, Buchholza. Marie występuje także w ogólnoniemieckiej księdze adresowej z 1906 roku: „Geglenfelde b. Hammerstein. Marie Mackensen.” W październiku 1911 roku toruńska gazeta odnotowała ukończenie przez nią 85 lat i dodała, że gospodaruje w Geglenfelde „z fachową pomocą”. August był jej synem. [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/) [28](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [67](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen) [70](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_244_166400)
+Kto był właścicielem pałacu? Część opracowań przypisuje Wyczechy Augustowi von Mackensenowi. Tymczasem w księdze adresowej z 1903 roku w kolumnie właściciela widnieje **Witwe Marie Mackensen**. W sąsiedniej kolumnie podano zarządcę, Buchholza. Miał na imię Hermann. W 1901 roku przystąpił do związku niemieckich hodowców świń. [156](https://www.digitale-sammlungen.de/de/view/bsb12059059?page=161) Marie występuje także w ogólnoniemieckiej księdze adresowej z 1906 roku: „Geglenfelde b. Hammerstein. Marie Mackensen.” W październiku 1911 roku toruńska gazeta odnotowała ukończenie przez nią 85 lat i dodała, że gospodaruje w Geglenfelde „z fachową pomocą”. August był jej synem. [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/) [28](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [67](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen) [70](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_244_166400)
 
 ![Nazwisko właścicielki i stan inwentarza](assets/marie03.webp)
 
@@ -517,6 +523,8 @@ Po wojnie gospodarstwa wokół Czarnego podlegały komendanturze w Wyczechach. W
 ### Trzy nazwy w ciągu kilku lat
 
 Koniec wojny oznaczał rozpad dawnej wspólnoty i napływ polskich rodzin. Powiatowe dokumenty dotyczące osadnictwa gromadził między innymi oddział Państwowego Urzędu Repatriacyjnego w Człuchowie. Dla samej wsi drugim miejscem poszukiwań są akta powojennej gminy Łoża, przechowywane w Słupsku. Dopiero zestawienie tych archiwaliów z relacjami rodzinnymi pozwoliłoby przypisać nazwiska pierwszych osadników konkretnym domom. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [43](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299) [44](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970)
+
+W 1947 roku do powiatu człuchowskiego przywieziono 1662 rodziny ukraińskie, wysiedlone przymusowo z południowo-wschodniej Polski w ramach akcji „Wisła”. Starostwo spisało wsie, w których je osiedlono, według stanu z 14 września 1947 roku. Wyczech w tym wykazie nie ma. Przypis wyjaśnia, że pominięto miejscowości nieobjęte tym osadnictwem. Do tego dnia nie kierowano więc tu rodzin z tej akcji. Późniejszych przeprowadzek wykaz nie obejmuje. [157](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=11)
 
 Po nazwie Geglenfelde miał przyjść przejściowy **Adamów**. Tak podaje opracowanie gminne; w urzędowych drukach z lat 1947–1948 tej nazwy nie znaleźliśmy. Pierwszą znaną nam urzędową publikacją nazwy Wyczechy jest „Szczeciński Dziennik Wojewódzki” z **28 kwietnia 1947 roku**. W ogłoszeniu z 6 marca, pod numerem 26 wykazu wsi powiatu człuchowskiego, stoi: Wyczechy, -chów, wyczeski, dawniej Geglenfelde. Rozporządzenie ministrów z 9 grudnia 1947 roku, ogłoszone w „Monitorze Polskim” 12 lutego 1948 roku, powtórzyło tę nazwę. Opracowanie gminne datuje jej używanie na 1946 rok. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [75](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [45](https://monitorpolski.gov.pl/M1948014005501.pdf#page=4)
 
@@ -732,6 +740,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **X 1848** — Wspólny sąd patrymonialny Łoży i Wyczech w Czarnem. [140](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n917/mode/1up)
 
+**2 II 1853** — Sąd w Kwidzynie umarza list zastawny nr 10. [152](https://www.digitale-sammlungen.de/de/view/bsb10486465?page=596)
+
 **ok. 1856** — Wykaz dóbr rycerskich podaje Riecka jako właściciela. [144](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
 **1858** — 161 mieszkańców, właścicielem Rieck. [64](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n345/mode/1up)
@@ -918,7 +928,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **Broniewska, Elżbieta** — Według opracowań w 1718 roku sprzedała majątek bratu.
 
-**Buchholz** — Zarządca majątku w 1903 roku.
+**Buchholz, Hermann** — Zarządca majątku w latach 1901–1903.
 
 **Caspary, Robert** — Botanik, w sierpniu 1887 roku przejeżdżał przez wieś.
 
@@ -979,6 +989,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **Sroczyński, Tadeusz** — Kierownik kompleksu Wyczechy w reportażu z 1974 roku.
 
 **Gerdes** — Landrat. Łoża i Wyczechy należały do spadku po nim. Zmarł przed październikiem 1823 roku.
+
+**Stiemert** — Zastępca przełożonego obszaru dworskiego w 1880 roku.
 
 **Toporski, von** — Zgłosił utratę listu zastawnego w pożarze.
 
@@ -1576,6 +1588,24 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 151. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1823, dodatek z ogłoszeniami](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341) · DE  
    S. 297 (obraz 341): „Mobiliar-Nachlaß des verstorbenen Landrath Gerdes”. — Odczyt ze skanu · XII 2026
+
+152. [Königlich Preußischer Staats-Anzeiger, 12 IV 1853](https://www.digitale-sammlungen.de/de/view/bsb10486465?page=596) · DE  
+   Obraz 596, ogłoszenie nr 488, Marienwerder, 23 III 1853 r. List nr 10 „Loosen und Geglenfelde” na 1000 talarów umorzony wyrokiem sądu z 2 II 1853 r. — Odczyt ze skanu · XII 2026
+
+153. [Entscheidungen des Königlichen Obertribunals, tom 33, 1856](https://www.digitale-sammlungen.de/de/view/bsb10396819?page=413) · DE  
+   S. 401–402 (obrazy 413–414), nr 54. Spór o list zastawny „Loosen und Geglenfelde” nr 10. Wyrok z 8 X 1856 r. — Odczyt ze skanu · XII 2026
+
+154. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1852, dodatek nadzwyczajny do nr 40](https://www.digitale-sammlungen.de/de/view/bsb10014924?page=327) · DE  
+   6 X 1852, s. 7 dodatku (obraz 327), poz. 17: „Rieck, Rittergutsbes. auf Loosen”. — Odczyt ze skanu · XII 2026
+
+155. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1880](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=113) · DE  
+   Obraz 113, obwieszczenie z 2 II 1880 r. Stiemert, zastępca przełożonego obszaru dworskiego w Geglenfelde. — Odczyt ze skanu · XII 2026
+
+156. [Mitteilungen der Vereinigung Deutscher Schweinezüchter, 1901](https://www.digitale-sammlungen.de/de/view/bsb12059059?page=161) · DE  
+   S. 199 (obraz 161), nowi członkowie, nr 601: „Buchholz, Hermann, Gutsverw., Geglenfelde bei Loosen”. — Odczyt ze skanu · XII 2026
+
+157. [Roman Drozd, Osadnictwo ludności ukraińskiej na ziemi człuchowskiej w ramach akcji „Wisła”](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=11) · PL  
+   Słupskie Studia Historyczne 5, 1997, s. 227–238. Tab. 1, s. 236–238, stan z 14 IX 1947 r. Wyczech w tabeli nie ma. Przypis na s. 238 o pominiętych miejscowościach. — Sprawdzono na obrazie strony · XII 2026
 
 ## O opracowaniu
 
