@@ -623,6 +623,14 @@ W 2018 roku otwarto nowoczesną bibliotekę. Obok niej powstał amfiteatr z zada
 
 Na przełomie sierpnia i września 2024 roku w wodociągu wykryto bakterie z grupy coli. Mieszkańcom Wyczech, Biernatki i Raciniewa dowożono wodę butelkowaną. W hydroforni w Wyczechach wymieniono złoża filtracyjne i wyremontowano jeden z dwóch zbiorników. [143](https://bip.czarne.pl/pobierz/12746)
 
+### Oczyszczalnia z 1972 roku
+
+Wyczechy miały własną oczyszczalnię ścieków. Zbudowano ją w 1972 roku i na początku pracowała tylko dla tej wsi. Mogła przyjąć 400 metrów sześciennych na dobę. Według strategii gminy z 2005 roku wykorzystywano jedną czwartą tej wydajności. [147](https://bip.czarne.pl/pobierz/10945) [145](https://bip.czarne.pl/dokumenty/2096)
+
+Od 2011 roku oczyszczalnię prowadziła gminna spółka. Przejęła ją od Spółdzielni Mieszkaniowej „Nadzieja” w przestarzałym i zużytym stanie. Zaczęły tu wtedy płynąć także ścieki z sąsiednich wsi. Kontrole z końca 2020 i z czerwca 2021 roku wykazały bardzo wysokie przekroczenia norm. Remonty nie pomogły. [147](https://bip.czarne.pl/pobierz/10945)
+
+1 listopada 2022 roku wygasło pozwolenie i oczyszczalnię zamknięto. Ścieki trzeba było wozić do Czarnego. Gmina dostała pięć milionów złotych na budowę nowej, ale przetargi unieważniono. Oferty ponad dwukrotnie przekraczały kosztorys. [147](https://bip.czarne.pl/pobierz/10945)
+
 ### Czy Wyczechy i Łoża miały się rozdzielić
 
 Jesienią 2024 roku mieszkańcy wspólnego sołectwa wypowiadali się w konsultacjach o utworzeniu dwóch osobnych jednostek. Wniosek w tej sprawie złożono w lipcu. Konsultacje odbyły się 29 października. Według Weekend FM padły 42 głosy za podziałem i 36 przeciw, a frekwencja wyniosła 13,5 procent. Protokół sesji podaje liczby osobno dla każdej wsi: w Łoży głosowały 24 osoby z 72 uprawnionych, w Wyczechach 58 z 536. [52](https://bip.czarne.pl/dokumenty/7855) [53](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5) [54](https://weekendfm.pl/?n=120540&slug=wyczechy-i-oza-w-gminie-czarne-nadal-beda-tworzyc-jedno-soectwo-radni-nie-zgodzili-sie-na-podzia)
@@ -651,6 +659,8 @@ Na początku 2020 roku w Bińczu padł pomysł zachowania przedszkola jako filii
 | **Razem według raportu** | 58 | **61** |
 
 Na stronie 147 raportu za 2025 rok przy szkole wpisano 61 dzieci. Z dodania sześciu wierszy wychodzi 59. Bez dokumentacji przewozów nie wiadomo, w której rubryce powstała różnica. Tabela dotyczy dowożonych dzieci. W samej szkole wraz z oddziałem przedszkolnym raport wymienia dziesięć oddziałów i dwadzieścioro dwoje nauczycieli. [82](https://bip.czarne.pl/pobierz/13669)
+
+W 2005 roku szkoła w Wyczechach miała 122 uczniów. W styczniu tego roku uczestnicy narady nad strategią gminy spisali dziesięć spraw do załatwienia. Jedną z nich była przebudowa tej szkoły. Dziesięć lat później uczniów było 88. [145](https://bip.czarne.pl/dokumenty/2096) [146](https://bip.czarne.pl/dokumenty/2813)
 
 ### Ilu mieszkańców ma wieś
 
@@ -820,6 +830,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **13 II 1996** — Wpis zespołu pałacowego z parkiem do rejestru zabytków. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [80](https://nid.pl/wp-content/uploads/2026/08/POM-rej_13.08.2026.pdf)
 
+**19 I 2005** — Na naradzie w gminie mowa o przebudowie szkoły w Wyczechach. [145](https://bip.czarne.pl/dokumenty/2096)
+
 **2007** — Pożar pałacu. [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [86](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-wyczechy)
 
 **2011** — Stacja przekształcona w Zakład Doświadczalny Oceny Odmian. [48](https://karzniczka.coboru.gov.pl/rys_hist)
@@ -827,6 +839,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **28 III 2011** — Pożyczka na rozbudowę kanalizacji. [141](https://bip.czarne.pl/dokumenty/1742)
 
 **2018** — Otwarcie biblioteki z amfiteatrem. [142](https://bip.czarne.pl/rada/uchwaly/1/2021/105/676)
+
+**1 XI 2022** — Zamknięcie oczyszczalni z 1972 roku. [147](https://bip.czarne.pl/pobierz/10945)
 
 **VIII–IX 2024** — Bakterie w wodociągu, woda w butelkach. [143](https://bip.czarne.pl/pobierz/12746)
 
@@ -1527,6 +1541,15 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 144. [Karl Friedrich Rauer, Hand-Matrikel der in sämmtlichen Kreisen des Preussischen Staats auf Kreis- und Landtagen vertretenen Rittergüter](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg) · DE  
    Berlin 1857, s. 53, powiat Schlochau, nr 16: „Geglenfelde. Hr. Rieck.” Stan z początku 1856 roku, częściowo uzupełniony później (przedmowa, s. V). — Odczyt ze skanu · XII 2026
+
+145. [Strategia rozwoju społeczno-gospodarczego miasta i gminy Czarne na lata 2005–2015](https://bip.czarne.pl/dokumenty/2096) · PL  
+   Wrzesień 2005 r. Oczyszczalnie w pkt 4.6, szkoły w pkt 8.2. Lista spraw z narady 19 I 2005 r. — Tekst cyfrowy · XII 2026
+
+146. [Strategia Rozwoju Miasta i Gminy Czarne na lata 2016–2022](https://bip.czarne.pl/dokumenty/2813) · PL  
+   Załącznik do uchwały nr 0007.16.2016 Rady Miejskiej w Czarnem z 24 II 2016 r. S. 13, tabela 4, liczba uczniów. — Odczyt ze skanu · XII 2026
+
+147. [Raport o stanie Gminy Czarne za 2022 rok](https://bip.czarne.pl/pobierz/10945) · PL  
+   S. 131–132, obrazy 135–136. Dzieje i zamknięcie oczyszczalni w Wyczechach. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
