@@ -627,7 +627,7 @@ Na przełomie sierpnia i września 2024 roku w wodociągu wykryto bakterie z gru
 
 Wyczechy miały własną oczyszczalnię ścieków. Zbudowano ją w 1972 roku i na początku pracowała tylko dla tej wsi. Mogła przyjąć 400 metrów sześciennych na dobę. Według strategii gminy z 2005 roku wykorzystywano jedną czwartą tej wydajności. [147](https://bip.czarne.pl/pobierz/10945) [145](https://bip.czarne.pl/dokumenty/2096)
 
-Od 2011 roku oczyszczalnię prowadziła gminna spółka. Przejęła ją od Spółdzielni Mieszkaniowej „Nadzieja” w przestarzałym i zużytym stanie. Zaczęły tu wtedy płynąć także ścieki z sąsiednich wsi. Kontrole z końca 2020 i z czerwca 2021 roku wykazały bardzo wysokie przekroczenia norm. Remonty nie pomogły. [147](https://bip.czarne.pl/pobierz/10945)
+Od 2011 roku oczyszczalnię prowadziła gminna spółka. Przejęła ją od Spółdzielni Mieszkaniowej „Nadzieja” w przestarzałym i zużytym stanie. Zaczęły tu wtedy płynąć także ścieki z sąsiednich wsi. Według spółki wcześniejsze badania laboratorium mieściły się w normach. Kontrole z końca 2020 i z czerwca 2021 roku wykazały bardzo wysokie przekroczenia norm. Remonty nie pomogły. [147](https://bip.czarne.pl/pobierz/10945)
 
 1 listopada 2022 roku wygasło pozwolenie i oczyszczalnię zamknięto. Ścieki trzeba było wozić do Czarnego. Gmina dostała pięć milionów złotych na budowę nowej, ale przetargi unieważniono. Oferty ponad dwukrotnie przekraczały kosztorys. [147](https://bip.czarne.pl/pobierz/10945)
 
