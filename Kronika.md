@@ -549,19 +549,19 @@ Latem 1947 roku powiat podzielono na cztery okręgi kominiarskie. Wyczechy znala
 
 W maju 1951 roku wagi i odważniki z gminy Łoża, także z Wyczech, miano sprawdzać w Czarnem. Wyznaczono na to trzy dni, od 21 do 23 maja. Za używanie w handlu niesprawdzonych groziła grzywna do 1500 złotych, areszt do sześciu tygodni albo obie kary naraz. [166](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up)
 
-W 1948 roku Wyczechy były jedną z gromad w gminie Łoża. Uchwałą z 5 października 1954 roku Wojewódzka Rada Narodowa w Koszalinie utworzyła gromadę Wyczechy z siedzibą gromadzkiej rady narodowej w Wyczechach. Weszły do niej dotychczasowe gromady Wyczechy, Nadziejewo, Raciniewo, Łoża i Zalesie. Z końcem 1959 roku doszła Biernatka, przeniesiona z gromady Bińcze. Nazwa „gromada” pozostała w obiegu, lecz zmieniły się zarówno jej granice, jak i zadania. [46](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18) [76](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [77](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977) [47](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=6)
-
-Wyczechy były ważnym miejscem dla sąsiadów już wcześniej. W sierpniu 1952 roku, przed wyborami do Sejmu, w siedzibie tutejszego zespołu PGR wyznaczono lokal wyborczy. Mieli do niego przyjść mieszkańcy 35 miejscowości, między innymi Łoży, Nadziejewa, Raciniewa, Olszanowa i Biernatki. [128](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n14/mode/1up)
-
-![Gromada Wyczechy w uchwale z 5 października 1954 roku](assets/gromada54.webp)
-
-Punkt 3 wskazuje Wyczechy jako siedzibę rady i wylicza pięć dotychczasowych gromad gminy Łoża. [76](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+Sąsiedzi mieli przyjeżdżać do Wyczech, zanim wieś została siedzibą gromady. W sierpniu 1952 roku, przed wyborami do Sejmu, w siedzibie tutejszego zespołu PGR wyznaczono lokal wyborczy. Mieli do niego przyjść mieszkańcy 35 miejscowości, między innymi Łoży, Nadziejewa, Raciniewa, Olszanowa i Biernatki. [128](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n14/mode/1up)
 
 W grudniu 1952 roku gazety pisały o traktorzyście z zespołu PGR w Wyczechach. Dostał Srebrny Krzyż Zasługi. Według gazet zapoczątkował w województwie współzawodnictwo traktorzystów o dłuższą jazdę bez remontu. Jego Ursus miał przepracować od 1949 roku 6500 godzin bez naprawy głównej. Gazety nagłaśniały wtedy rekordy pracy, a tej liczby nie możemy sprawdzić. [161](https://archive.org/details/kpbc.umk.pl.Obiekt-WiMBP-089310_268309/page/n0/mode/1up)
 
 W sierpniu 1953 roku w gospodarstwach zespołu pracowali junacy z województwa łódzkiego. Była to 238. brygada „Służby Polsce”, organizacji, w której młodzież wykonywała prace na rzecz państwa. List wymienia pracę przy kombajnie i w magazynie. 24 sierpnia brygadę rozwiązano, a następnego dnia junacy wyjechali. Opisał to jeden z nich w liście do łódzkiej gazety. [162](https://archive.org/details/bc.wbp.lodz.pl.Express_Ilustrowany1953_nr206_z_118710/page/n4/mode/1up)
 
 Zespół PGR w Wyczechach miał w spisie telefonów na rok 1954 własną centralę, pod numerem 13 w sieci Czarnego. Pod tym samym hasłem wpisano trzy gospodarstwa: Idaszewo pod numerem 9, „Sokole 2” pod 17 i „Sokole 1” pod 19. Drugi telefon zespołu, numer 2, był w sieci Domisławia. Osobnej sieci Wyczechy nie miały. Spis mówi tylko o tym, kto miał telefon, a nie o wszystkim, co działało we wsi. [158](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up)
+
+W 1948 roku Wyczechy były jedną z gromad w gminie Łoża. Uchwałą z 5 października 1954 roku Wojewódzka Rada Narodowa w Koszalinie utworzyła gromadę Wyczechy z siedzibą gromadzkiej rady narodowej w Wyczechach. Weszły do niej dotychczasowe gromady Wyczechy, Nadziejewo, Raciniewo, Łoża i Zalesie. Z końcem 1959 roku doszła Biernatka, przeniesiona z gromady Bińcze. Nazwa „gromada” pozostała w obiegu, lecz zmieniły się zarówno jej granice, jak i zadania. [46](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18) [76](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [77](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977) [47](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=6)
+
+![Gromada Wyczechy w uchwale z 5 października 1954 roku](assets/gromada54.webp)
+
+Punkt 3 wskazuje Wyczechy jako siedzibę rady i wylicza pięć dotychczasowych gromad gminy Łoża. [76](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
 Jesienią 1954 roku nowej gromadzkiej radzie w Wyczechach wyznaczono dziesięciu członków. W grudniu 1957 roku miało ich być już piętnastu. [164](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109765/page/n1/mode/1up) [165](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038477_106109932/page/n1/mode/1up)
 
