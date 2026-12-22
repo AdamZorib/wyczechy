@@ -115,7 +115,7 @@ W 1718 roku majątek zmienił właściciela, pozostając w rodzinie. Tak podają
 
 ### Elżbieta i Piotr Ewald
 
-Elżbieta Perpetua, zapisywana też jako Petronela, była wdową po Broniewskim. Wyczechy odkupił od niej Peter Ewald von Manteuffel-Kiełpiński. Tak przedstawiają transakcję oba opracowania. Nie podają ceny ani warunków spłaty i nie wskazują dokumentu. W pruskim wykazie z lat 1774–1776 wypisu z księgi hipotecznej dla Łoży i Wyczech nie ma. Tę datę, podobnie jak późniejszą sprzedaż z 1804 roku, znamy więc wyłącznie z drugiej ręki. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/) [11](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33)
+Elżbieta Perpetua, zapisywana też jako Petronela, była wdową po Broniewskim. Wyczechy odkupił od niej Peter Ewald von Manteuffel-Kiełpiński. Tak przedstawiają transakcję oba opracowania. Nie podają ceny ani warunków spłaty i nie wskazują dokumentu. W pruskim wykazie z lat 1774–1776 wypisu z księgi hipotecznej dla Łoży i Wyczech nie ma. Tę datę, podobnie jak późniejszą sprzedaż z 1804 roku, znamy więc wyłącznie z drugiej ręki. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/) [11](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) Jest jednak ślad pośredni. W listopadzie 1722 roku rejestr królewskiej kancelarii wpisał przy sąsiedniej Łoży podpułkownika de Manteuffel Kiełpińskiego, bez imienia. O Wyczechach nie wspomina. [150](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2020/pages/PL_1_4_3-20_0021.htm)
 
 Dwa człony nazwiska potrafią zmylić podczas poszukiwań. W polskich opisach występują Manteufflowie i Kiełpińscy, w historii transakcji nazwiska łączy się ze sobą, a w późniejszym pruskim spisie właścicieli pojawia się krótsza forma *von Manteuffel*. Najpewniejszą wskazówką jest wówczas para nazw miejscowych, która powraca w wykazach przez całe pokolenia. To Loosen i Geglenfelde. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [11](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33)
 
@@ -178,23 +178,25 @@ W słowniku Mützella i Kruga z 1821 roku wpis był jeszcze krótszy. Geglenfeld
 
 Dokładnie te same liczby, 14 domów i 129 mieszkańców, powtórzył w 1845 roku Eugen Huhn w leksykonie Niemiec. Najpewniej przepisano je ze starszego wykazu, więc nie są nowym rachunkiem. Huhn dodaje, że Geglenfelde należy do parafii w Raciniewie. [126](https://archive.org/details/11121973bsb/page/n528/mode/1up) [13](https://sbc.org.pl/Content/657990/PDF/Ea62-1835-02-0001.pdf#page=154)
 
+### Spadek po landracie Gerdesie
+
+W kwietniu 1825 roku Wyczechy i Łoża należały do spadku po „zmarłym landracie Gerdesie”. Landrat stał na czele powiatu. Gerdes zmarł przed październikiem 1823 roku, bo wtedy wyprzedawano jego rzeczy. [151](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341) Dobra były już pod zarządem przymusowym. Kurator, czyli wyznaczony zarządca, Konietzka chciał je wydzierżawić na trzy lata, od świętego Jana, z obsianymi polami i całym inwentarzem. Dzierżawca przejmował też owczarnię, świadczenia chłopów, polowanie na drobną i średnią zwierzynę oraz wypas świń w lesie. Licytację wyznaczono na 16 maja we dworze w Hammersteinie. Kiedy Gerdes kupił Wyczechy, nie wiemy. Późniejsze opracowania podają go jako właściciela sąsiedniej Łoży pod 1816 rokiem. [149](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=265)
+
+W grudniu 1826 roku oba majątki, Łoża i Wyczechy, należały już do Landschaftu, czyli ziemskiego towarzystwa kredytowego Prus Zachodnich. Przysądzono mu je, najpewniej za długi po Gerdesie. Samo ogłoszenie nie podaje jego nazwiska. Towarzystwo chciało sprzedać dobra razem, 5 kwietnia 1827 roku o dziesiątej rano w Czarnem. W 1824 roku wyceniono je na 19 046 talarów. Do folwarku w Wyczechach należało ponad dwa tysiące mórg pola i 303 morgi lasu. Obie wsie były już oddzielone od gruntów dworskich. Ich mieszkańcy płacili rocznie 39 talarów i odrabiali 1567 dni pracy ręcznej oraz 260 dni z zaprzęgiem. Kto wygrał licytację, nie wiemy. [148](https://www.digitale-sammlungen.de/de/view/bsb10795738?page=62)
+
 ### List za tysiąc talarów
 
-W grudniu 1847 roku w Rathsthal doszło do pożaru. Według zgłoszenia von Toporskiego ogień strawił list zastawny nr 10 wystawiony na dobrach Łoża i Wyczechy. Był wart tysiąc talarów. Razem z nim miały spłonąć kupony odsetkowe sięgające Bożego Narodzenia 1850 roku. [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS018713_67332498/page/n3/mode/1up)
-
-Rok później Wyczechy miały wspólny sąd dworski z Łożą. Jesienią 1848 roku urzędowy wykaz dobrowolnych wpłat na potrzeby państwa wymienia sąd patrymonialny „Loosen und Geglerfelde” z siedzibą w Czarnem. Wpłacił on 20 talarów w imieniu nieletniej Caroline Prodöhl. Wspólny sąd sugeruje, że oba majątki miały wtedy jednego właściciela. Nazwiska wykaz nie podaje. Nie mówi też, w której wsi mieszkała Caroline. [140](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n917/mode/1up)
-
-O wcześniejszych latach mówi ogłoszenie z grudnia 1826 roku. Oba majątki, Łoża i Wyczechy, należały wtedy do Landschaftu, czyli ziemskiego towarzystwa kredytowego Prus Zachodnich. Przysądzono mu je, najpewniej za długi po poprzednim właścicielu. Jego nazwiska to ogłoszenie nie podaje. Towarzystwo chciało sprzedać dobra razem, 5 kwietnia 1827 roku o dziesiątej rano w Czarnem. W 1824 roku wyceniono je na 19 046 talarów. Do folwarku w Wyczechach należało ponad dwa tysiące mórg pola i 303 morgi lasu. Obie wsie były już oddzielone od gruntów dworskich. Ich mieszkańcy płacili rocznie 39 talarów i odrabiali 1567 dni pracy ręcznej oraz 260 dni z zaprzęgiem. Kto wygrał licytację, nie wiemy. [148](https://www.digitale-sammlungen.de/de/view/bsb10795738?page=62)
-
-Kim był poprzedni właściciel? Odpowiada ogłoszenie z kwietnia 1825 roku. Wyczechy i Łoża należały do spadku po „zmarłym landracie Gerdesie”. Dobra były już pod zarządem przymusowym. Kurator Konietzka chciał je wydzierżawić na trzy lata, od świętego Jana, z obsianymi polami i całym inwentarzem. Dzierżawca przejmował też owczarnię, świadczenia chłopów, polowanie na drobną i średnią zwierzynę oraz wypas świń w lesie. Licytację wyznaczono na 16 maja we dworze w Hammersteinie. Kiedy Gerdes kupił Wyczechy, nie wiemy. Późniejsze opracowania podają go jako właściciela sąsiedniej Łoży pod 1816 rokiem. [149](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=265)
-
-Pierwsze pewne nazwisko z tych lat to Rieck. Wykaz dóbr rycerskich Prus z 1857 roku podaje go przy Geglenfelde. Nazwiska zebrano według stanu z początku 1856 roku, a dla dużej części dóbr późniejsze zmiany właścicieli uzupełniono. Rieck miał więc Wyczechy najpóźniej w 1857 roku, a może już na początku 1856 roku. Osobnej Łoży w wykazie dla powiatu nie ma. Dlaczego ją pominięto, nie wiemy. [144](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
+W grudniu 1847 roku w Rathsthal doszło do pożaru. Według zgłoszenia von Toporskiego ogień strawił list zastawny nr 10 wystawiony na dobrach Łoża i Wyczechy. Był to papier wartościowy, którego spłatę zabezpieczała ziemia, wart tysiąc talarów. Razem z nim miały spłonąć kupony odsetkowe sięgające Bożego Narodzenia 1850 roku. [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS018713_67332498/page/n3/mode/1up)
 
 W lutym 1848 roku w gazecie wydawanej w Poznaniu ukazało się wezwanie z Kwidzyna. Gdyby ktoś miał w rękach zaginiony dokument, mógł się jeszcze zgłosić przed jego umorzeniem. Obwieszczenie bywa czytane od nazwy miejscowości. Dopiero kilka słów dalej widać, że pożar wydarzył się gdzie indziej. [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS018713_67332498/page/n3/mode/1up)
 
 ![Spalony list zastawny](assets/list.webp)
 
 Obie nazwy majątków stoją tuż pod nagłówkiem. Kwotę i rok ostatnich kuponów wydrukowano cyframi. [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS018713_67332498/page/n3/mode/1up)
+
+W tym samym roku Wyczechy miały wspólny sąd dworski z Łożą. Jesienią 1848 roku urzędowy wykaz dobrowolnych wpłat na potrzeby państwa wymienia sąd patrymonialny „Loosen und Geglerfelde” z siedzibą w Czarnem. Wpłacił on 20 talarów w imieniu nieletniej Caroline Prodöhl. Wspólny sąd sugeruje, że oba majątki miały wtedy jednego właściciela. Nazwiska wykaz nie podaje. Nie mówi też, w której wsi mieszkała Caroline. [140](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n917/mode/1up)
+
+Pierwszy pewny właściciel po licytacji z 1827 roku to Rieck. Wykaz dóbr rycerskich Prus z 1857 roku podaje go przy Geglenfelde. Nazwiska zebrano według stanu z początku 1856 roku, a dla dużej części dóbr późniejsze zmiany właścicieli uzupełniono. Rieck miał więc Wyczechy najpóźniej w 1857 roku, a może już na początku 1856 roku. Osobnej Łoży w wykazie dla powiatu nie ma. Dlaczego ją pominięto, nie wiemy. [144](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
 ### Komu przysługiwał opał
 
@@ -219,7 +221,7 @@ Dziesięć lat później, w podręczniku statystycznym wydanym w 1868 roku, E. J
 
 Nazwa i parafie znajdują się na stronie 130. Na stronie 131 biegną dalej kolumny ze szkołą, powierzchnią, budynkami i ludnością. [16](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
 
-Zupełnie inną skalę pokazuje sierpniowe ogłoszenie z 1869 roku. Spadkobiercy Andreasa Rosta wystąpili o sprzedanie gospodarstwa chłopskiego wpisanego w księdze hipotecznej pod numerem 5. Opodatkowany grunt liczył 63 morgi i 90 prętów kwadratowych, a czysty dochód wyceniono na 36 talarów i 28 srebrnych groszy. Licytację wyznaczono w samej wsi na 22 września o drugiej po południu, ogłoszenie przybicia na 4 października. Nazwiska nabywcy trzeba szukać w późniejszych dokumentach. [17](https://pbc.gda.pl/Content/75418/Nr_031_1.pdf#page=4)
+Zupełnie inną skalę pokazuje sierpniowe ogłoszenie z 1869 roku. Spadkobiercy Andreasa Rosta wystąpili o sprzedanie gospodarstwa chłopskiego wpisanego w księdze hipotecznej pod numerem 5. Opodatkowany grunt liczył 63 morgi i 90 prętów kwadratowych, a czysty dochód wyceniono na 36 talarów i 28 srebrnych groszy. Licytację wyznaczono w samej wsi na 22 września o drugiej po południu, a ogłoszenie, kto ją wygrał, na 4 października. Nazwiska nabywcy trzeba szukać w późniejszych dokumentach. [17](https://pbc.gda.pl/Content/75418/Nr_031_1.pdf#page=4)
 
 ![Gospodarstwo po Andreasie Roście](assets/licytacja.webp)
 
@@ -718,6 +720,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1821** — Słownik Mützella i Kruga podaje 47 osób. [109](https://archive.org/details/10000946bsb/page/n19/mode/1up)
 
+**7 X 1823** — Wyprzedaż rzeczy po landracie Gerdesie. [151](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341)
+
 **16 V 1825** — Licytacja dzierżawy Wyczech i Łoży ze spadku po landracie Gerdesie. [149](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=265)
 
 **5 IV 1827** — Termin sprzedaży Wyczech i Łoży przez towarzystwo kredytowe. [148](https://www.digitale-sammlungen.de/de/view/bsb10795738?page=62)
@@ -973,6 +977,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **Schultz, Daniel** — Jeden z kilku zapisów tego nazwiska z lat 1772–1773.
 
 **Sroczyński, Tadeusz** — Kierownik kompleksu Wyczechy w reportażu z 1974 roku.
+
+**Gerdes** — Landrat. Łoża i Wyczechy należały do spadku po nim. Zmarł przed październikiem 1823 roku.
 
 **Toporski, von** — Zgłosił utratę listu zastawnego w pożarze.
 
@@ -1564,6 +1570,12 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 149. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1825, dodatek z ogłoszeniami](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=265) · DE  
    S. 115–116 (obrazy 265–266). Ogłoszenie z 1 kwietnia 1825 r., podpisał Konietzka, kurator dóbr Loosen i Geglenfelde. — Odczyt ze skanu · XII 2026
+
+150. [Metryka Koronna, Sigillata 20, lata 1721–1724](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2020/pages/PL_1_4_3-20_0021.htm) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. K. 21, dawna s. 41, 3 XI 1722, komisja w sprawie granicy między Nadziejewem a Łożą, przy Łoży podpułkownik de Manteuffel Kiełpiński. — Odczyt ze skanu · XII 2026
+
+151. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1823, dodatek z ogłoszeniami](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341) · DE  
+   S. 297 (obraz 341): „Mobiliar-Nachlaß des verstorbenen Landrath Gerdes”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
