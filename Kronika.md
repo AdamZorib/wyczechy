@@ -204,6 +204,8 @@ List z tym samym numerem i na tę samą kwotę trafił potem przed najwyższy s�
 
 Pierwszy pewny właściciel po licytacji z 1827 roku to Rieck. W październiku 1852 roku urzędowa lista wyborców nazywa go właścicielem dóbr w Łoży. Wyczech nie wymienia. [154](https://www.digitale-sammlungen.de/de/view/bsb10014924?page=327) Wykaz dóbr rycerskich Prus z 1857 roku podaje go przy Geglenfelde. Nazwiska zebrano według stanu z początku 1856 roku, a dla dużej części dóbr późniejsze zmiany właścicieli uzupełniono. Rieck miał więc Wyczechy najpóźniej w 1857 roku, a może już na początku 1856 roku. Osobnej Łoży w wykazie dla powiatu nie ma. Dlaczego ją pominięto, nie wiemy. [144](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
+O jednym z chłopskich synów z Wyczech dyskutowała komisja pruskiego parlamentu. Henriette Wilhelmine Rieting z Förstenau, dzisiejszego Gwieździna, urodziła nieślubne dziecko. Jako ojca wskazała Carla Bolkowa z Geglenfelde i żądała od niego pieniędzy. Według jej opiekuna Bolkow przyznał się do ojcostwa. Sąd w Kwidzynie odmówił w lipcu 1855 roku, bo ustawa z 1854 roku nie dawała praw kobiecie, która miała już wcześniej dziecko z kimś innym. W 1857 roku opiekun napisał do parlamentu. Komisja odpowiedziała, że to nie jej sprawa i że zostaje mu droga sądowa. [171](https://www.digitale-sammlungen.de/de/view/bsb10517979?page=265)
+
 Około 1870 roku Wyczechy i Łoża miały już dwóch różnych Riecków. Na liście udziałowców przyszłej kolei stoi H. Rieck z Wyczech, najpewniej Hermann, z kwotą 600 talarów i D. Rieck z Łoży z tysiącem. Czy zapłacili, nie wiemy, bo wielu podpisanych po cichu zwolniono z wpłaty. [170](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=60)
 
 ### Komu przysługiwał opał
@@ -285,7 +287,7 @@ Ten sam rok pojawia się w historii rodziny Mackensenów. Wilhelm Renner opisał
 
 „Stettiner Zeitung” z 17 maja 1890 roku, wiadomości rodzinne z innych gazet. Imię Ludwig, tytuł radcy ekonomicznego i nazwa majątku w nawiasie. [66](https://archive.org/details/jbc.bj.uj.edu.pl.0225_NDIGCZAS042923_110225372)
 
-Dzień śmierci źródła podają rozbieżnie: Renner 1 maja, szkic rodzinny 11 maja 1890 roku. Notatki w szczecińskiej gazecie ukazały się 14 i 17 maja. Pochowano go, jak pisze Renner, pod dębami i jodłami na małym wiejskim cmentarzu. Zarząd dóbr objęła wdowa Marie. Od kogo i za ile Mackensen kupił majątek, nie udało się ustalić. Dwa lata przed kupnem księga adresowa wymieniała tu Hermanna Riecka. [26](https://archive.org/details/bc.wbp.lodz.pl.Deutsche_Lodzer_Zeitung_1915_nr275a_48713/page/n4/mode/1up) [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [66](https://archive.org/details/jbc.bj.uj.edu.pl.0225_NDIGCZAS042923_110225372) [65](https://archive.org/details/17524144128888bsb-11654085)
+Dzień śmierci źródła podają rozbieżnie: Renner 1 maja, szkic rodzinny 11 maja 1890 roku. Datę 11 maja ma też gazeta z Coburga z grudnia 1917 roku. Pasuje do niej wydanie szczecińskiej gazety, więc jest bardziej prawdopodobna. [173](https://www.digitale-sammlungen.de/de/view/bsb00001155?page=1242) Notatki w szczecińskiej gazecie ukazały się 14 i 17 maja. Pochowano go, jak pisze Renner, pod dębami i jodłami na małym wiejskim cmentarzu. Zarząd dóbr objęła wdowa Marie. Od kogo i za ile Mackensen kupił majątek, nie udało się ustalić. Dwa lata przed kupnem księga adresowa wymieniała tu Hermanna Riecka. [26](https://archive.org/details/bc.wbp.lodz.pl.Deutsche_Lodzer_Zeitung_1915_nr275a_48713/page/n4/mode/1up) [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [66](https://archive.org/details/jbc.bj.uj.edu.pl.0225_NDIGCZAS042923_110225372) [65](https://archive.org/details/17524144128888bsb-11654085)
 
 ![Jak rodzina trafiła do Geglenfelde](assets/majatek.webp)
 
@@ -304,6 +306,8 @@ Przy nazwie Geglenfelde redakcja dodała dla orientacji „bei Hammerstein”, c
 W końcowych kolumnach przy Wyczechach widnieje Loosen i dopisek „statt Hammerstein”, czyli w miejsce Czarnego. [24](https://pbc.gda.pl/Content/75781/Nr_18.pdf#page=3)
 
 ### Dwie godziny ognia artyleryjskiego
+
+Wyczechy trafiły też do podręcznikowego zadania dla oficerów. W 1895 roku pismo wojskowe opisało ćwiczenie dla załogi obozu w Czarnem. Z Debrzna przez Barkowo i Bińcze jedzie wielki transport amunicji. 14 sierpnia około dziewiątej rano ma dotrzeć pod Geglenfelde. Kapitan z dwiema kompaniami piechoty i plutonem huzarów ma go bezpiecznie sprowadzić, bo w okolicy jest już przeciwnik. Wozy miały udawać żółte chorągiewki. [172](https://www.digitale-sammlungen.de/de/view/bsb11531480?page=278)
 
 W poniedziałek 19 lipca 1897 roku od ósmej do dziesiątej rano oddział 2. pułku artylerii polowej miał strzelać ostrą amunicją. Ćwiczył na poligonie w Czarnem, a ogień kierował na wschód. Gdańska gazeta wyliczyła miejscowości na granicy ostrzeliwanego terenu. Były wśród nich Nadziejewo, Wyczechy, Łoża i Olszanowo. [112](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr161/page/n8/mode/1up)
 
@@ -1678,6 +1682,15 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 170. [Haus der Abgeordneten, sesja 1873/74, druk nr 11, lista udziałowców kolei Wangerin–Konitz](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=60) · DE  
    S. 37–57. Poz. 373: H. Rieck, właściciel dóbr rycerskich, Geglenfelde, 600 talarów. Poz. 433: D. Rieck, Loosen, 1000 talarów. Podpisy zbierano po odezwie z listopada 1869 r., listę oddano ministrowi w kwietniu 1870 r. Lista nie podaje powiatów. Na s. 28: wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
+
+171. [Verhandlungen des Hauses der Abgeordneten, druki komisji petycji, 1857](https://www.digitale-sammlungen.de/de/view/bsb10517979?page=265) · DE  
+   Petycja nr 302, Otto Puttkammer ze Stegers jako opiekun Henriette Wilhelmine Rieting z Förstenau. — Odczyt ze skanu · XII 2026
+
+172. [Neue militärische Blätter, t. 46, 1895](https://www.digitale-sammlungen.de/de/view/bsb11531480?page=278) · DE  
+   S. 258, „Strategisch-taktische Aufgaben”, zadanie dla oddziału południowego. — Odczyt ze skanu · XII 2026
+
+173. [Coburger Zeitung, 6 XII 1917](https://www.digitale-sammlungen.de/de/view/bsb00001155?page=1242) · DE  
+   Szkic o rodzicach feldmarszałka: dobra o 2000 mórg, śmierć ojca 11 V 1890 r. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
