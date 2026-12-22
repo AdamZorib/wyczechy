@@ -325,6 +325,34 @@ Trzy dni po zawiadomieniu ta sama gazeta przedrukowała relację z pogrzebu, ozn
 
 Relacja z 11 maja ukazała się 14 maja 1916 roku. Pod koniec tekstu korespondent wspomina śpiew dzieci. [33](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_113_169748/page/n1/mode/1up)
 
+### Geglenfelde na listach strat
+
+Niemieckie wojsko drukowało listy rannych, zaginionych, wziętych do niewoli i poległych. W indeksie tych list do Geglenfelde przypisano 51 wpisów. Jeden pominęliśmy, bo w druku stoi Gailenfelde z dopiskiem „i. M.”, bez naszego powiatu. Przy nazwisku podawano zwykle miejsce urodzenia, a nie adres. Data to dzień wydania listy, a nie dzień rany czy śmierci. Od grudnia 1916 do końca 1918 roku nie drukowano oddziałów. [124](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+Zostaje 50 wpisów: 29 o rannych, 6 o zaginionych, 4 o jeńcach, 2 o powrocie i 9 o poległych i zmarłych. To nie jest liczba ludzi, bo jedna osoba mogła trafić na listy kilka razy. Różnych osób jest około trzydziestu. Najczęściej powtarza się nazwisko Balkow, jedenaście razy, przy sześciu różnych imionach. Nazwisk z tych list nie znaleźliśmy w innych rozdziałach kroniki. [124](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+*Polegli i zmarli urodzeni w Geglenfelde, według list. Kolejność według daty listy.*
+
+| Nazwisko | Data listy | Co wydrukowano |
+|---|---|---|
+| Friedrich Kopischke | 8 X 1914 | 1. rezerwowy pułk piechoty. Nie żyje. |
+| Friedrich Löhrke | 28 VI 1915 | 3. rezerwowy batalion strzelców. Poległ. |
+| Karl Gast | 22 X 1915 | Według indeksu 128. pułk piechoty. Poległ. |
+| Gustav Bathke | 10 XI 1915 | 269. rezerwowy pułk piechoty. Poległ. |
+| Karl Eichstaedt | 4 VII 1917 | Podoficer, urodzony 20 XII 1890. Zmarł z ran. |
+| Karl Wollenberg II | 27 V 1918 | Urodzony 7 XII, bez roku. Poległ. |
+| Otto Lüdtke | 20 VIII 1918 | Urodzony 15 VIII, bez roku. Wcześniej podany jako ranny, zmarł. |
+| Hermann Gast | 7 I 1919 | Gefrajter, 4. pułk gwardii, urodzony 9 XII 1897. Poległ 28 IX 1918. |
+| Robert Waltz | 14 II 1919 | 139. batalion artylerii pieszej, urodzony 22 III 1895. Zmarł wskutek choroby 10 IX 1918. |
+
+Dzięki datom urodzenia można czasem połączyć kilka wpisów. Gefrajter Albert Pöpplau, urodzony 12 lutego 1891 roku, w sierpniu 1917 roku był na liście zaginionych. We wrześniu dopisano, że według prywatnej wiadomości jest w niewoli. Lista z września 1919 roku podaje resztę: do niewoli trafił 7 czerwca 1917 roku we Flandrii, a teraz jest w batalionie zapasowym w Gołdapi. [124](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+Emil Küchau był ciężko ranny w 1915 roku i ponownie w 1916 roku. W październiku 1918 roku podano, że zaginął, a w lutym 1919 roku, że jest w niewoli. Dwa ostatnie wpisy łączy data urodzenia, 23 marca. Z dwoma pierwszymi łączy je tylko imię, nazwisko i wieś, więc to najpewniej ten sam człowiek. [124](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+![Albert Pöpplau we Flandrii i w Gołdapi](assets/strat19w.webp)
+
+Lista z 19 września 1919 r., s. 31073. Czwarty wpis: w niewoli od 7 czerwca 1917 r., teraz batalion zapasowy w Gołdapi. [124](https://des.genealogy.net/eingabe-verlustlisten/search)
+
 ## 1917–1945 · Wieś nad stawem
 
 Na brzegu stoi długi, niski budynek pod strzechą. Za nim pola, na pierwszym planie ptactwo i ciemne odbicia drzew. Gdyby nie podpis pod fotografią, trudno byłoby rozpoznać w tym miejscu Wyczechy. [41](https://archive.org/details/rcin.org.pl.WA51_169630_PANBKS233-r1940_Gro-deutschland-in-_153506/page/n69/mode/1up)
@@ -653,6 +681,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **XI 1915** — Amerykańska gazeta pisze o telefonie w domu Marie Mackensen. [115](https://archive.org/details/per_birmingham-age-herald_1915-11)
 
 **7 V 1916** — Śmierć Marie Mackensen z domu Rink. [32](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_110_169745/page/n1/mode/1up)
+
+**1914–1919** — Na listach strat 50 wpisów z Geglenfelde, 9 o poległych i zmarłych. [124](https://des.genealogy.net/eingabe-verlustlisten/search)
 
 **16 VI 1925** — Spis: 178 osób w majątku, 275 w gminie w granicach z 1930 roku. [72](https://archive.org/details/zpsl-67) [34](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
 
@@ -1347,6 +1377,9 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 123. [Kreplin, Ost-Dok 3. Gemeindeseelenlisten und Ortspläne, powiat Schlochau](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49) · DE  
    Poz. 27, Geglenfelde. Dwie listy mieszkańców i jeden plan miejscowości. Wykaz informuje tylko o istnieniu dokumentów w Bundesarchiv. — Sprawdzono na obrazie strony · XII 2026
+
+124. [Deutsche Verlustlisten 1914–1919, indeks i skany Verein für Computergenealogie](https://des.genealogy.net/eingabe-verlustlisten/search) · DE  
+   Wpisy z miejscowością Geglenfelde. Na skanach sprawdzono 26 z 51, w tym wszystkie o poległych i zmarłych. Baza na licencji CC0, doi 10.5281/zenodo.18330751. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
