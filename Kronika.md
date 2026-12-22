@@ -150,6 +150,16 @@ Czytając od nazwy ku prawej krawędzi, można przejść od rodzaju osady przez 
 
 Według tych samych opracowań w 1804 roku Manteufflowie-Kiełpińscy sprzedali dobra Przytarskim. W pruskim wykazie takiego nazwiska w okolicy nie ma. Sąsiednie Raciniewo należało wcześniej do Przywidzkich i być może to ich nazwisko zniekształcono. W 1789 roku miał je już jednak baron von Mehling. To przypuszczenie, które rozstrzygnie dopiero księga gruntowa. Związek z Łożą przeżył tę sprzedaż. Jeszcze w połowie XIX wieku obie miejscowości występowały razem na jednym dokumencie kredytowym. O jego istnieniu dowiadujemy się, ponieważ spłonął. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/) [90](https://adamzorib.github.io/raciniewo/) [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS018713_67332498/page/n3/mode/1up)
 
+### Wojsko w okolicy, 1807 i 1813
+
+W lutym 1807 roku wojska Napoleona ciągnęły pod Gdańsk. Dywizja z Badenii szła ze Szczecinka przez Człuchów i Chojnice, a przed nią legia złożona z Polaków. Badeński generał von Cloßmann skarżył się na legię. Pisał, że tam, skąd odchodzi, zostają tylko ślady spustoszenia. Na nocleg wojsko schodziło nieraz trzy, cztery godziny w bok od rozjeżdżonej drogi. [138](https://archive.org/details/bub_gb_QuugAAAAMAAJ/page/n46/mode/1up)
+
+Czarne leży między Szczecinkiem a Człuchowem, więc dywizja najpewniej przeszła niedaleko. Czy ktoś nocował w Wyczechach, książka nie mówi. Generał pisał o sojusznikach, z którymi szedł. Głosu mieszkańców nie znamy.
+
+Sześć lat później Prusy powołały obronę krajową, Landwehrę. Wyczechy leżały wtedy w powiecie chojnickim. Miał on wystawić 1700 piechurów i 140 jeźdźców. Losowanie zaczęło się 19 kwietnia 1813 roku. 24 maja pięć kompanii zebrało się w Hammersteinie, dzisiejszym Czarnem, i utworzyło batalion kapitana von Czarneckiego. [139](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
+
+Wielu ludzi nie chciało iść do wojska. W nocy z 19 na 20 czerwca urządzono obławę. W całym powiecie zatrzymano 372 Polaków i 62 Niemców, a w następnych dniach jeszcze około 60 osób. Ludzi było już zresztą mniej. W pięciu powiatach na zachód od Wisły od 1811 do marca 1813 roku ubyło ich około 18 tysięcy. Kto z Wyczech trafił do Landwehry, nie wiemy. [139](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
+
 ## 1805–1886 · Dwie części jednej wsi
 
 W drugiej połowie XIX wieku właściciel większej części tutejszych gruntów mógł mieszkać pod tym samym adresem pocztowym co gospodarz ze wsi. W pruskim spisie trzeba ich jednak szukać na różnych stronach. [16](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
@@ -673,6 +683,10 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1789** — Goldbeck podaje jedenaście dymów. [12](https://archive.org/details/10000859bsb/page/n207/mode/1up)
 
 **1804** — Według opracowań sprzedaż majątku Przytarskim. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/)
+
+**II 1807** — Wojska badeńskie i polska legia idą ze Szczecinka przez Człuchów pod Gdańsk. [138](https://archive.org/details/bub_gb_QuugAAAAMAAJ/page/n46/mode/1up)
+
+**24 V 1813** — W Hammersteinie zbiera się pięć kompanii Landwehry powiatu chojnickiego. [139](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
 
 **1821** — Początek regulacji między wsią a majątkiem. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html)
 
@@ -1470,6 +1484,12 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 137. [Metryka Koronna, księga MK 91, k. 20–21v](http://agadd2.home.net.pl/metrykalia/MK/0091/PL_1_4_1-091_0026.html) · PL  
    Archiwum Główne Akt Dawnych w Warszawie. Zygmunt August potwierdza przywilej braciom a Walde, Wilno, 31 października 1557 r. (data za streszczeniem). Tekst łaciński. Drukowane streszczenie, „Matricularum Regni Poloniae summaria”, cz. 5, poz. 8126, datuje starszy przywilej na 1506 rok. W księdze stoi 1526. — Odczyt ze skanu · XII 2026
+
+138. [Theophil von Barsewisch, Geschichte des Großherzoglich Badischen Leib-Grenadier-Regiments](https://archive.org/details/bub_gb_QuugAAAAMAAJ/page/n46/mode/1up) · DE  
+   Karlsruhe 1893. S. 43–44, marsz spod Szczecina do Starogardu Gdańskiego w lutym 1807 roku. — Odczyt ze skanu · XII 2026
+
+139. [Geschichte der Organisation der Landwehr in Pommern und Westpreußen im Jahre 1813](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up) · DE  
+   Beiheft zum Militair-Wochenblatt, Berlin 1858. S. 87, 92, 105, 143 i 162–163, powiat chojnicki. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
