@@ -533,7 +533,7 @@ Latem 1947 roku powiat podzielono na cztery okręgi kominiarskie. Wyczechy znala
 
 W 1948 roku Wyczechy były jedną z gromad w gminie Łoża. Uchwałą z 5 października 1954 roku Wojewódzka Rada Narodowa w Koszalinie utworzyła gromadę Wyczechy z siedzibą gromadzkiej rady narodowej w Wyczechach. Weszły do niej dotychczasowe gromady Wyczechy, Nadziejewo, Raciniewo, Łoża i Zalesie. Z końcem 1959 roku doszła Biernatka, przeniesiona z gromady Bińcze. Nazwa „gromada” pozostała w obiegu, lecz zmieniły się zarówno jej granice, jak i zadania. [46](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18) [76](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [77](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977) [47](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=6)
 
-Wyczechy były ważnym miejscem dla sąsiadów już wcześniej. W sierpniu 1952 roku, przed wyborami do Sejmu, w siedzibie tutejszego zespołu PGR wyznaczono lokal wyborczy. Mieli do niego przyjść mieszkańcy dziesięciu gromad, między innymi Łoży, Nadziejewa, Raciniewa i Olszanowa. [128](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n14/mode/1up)
+Wyczechy były ważnym miejscem dla sąsiadów już wcześniej. W sierpniu 1952 roku, przed wyborami do Sejmu, w siedzibie tutejszego zespołu PGR wyznaczono lokal wyborczy. Mieli do niego przyjść mieszkańcy 35 miejscowości, między innymi Łoży, Nadziejewa, Raciniewa, Olszanowa i Biernatki. [128](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n14/mode/1up)
 
 ![Gromada Wyczechy w uchwale z 5 października 1954 roku](assets/gromada54.webp)
 
@@ -798,7 +798,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **12 II 1948** — Nazwa ogłoszona w „Monitorze Polskim”. [45](https://monitorpolski.gov.pl/M1948014005501.pdf#page=4)
 
-**VIII 1952** — Lokal wyborczy dla dziesięciu gromad w zespole PGR. [128](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n14/mode/1up)
+**VIII 1952** — Lokal wyborczy dla 35 miejscowości w zespole PGR. [128](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n14/mode/1up)
 
 **5 X 1954** — Uchwała o gromadzie Wyczechy z siedzibą rady we wsi. [76](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
@@ -1460,7 +1460,7 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
    Plik per_birmingham-age-herald_1915-11-26, obraz 3. Notatka o matce feldmarszałka. Po angielsku. — Odczyt ze skanu · XII 2026
 
 116. [„Familiengeschichtliche Blätter”, rocznik 15, 1917 r., recenzja książki K. Thoringa](https://archive.org/details/familiengeschichtliche-blatter-jg-15/page/n93/mode/1up) · DE  
-   K. Thoring, Die Mutter des Feldmarschalls von Mackensen, Berlin 1916, 96 stron. Samej książki nie widzieliśmy. Początek recenzji odczytano ze skanu, dalszy ciąg tylko z tekstu cyfrowego. — Odczyt ze skanu · XII 2026
+   K. Thoring, Die Mutter des Feldmarschalls von Mackensen, Berlin 1916, 96 stron. Samej książki nie widzieliśmy. Recenzję odczytano ze skanu. — Odczyt ze skanu · XII 2026
 
 117. [„Militär-Wochenblatt”, rocznik 104, nr 21, sierpień 1919 r.](https://archive.org/details/milwb-1041/page/n357/mode/1up) · DE  
    Wiadomości rodzinne. Zaręczyny kapitana v. Mackensena z Margarete Mackensen. — Odczyt ze skanu · XII 2026
