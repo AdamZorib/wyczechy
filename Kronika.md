@@ -184,6 +184,8 @@ W grudniu 1847 roku w Rathsthal doszło do pożaru. Według zgłoszenia von Topo
 
 Rok później Wyczechy miały wspólny sąd dworski z Łożą. Jesienią 1848 roku urzędowy wykaz wpłat na potrzeby państwa wymienia sąd patrymonialny „Loosen und Geglerfelde” z siedzibą w Czarnem. Wpłacił on 20 talarów w imieniu nieletniej Caroline Prodöhl. Wspólny sąd sugeruje, że oba majątki miały wtedy jednego właściciela. Nazwiska wykaz nie podaje. Nie mówi też, w której wsi mieszkała Caroline. [140](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n917/mode/1up)
 
+Pierwsze pewne nazwisko z tych lat to Rieck. Wykaz dóbr rycerskich Prus z 1857 roku podaje go przy Geglenfelde. Nazwiska zebrano według stanu z początku 1856 roku i tylko część później uzupełniono. Rieck miał więc Wyczechy najpewniej już wtedy. Osobnej Łoży w wykazie dla powiatu nie ma. Dlaczego ją pominięto, nie wiemy. [144](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
+
 W lutym 1848 roku w gazecie wydawanej w Poznaniu ukazało się wezwanie z Kwidzyna. Gdyby ktoś miał w rękach zaginiony dokument, mógł się jeszcze zgłosić przed jego umorzeniem. Obwieszczenie bywa czytane od nazwy miejscowości. Dopiero kilka słów dalej widać, że pożar wydarzył się gdzie indziej. [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS018713_67332498/page/n3/mode/1up)
 
 ![Spalony list zastawny](assets/list.webp)
@@ -707,6 +709,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1847–1848** — Pożar i wezwanie dotyczące listu zastawnego. [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS018713_67332498/page/n3/mode/1up)
 
 **X 1848** — Wspólny sąd patrymonialny Łoży i Wyczech w Czarnem. [140](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n917/mode/1up)
+
+**ok. 1856** — Wykaz dóbr rycerskich podaje Riecka jako właściciela. [144](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
 **1858** — 161 mieszkańców, właścicielem Rieck. [64](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n345/mode/1up)
 
@@ -1520,6 +1524,9 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 143. [Raport o stanie Gminy Czarne za 2024 rok](https://bip.czarne.pl/pobierz/12746) · PL  
    S. 142–143, obrazy 146–147. Bakterie w wodociągach Wyczechy i Biernatka, woda butelkowana. — Odczyt ze skanu · XII 2026
+
+144. [Karl Friedrich Rauer, Hand-Matrikel der in sämmtlichen Kreisen des Preussischen Staats auf Kreis- und Landtagen vertretenen Rittergüter](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg) · DE  
+   Berlin 1857, s. 53, powiat Schlochau, nr 16: „Geglenfelde. Hr. Rieck.” Stan z początku 1856 roku, częściowo uzupełniony później (przedmowa, s. V). — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
