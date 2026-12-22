@@ -271,7 +271,7 @@ Elektrownia Lottin nad Gwdą pracowała od 1 stycznia 1904 roku. Należała do s
 
 ### Wdowa Marie i zarządca Buchholz
 
-Kto był właścicielem pałacu? Część opracowań przypisuje Wyczechy Augustowi von Mackensenowi. Tymczasem w księdze adresowej z 1903 roku w kolumnie właściciela widnieje **Witwe Marie Mackensen**. W sąsiedniej kolumnie podano zarządcę, Buchholza. Marie występuje także w ogólnoniemieckiej księdze adresowej z 1906 roku: „Geglenfelde b. Hammerstein. Marie Mackensen.” W październiku 1911 roku toruńska gazeta odnotowała ukończenie przez nią 85 lat i dodała, że gospodaruje w Geglenfelde „z fachową pomocą”. August był jej synem. [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/) [28](https://archive.org/details/WestPrussia-AddressBooks) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [67](https://archive.org/details/Posen) [70](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_244_166400)
+Kto był właścicielem pałacu? Część opracowań przypisuje Wyczechy Augustowi von Mackensenowi. Tymczasem w księdze adresowej z 1903 roku w kolumnie właściciela widnieje **Witwe Marie Mackensen**. W sąsiedniej kolumnie podano zarządcę, Buchholza. Marie występuje także w ogólnoniemieckiej księdze adresowej z 1906 roku: „Geglenfelde b. Hammerstein. Marie Mackensen.” W październiku 1911 roku toruńska gazeta odnotowała ukończenie przez nią 85 lat i dodała, że gospodaruje w Geglenfelde „z fachową pomocą”. August był jej synem. [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/) [28](https://archive.org/details/WestPrussia-AddressBooks) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [67](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen) [70](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_244_166400)
 
 ![Nazwisko właścicielki i stan inwentarza](assets/marie03.webp)
 
@@ -1215,7 +1215,7 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 66. [Stettiner Zeitung, 1890, nr 221 i 225](https://archive.org/details/jbc.bj.uj.edu.pl.0225_NDIGCZAS042923_110225372) · DE  
    Wydania poranne z 14 i 17 V 1890, obraz 2, rubryka zgonów: „Herr Oekonomierath Ludwig Mackensen (Geglenfelde)”. Odnośnik prowadzi do nr 225; nr 221 w tym samym zbiorze Jagiellońskiej Biblioteki Cyfrowej. — Sprawdzono na obrazie strony · XII 2026
 
-67. [Deutsches Reichs-Adreßbuch für Industrie, Gewerbe und Handel, 1906](https://archive.org/details/Posen) · DE  
+67. [Deutsches Reichs-Adreßbuch für Industrie, Gewerbe und Handel, 1906](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen) · DE  
    Tom dla Pomorza, Poznańskiego, Prus Wschodnich i Zachodnich, s. 614 (obraz 699), wykaz dóbr: „Geglenfelde b. Hammerstein. Marie Mackensen.” — Sprawdzono na obrazie strony · XII 2026
 
 68. [Meyers Orts- und Verkehrs-Lexikon des Deutschen Reichs](https://www.meyersgaz.org/place/10549038) · DE  
