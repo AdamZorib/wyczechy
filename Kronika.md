@@ -64,6 +64,8 @@ Był to zły czas. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorz
 
 ### Dwaj właściciele w 1526 roku
 
+W 1511 roku Wyczechy miały stać puste. Tak podał w 1956 roku geograf Walther Maas. Uważał, że wieś założono drugi raz w XVI wieku i że w spisach podatkowych wraca w 1564 roku. Wiadomość o 1511 roku miał najpewniej z wizytacji kościelnej, na którą powołuje się w tym samym artykule. Właściciele byli tu na pewno już w 1526 roku. [175](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=390)
+
 21 czerwca 1526 roku w Gdańsku Zygmunt Stary dał nowy przywilej szlachcicowi Henningowi de Wolde. Dawne dokumenty jego przodków przepadły w czasie wojen w Prusach. Do Henninga należały Wyczechy, zapisane jako *Gegenwelde*, ale bez ośmiu łanów. Miał też całą Łożę, cztery łany w Raciniewie i młyn. [136](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html)
 
 Osiem brakujących łanów trzymał szlachcic Thomas Becker. Król dał mu na nie osobny przywilej, razem z połową Gockowa. [136](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html) W 1570 roku od ośmiu łanów w Wyczechach rozliczał się Jakub Becker, a od pozostałych Maciej a Walde. Podział wsi między te dwie rodziny trwał więc co najmniej czterdzieści cztery lata. Pokrewieństwa obu Beckerów źródła nie podają, choć jest bardzo prawdopodobne. [136](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html) [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
@@ -1697,6 +1699,9 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 174. [Georg Dabinnus, Die ländliche Bevölkerung Pommerellens im Jahre 1772, 1953](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138) · DE  
    S. 128, poz. 464: „Geglenfelde”, właściciel „F. v. Manteuffel”, 13 włók, 98 mieszkańców. S. 25: rodzina właściciela. Praca na podstawie odpisów katastru z lat 1772–1773, bo oryginałów autor nie miał. — Odczyt ze skanu · XII 2026
+
+175. [Walther Maas, Mittelalterliche und spätere Siedlungsräume. Dargestellt am Schlochauer Land, 1956](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=390) · DE  
+   „Zeitschrift für Ostforschung” 5, s. 367, 369 i 374: „Geglenfelde 14. Jh. […] 1511 wüst, Neugründung 16. Jh.” Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
