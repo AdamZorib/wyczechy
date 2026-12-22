@@ -547,6 +547,8 @@ W 1948 roku Wyczechy były jedną z gromad w gminie Łoża. Uchwałą z 5 paźdz
 
 Wyczechy były ważnym miejscem dla sąsiadów już wcześniej. W sierpniu 1952 roku, przed wyborami do Sejmu, w siedzibie tutejszego zespołu PGR wyznaczono lokal wyborczy. Mieli do niego przyjść mieszkańcy 35 miejscowości, między innymi Łoży, Nadziejewa, Raciniewa, Olszanowa i Biernatki. [128](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n14/mode/1up)
 
+Zespół PGR w Wyczechach miał w spisie telefonów na rok 1954 własną centralę, pod numerem 13 w sieci Czarnego. Pod tym samym hasłem wpisano trzy gospodarstwa: Idaszewo pod numerem 9 i dwa w Sokolu, pod 17 i 19. Drugi telefon zespołu, numer 2, był w sieci Domisławia. Osobnej sieci Wyczechy nie miały. Spis mówi tylko o tym, kto miał telefon, a nie o wszystkim, co działało we wsi. [158](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up)
+
 ![Gromada Wyczechy w uchwale z 5 października 1954 roku](assets/gromada54.webp)
 
 Punkt 3 wskazuje Wyczechy jako siedzibę rady i wylicza pięć dotychczasowych gromad gminy Łoża. [76](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
@@ -817,6 +819,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **12 II 1948** — Nazwa ogłoszona w „Monitorze Polskim”. [45](https://monitorpolski.gov.pl/M1948014005501.pdf#page=4)
 
 **VIII 1952** — Lokal wyborczy dla 35 miejscowości w zespole PGR. [128](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n14/mode/1up)
+
+**1954** — Zespół PGR w Wyczechach ma centralę pod numerem 13 w sieci Czarnego. [158](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up)
 
 **5 X 1954** — Uchwała o gromadzie Wyczechy z siedzibą rady we wsi. [76](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
@@ -1606,6 +1610,9 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 157. [Roman Drozd, Osadnictwo ludności ukraińskiej na ziemi człuchowskiej w ramach akcji „Wisła”](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=11) · PL  
    Słupskie Studia Historyczne 5, 1997, s. 227–238. Tab. 1, s. 236–238, stan z 14 IX 1947 r. Wyczech w tabeli nie ma. Przypis na s. 238 o pominiętych miejscowościach. — Sprawdzono na obrazie strony · XII 2026
+
+158. [Spis telefonów szczecińskiego i koszalińskiego okręgu poczty i telekomunikacji na rok 1954](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up) · PL  
+   Warszawa 1954. S. 52, sieć Czarne k. Szczecinka: PGR, zespół Wyczechy, centrala, nr 13; niżej Idaszewo 9, Sokole 2 nr 17, Sokole 1 nr 19. S. 57, sieć Domisław: PGR, zespół Wyczechy, nr 2. — Sprawdzono na obrazie strony · XII 2026
 
 ## O opracowaniu
 
