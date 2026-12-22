@@ -148,6 +148,8 @@ W słowniku z 1835 roku J. C. Müller zmieścił opis całych Wyczech w trzech l
 
 Skróty „H.” i „E.” oznaczają domy i mieszkańców. Wydawca posługiwał się niemieckimi nazwami miejscowości. [13](https://sbc.org.pl/Content/657990/PDF/Ea62-1835-02-0001.pdf#page=154)
 
+W słowniku Mützella i Kruga z 1821 roku wpis był jeszcze krótszy. Geglenfelde to *Hauptgut*, główny majątek, w rękach szlacheckich. Doliczono się 47 osób. Poczta była w Czarnem. Słownik nie wyjaśnia, czy liczba obejmuje chłopów ze wsi, dlatego trudno ją porównać ze 129 mieszkańcami z 1835 roku. Następny tom podaje przy Łoży, że podlegała ona majątkowi Geglenfelde. [109](https://archive.org/details/10000946bsb/page/n19/mode/1up) [13](https://sbc.org.pl/Content/657990/PDF/Ea62-1835-02-0001.pdf#page=154)
+
 ### List za tysiąc talarów
 
 W grudniu 1847 roku w Rathsthal doszło do pożaru. Według zgłoszenia von Toporskiego ogień strawił list zastawny nr 10 wystawiony na dobrach Łoża i Wyczechy. Był wart tysiąc talarów. Razem z nim miały spłonąć kupony odsetkowe sięgające Bożego Narodzenia 1850 roku. [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS018713_67332498/page/n3/mode/1up)
@@ -205,7 +207,13 @@ Księga adresowa z 1885 roku wymienia przy Geglenfelde Hermanna Riecka, a przy �
 
 Wykaz właścicieli dóbr powiatu. W nawiasie poczta. Geglenfelde: Hermann Rieck, niżej Loosen: pani Charlotte Rieck. [65](https://archive.org/details/17524144128888bsb-11654085)
 
+Z rodziny Riecków znamy jeszcze jedno imię. 7 lutego 1880 roku poznańska gazeta wymieniła wśród zmarłych Annę Rieck z domu von Zitzewitz, z Geglenfelde koło Czarnego. Czyją była żoną, nie podano. [110](https://archive.org/details/jbc.bj.uj.edu.pl.0093_NDIGCZAS040439_106849872/page/n7/mode/1up)
+
 Spis z grudnia 1885 roku pokazał, jak różniło się życie po obu stronach administracyjnej granicy. Gmina wiejska miała 183 hektary, majątek 490. W gminie na 14 budynków mieszkalnych przypadały 82 osoby, wszystkie wyznania ewangelickiego. W majątku w ośmiu takich budynkach spisano aż 152 osoby, w tym ośmioro katolików. Średnio na jeden budynek przypadało tu dziewiętnaście osób, we wsi niespełna sześć. W obrębie jednego domu mogło mieszkać kilka rodzin. [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+### Autor urodzony w Geglenfelde
+
+25 stycznia 1873 roku urodził się tu Hermann Döring. Wydał podręcznik do egzaminów dla urzędników policji i administracji, w 1905 roku dramat „Miranda”, a rok później sztukę „Die Klosterglocke”. Kalendarz literacki z początku XX wieku podaje jego adres w podberlińskim Friedenau. Kim byli rodzice i jak długo rodzina mieszkała we wsi, nie ustalono. [111](https://archive.org/details/kurschnersdeutsc2230unse_3/page/n197/mode/1up)
 
 ## 1887–1916 · Kto mieszkał za szpalerem lip
 
@@ -247,6 +255,16 @@ Przy nazwie Geglenfelde redakcja dodała dla orientacji „bei Hammerstein”, c
 
 W końcowych kolumnach przy Wyczechach widnieje Loosen i dopisek „statt Hammerstein”, czyli w miejsce Czarnego. [24](https://pbc.gda.pl/Content/75781/Nr_18.pdf#page=3)
 
+### Dwie godziny ognia artyleryjskiego
+
+W poniedziałek 19 lipca 1897 roku od ósmej do dziesiątej rano oddział 2. pułku artylerii polowej miał strzelać ostrą amunicją. Ćwiczył na poligonie w Czarnem, a ogień kierował na wschód. Gdańska gazeta wyliczyła miejscowości na granicy ostrzeliwanego terenu. Były wśród nich Nadziejewo, Wyczechy, Łoża i Olszanowo. [112](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr161/page/n8/mode/1up)
+
+![Ostre strzelanie między wsiami](assets/strzal97.webp)
+
+Zapowiedź z lipca 1897 roku. Geglenfelde stoi w wykazie miejscowości między Hansfelde a Loosen. [112](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr161/page/n8/mode/1up)
+
+W sierpniu 1898 roku zapowiedź powtórzono dla 36. pułku. Strzelanie wyznaczono na 15 sierpnia, od piątej do jedenastej rano. Obie notatki podają tylko termin i teren. Nie wiadomo, czy ludzie musieli na ten czas zejść z pól ani czy były szkody. [113](https://archive.org/details/pbc.gda.pl.X_533_2_1898_nr188/page/n9/mode/1up)
+
 ### Wdowa Marie i zarządca Buchholz
 
 Kto był właścicielem pałacu? Część opracowań przypisuje Wyczechy Augustowi von Mackensenowi. Tymczasem w księdze adresowej z 1903 roku w kolumnie właściciela widnieje **Witwe Marie Mackensen**. W sąsiedniej kolumnie podano zarządcę, Buchholza. Marie występuje także w ogólnoniemieckiej księdze adresowej z 1906 roku: „Geglenfelde b. Hammerstein. Marie Mackensen.” W październiku 1911 roku toruńska gazeta odnotowała ukończenie przez nią 85 lat i dodała, że gospodaruje w Geglenfelde „z fachową pomocą”. August był jej synem. [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/) [28](https://archive.org/details/WestPrussia-AddressBooks) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [67](https://archive.org/details/Posen) [70](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_244_166400)
@@ -256,6 +274,8 @@ Kto był właścicielem pałacu? Część opracowań przypisuje Wyczechy Augusto
 W lewej części oryginalnej rozkładówki znalazły się hektary i zwierzęta. Prawa podaje nazwiska, odległość do Czarnego i urzędy. [28](https://archive.org/details/WestPrussia-AddressBooks)
 
 Z 490 hektarów aż 458 przypadało na grunty orne i ogrody, 9 na łąki, 11 na las. Czysty dochód gruntowy wyceniono na 3449 marek. W stajniach i oborach wykazano 34 konie oraz 62 sztuki bydła, w tym 38 krów. Do tego dochodziło 106 świń. Największą liczbę wydrukowano w rubryce *Schafe*. W majątku trzymano **845 owiec**. [28](https://archive.org/details/WestPrussia-AddressBooks)
+
+We wrześniu 1899 roku ogrodnik Schlaak z Geglenfelde ogłosił, że sprzeda starszego brązowego wyżła krótkowłosego za 30 marek. Najpewniej pracował przy pałacu, choć w ogłoszeniu tego nie napisał. [114](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_213_259458/page/n13/mode/1up)
 
 Późniejsze dzieje rodziny prowadzą do młodszego brata Augusta, Viktora, i jego syna Gottfrieda. Tak przedstawia je szkic z Brzeźna Szlacheckiego. Atlas cmentarzy ewangelickich przytacza kolejne księgi adresowe: w 1909 i 1912 roku wdowa Marie, w 1922 roku Gottfried Mackensen, major w stanie spoczynku. Tych roczników sami nie widzieliśmy. Do odtworzenia wszystkich zmian między zakupem a 1945 rokiem potrzeba jeszcze księgi gruntowej. [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [28](https://archive.org/details/WestPrussia-AddressBooks)
 
@@ -279,6 +299,12 @@ W grudniu 1911 roku wydział prowincjonalny przyznał powiatowi człuchowskiemu 
 
 Jesienią 1915 roku berliński tygodnik ilustrowany „Die Woche” wydrukował fotografię z podpisem: matka feldmarszałka wśród rannych z lazaretu w Czarnem przed swoim dworem w Geglenfelde. Zdjęcia nie przedrukowujemy, bo nie ustaliliśmy praw do niego. Renner pisał w tym samym roku o powitaniu syna na schodach domu. [71](https://archive.org/details/die-woche-17-155) [26](https://archive.org/details/bc.wbp.lodz.pl.Deutsche_Lodzer_Zeitung_1915_nr275a_48713/page/n4/mode/1up)
 
+26 listopada 1915 roku o Marie pisała gazeta w Birmingham w amerykańskim stanie Alabama. Według notatki 89-letnia właścicielka sama kierowała pracą w majątku, choć słabiej widziała i słyszała. Do wybuchu wojny nie chciała w domu telefonu. Założono go dopiero wtedy, gdy syn był na froncie, a ona czekała na wiadomości. Gazeta nie podała, skąd zna te szczegóły. [115](https://archive.org/details/per_birmingham-age-herald_1915-11)
+
+![Telefon dla matki feldmarszałka](assets/tel15.webp)
+
+Notatka z amerykańskiej gazety z 26 listopada 1915 roku. Końcowe wiersze mówią o telefonie w Geglenfelde. [115](https://archive.org/details/per_birmingham-age-herald_1915-11)
+
 7 maja 1916 roku, krótko przed szóstą rano, Marie Mackensen z domu Rink zmarła w Wyczechach w dziewięćdziesiątym roku życia. W zawiadomieniu podpisanym przez Augusta rodzina przekazała jej prośbę o cichy pogrzeb. Godziny uroczystości nie podano publicznie. [32](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_110_169745/page/n1/mode/1up)
 
 ![Wiadomość podpisana przez syna](assets/marie.webp)
@@ -290,6 +316,8 @@ Poprzedni numer tej gazety przyniósł krótki życiorys w korespondencji z Czar
 ![Życiorys w poprzednim numerze](assets/corka16.webp)
 
 „Die Presse” nr 109, korespondencja z 8 maja. W środku szpalty imię męża, kilka wierszy niżej błędny rok 1870. [69](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_109_169744)
+
+Jeszcze w 1916 roku K. Thoring wydał w Berlinie książkę „Die Mutter des Feldmarschalls von Mackensen”. Miała 96 stron. Znamy ją tylko z recenzji. Recenzent nazywa zmarłą Anną Luise z domu Rink. Imienia Marie w tym miejscu nie podaje. [116](https://archive.org/details/familiengeschichtliche-blatter-jg-15/page/n93/mode/1up)
 
 Trzy dni po zawiadomieniu ta sama gazeta przedrukowała relację z pogrzebu, oznaczoną skrótem innej gazety. Zmarła chciała, żeby w pożegnaniu mogli wziąć udział pracownicy dworu i mieszkańcy wsi. Trumnę ustawiono więc w parku, pośród wiosennej zieleni i kwiatów. Kondukt ruszył na mały cmentarz. W relacji zachował się szczegół, którego próżno szukać w rodzinnym zawiadomieniu. W drodze śpiewały dzieci ze wsi. [33](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_113_169748/page/n1/mode/1up)
 
@@ -337,6 +365,16 @@ W kolumnie trzeciej podano powierzchnię gminy w roku 1930, w siódmej liczbę l
 | 16–17 | Urząd stanu cywilnego i okręg urzędowy | Loosen w obu rubrykach |
 
 Na jeden dom przypadały przeciętnie niemal dwa gospodarstwa domowe. Nie oznacza to, że każdy budynek miał po dwa mieszkania. Kto szuka metryk, może zacząć od końca wiersza. Elsenau to Olszanowo, Hammerstein to Czarne, a Loosen to Łoża. [34](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [59](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html)
+
+### Major szuka konia dla pani
+
+W sierpniu 1919 roku tygodnik wojskowy podał wiadomość o zaręczynach kapitana von Mackensena z Margarete Mackensen z Geglenfelde. Imienia kapitana nie wydrukowano. W pierwszych latach dwudziestych właściciel majątku należał do Niemieckiego Towarzystwa Dendrologicznego, które zrzeszało znawców i miłośników drzew. [117](https://archive.org/details/milwb-1041/page/n357/mode/1up) [118](https://archive.org/details/mitteilungenderd3133deut/page/n798/mode/1up)
+
+18 sierpnia 1928 roku major Mackensen szukał przez ten sam tygodnik zupełnie pewnego konia wierzchowego. Miała na nim jeździć pani w męskim siodle. Major wolałby kasztankę i godził się na drobne wady. Dodał: „Kein Luxuspreis”, czyli bez luksusowej ceny. [119](https://archive.org/details/dlibra.bibliotekaelblaska.pl.07.37469764/page/n18/mode/1up)
+
+![Kasztanka, byle nie za drogo](assets/kon28.webp)
+
+Ogłoszenie majora Mackensena w „Militär-Wochenblatt” z 18 sierpnia 1928 roku. Pocztę kierowano przez Loosen. [119](https://archive.org/details/dlibra.bibliotekaelblaska.pl.07.37469764/page/n18/mode/1up)
 
 ### Kto miał pracować na roli
 
@@ -392,7 +430,15 @@ W spisie z 1942 roku po imieniu „Elisab.” widnieje skrót „Saatgutw.”, z
 
 Książka telefoniczna pozwala dopisać do historii miejscowości imię Elisabeth Mackensen. Był to jedyny wpis z Geglenfelde w sieci Loosen, liczącej wtedy dziewiętnaście pozycji. Szkic rodzinny łączy ją z Elisabeth Bohnstedt, którą Gottfried poślubił w 1913 roku, i przytacza pogląd, że to ona do końca zarządzała majątkiem. Spis abonentów mówi, z kim można było się połączyć. Sam wpis nie rozstrzyga, do kogo formalnie należała wówczas ziemia. [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [42](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
 
-W lutym 1945 roku przez okolicę przeszedł front. Walki pod Olszanowem i Bińczem opisuje, ze źródłami, Kronika Bińcza. [88](https://adamzorib.github.io/bincze/)
+### „Opuszczona i martwa”
+
+14 lutego 1945 roku do Wyczech dotarła rodzina uchodźców. Jechali z Barkowa przez Bińcze, gdzie trafili pod ostrzał z samolotów. Lał deszcz. Jedna z kobiet zapisała w dzienniku, że Geglenfelde jest „vollkommen verlassen und tot”, całkiem opuszczone i martwe. Zastała tylko kilkoro innych uchodźców. Noc spędzili na słomie, w brudzie. Był jeszcze jakiś burmistrz, który chciał wyznaczyć kogoś do dalszej jazdy. Nazajutrz mężczyzna z Sępólna zawiózł ich do Czarnego. [120](https://archive.org/details/courage_202505)
+
+Ten zapis wskazuje, że większość mieszkańców wyjechała najpewniej przed 14 lutego. Kto wydał polecenie, którego dnia i dokąd ruszyli, z dziennika się nie dowiemy. [120](https://archive.org/details/courage_202505)
+
+Radzieckie natarcie dotarło w te strony pod koniec miesiąca. 25 lutego o jedenastej radziecki 3. korpus pancerny generała Panfiłowa uderzył na północ, w kierunku Geglenfelde i Fernheide. Tak piszą zgodnie marszałek Rokossowski i autorzy radzieckiego opracowania operacji. Według Rokossowskiego do czternastej czołówki doszły na linię Elsenau–Bärenhütte. W natarciu na Czarne grupa żołnierzy 577. pułku piechoty jechała na działach samobieżnych drogą od strony Geglenfelde. Żaden z tych opisów nie podaje, kiedy zajęto samą wieś ani co stało się z ludźmi, którzy w niej zostali. [121](http://militera.lib.ru/h/zavialov_kalyadin/04.html) [122](http://militera.lib.ru/memo/russian/rokossovsky/23.html)
+
+Walki pod Olszanowem i Bińczem opisuje, ze źródłami, Kronika Bińcza. [88](https://adamzorib.github.io/bincze/)
 
 ## 1945–2026 · Z Adamowa do Wyczech
 
@@ -562,6 +608,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1821** — Początek regulacji między wsią a majątkiem. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html)
 
+**1821** — Słownik Mützella i Kruga podaje 47 osób. [109](https://archive.org/details/10000946bsb/page/n19/mode/1up)
+
 **1835** — Słownik odnotowuje 14 domów i 129 mieszkańców. [13](https://sbc.org.pl/Content/657990/PDF/Ea62-1835-02-0001.pdf#page=154)
 
 **1847–1848** — Pożar i wezwanie dotyczące listu zastawnego. [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS018713_67332498/page/n3/mode/1up)
@@ -576,7 +624,11 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **18 VI 1874** — Utworzenie okręgu Loosen z naczelnikiem w Wyczechach. [18](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
+**25 I 1873** — W Geglenfelde rodzi się Hermann Döring, później autor podręcznika i sztuk. [111](https://archive.org/details/kurschnersdeutsc2230unse_3/page/n197/mode/1up)
+
 **1876** — Pierwszy akt w księdze zgonów USC Łoża sporządzono w Wyczechach. Podpisał go Rieck. [19](https://metryki.genealodzy.pl/id5347)
+
+**II 1880** — Gazeta w Poznaniu podaje wiadomość o śmierci Anny Rieck. [110](https://archive.org/details/jbc.bj.uj.edu.pl.0093_NDIGCZAS040439_106849872/page/n7/mode/1up)
 
 **1884** — Schmidt obejmuje funkcję po Riecku. [20](https://pbc.gda.pl/Content/76306/Nr_48.pdf#page=2)
 
@@ -588,6 +640,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1897–1898** — Otwarcie punktu pocztowego, później zmiana rewiru doręczeń. [23](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_062_264064/page/n1/mode/1up) [24](https://pbc.gda.pl/Content/75781/Nr_18.pdf#page=3)
 
+**19 VII 1897** — Zapowiedź ostrego strzelania artylerii w pobliżu wsi. [112](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr161/page/n8/mode/1up)
+
 **1903** — Księga majątków wymienia Marie Mackensen i zarządcę Buchholza. [28](https://archive.org/details/WestPrussia-AddressBooks)
 
 **1905** — Trzy osoby z polskim jako językiem ojczystym. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
@@ -596,11 +650,15 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1911** — Dotacja na przedłużenie szosy do Krzemieniewa. [31](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n6/mode/1up)
 
+**XI 1915** — Amerykańska gazeta pisze o telefonie w domu Marie Mackensen. [115](https://archive.org/details/per_birmingham-age-herald_1915-11)
+
 **7 V 1916** — Śmierć Marie Mackensen z domu Rink. [32](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_110_169745/page/n1/mode/1up)
 
 **16 VI 1925** — Spis: 178 osób w majątku, 275 w gminie w granicach z 1930 roku. [72](https://archive.org/details/zpsl-67) [34](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
 
 **1 V 1927** — Wykaz szkół podaje 57 uczniów w Łoży. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112)
+
+**18 VIII 1928** — Major Mackensen szuka konia wierzchowego. [119](https://archive.org/details/dlibra.bibliotekaelblaska.pl.07.37469764/page/n18/mode/1up)
 
 **30 IX 1928** — Włączenie majątku do gminy wiejskiej. [18](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
@@ -614,7 +672,11 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1942** — Elisabeth Mackensen pod numerem 126. [42](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
 
+**14 II 1945** — Uchodźczyni zastaje wieś opuszczoną. [120](https://archive.org/details/courage_202505)
+
 **II 1945** — Uwolnienie jeńców według historii sołectwa. [4](https://czarne.pl/solectwo-wyczechy-loza.html)
+
+**25 II 1945** — Radziecki korpus pancerny naciera w kierunku wsi. [121](http://militera.lib.ru/h/zavialov_kalyadin/04.html) [122](http://militera.lib.ru/memo/russian/rokossovsky/23.html)
 
 **28 IV 1947** — Nazwa Wyczechy w „Szczecińskim Dzienniku Wojewódzkim”. [75](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087)
 
@@ -678,6 +740,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 | Rok | Osoby | Kogo uwzględniono |
 |---|---|---|
+| 1821 | 47 | Słownik Mützella i Kruga, wpis o majątku. Nie wiadomo, czy z wsią. [109](https://archive.org/details/10000946bsb/page/n19/mode/1up) |
 | 1835 | 129 | Wydanie słownika Müllera. [13](https://sbc.org.pl/Content/657990/PDF/Ea62-1835-02-0001.pdf#page=154) |
 | 1858 | 161 | Dobra i wieś razem. [64](https://archive.org/details/WestPrussia-AddressBooks) |
 | 1868 | 170 | Wieś i majątek we wspólnym wierszu. [16](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) |
@@ -722,6 +785,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **Clauco z Wyczech** — Sędzia ziemski. Świadek w 1374 roku, rozjemca w 1390, wymieniony w opisie granicy.
 
+**Döring, Hermann** — Autor podręcznika i sztuk, urodzony tu w 1873 roku.
+
 **Drozd, Jerzy** — Jego brygada zbierała zboże w sierpniu 1977 roku.
 
 **Gierek, Edward** — Wizyta u żniwiarzy na ziemi człuchowskiej w 1977 roku.
@@ -735,6 +800,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **Mackensen, Elisabeth** — Abonentka centrali w Łoży w 1942 roku.
 
 **Mackensen, Gottfried** — Syn Viktora, mąż Elisabeth Bohnstedt.
+
+**Mackensen, Margarete** — W 1919 roku zaręczona z kapitanem von Mackensenem.
 
 **Mackensen, Ludwig** — Radca ekonomiczny, kupił dobra w 1887 roku, zmarł w maju 1890.
 
@@ -756,9 +823,13 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **Rieck** — Właściciel dóbr, pierwszy naczelnik okręgu Loosen i urzędnik stanu cywilnego. Zmarł przed listopadem 1884.
 
+**Rieck, Anna z domu von Zitzewitz** — O jej śmierci pisała gazeta w lutym 1880 roku.
+
 **Rieck, Hermann** — W księdze adresowej z 1885 roku przy Geglenfelde.
 
 **Rost, Andreas** — Jego spadkobiercy wnieśli o licytację gospodarstwa.
+
+**Schlaak** — Ogrodnik, w 1899 roku sprzedawał psa myśliwskiego.
 
 **Schmidt** — Drugi zastępca urzędnika stanu cywilnego po Riecku.
 
@@ -800,6 +871,8 @@ Dla akt cywilnych użyj hasła **Standesamt Loosen**. Karta nr 354 w serwisie We
 
 Po wojnie pierwszych rodzin szukaj w dokumentach oddziału PUR w Człuchowie oraz gminy Łoża. Warto zanotować obie polskie nazwy wsi, Adamów i Wyczechy, oraz dawną nazwę gospodarstwa. Opis zespołu gminy obejmuje lata 1946–1954. [43](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299) [44](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970) [4](https://czarne.pl/solectwo-wyczechy-loza.html)
 
+W Archiwum Federalnym w Niemczech, w zespole Ost-Dok 3, są dla Geglenfelde dwie listy mieszkańców i jeden plan miejscowości. Dostępny w sieci wykaz informuje tylko, że istnieją. Nazwisk nie przytacza. [123](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49)
+
 ### Tropy do sprawdzenia
 
 Tych rzeczy nie udało się ustalić albo znamy je tylko z drugiej ręki. Każda wymaga wizyty w archiwum lub bibliotece.
@@ -833,6 +906,10 @@ Tych rzeczy nie udało się ustalić albo znamy je tylko z drugiej ręki. Każda
 14. Spis z 2021 roku. W serwisach statystycznych krąży liczba 691 mieszkańców; nie udało się jej potwierdzić w Banku Danych Lokalnych. [83](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
 
 15. Ewidencja parku w Łoży z 1979 roku twierdzi bez wskazania źródeł, że do 1648 roku Łoża była połączona z Wyczechami, a w 1700 roku obie wsie miał Joachim Gottfried von Puttkammer. [89](https://adamzorib.github.io/loza/)
+
+16. Książka K. Thoringa z 1916 roku o Marie Mackensen, 96 stron, Berlin, wydawnictwo Karl Curtius. Może opisywać dom i ludzi z majątku. [116](https://archive.org/details/familiengeschichtliche-blatter-jg-15/page/n93/mode/1up)
+
+17. Luty 1945 roku. Brakuje dnia wyjazdu mieszkańców i dnia zajęcia wsi. Pomóc mogą listy z zespołu Ost-Dok 3. [120](https://archive.org/details/courage_202505) [123](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49)
 
 ## Mapa okolicy
 
@@ -894,13 +971,13 @@ Das Vasallenverzeichnis von 1774–1776 führt Franz von Manteuffel als Besitzer
 
 Das Gemeindelexikon von 1930 führt für Geglenfelde in den damaligen Gemeindegrenzen 275 Einwohner auf, davon 258 evangelisch und 17 katholisch. Die Zählung vom 16. Juni 1925 ergab 53 Haushaltungen in 27 bewohnten Wohnhäusern. Das Schulverzeichnis von 1927 nennt in Loosen eine Schule mit 57 Kindern. Am 16. Dezember 1937 berichtete die „Ostdeutsche Bau-Zeitung“ vom Richtfest des Schulneubaus in Geglenfelde. Das Datum der Eröffnung ist noch unbekannt. [34](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [72](https://archive.org/details/zpsl-67) [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112) [91](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/16659647) [93](https://bibliotekacyfrowa.pl/Content/13884/PDF/document.pdf#page=12)
 
-Seit Oktober 1939 mussten Kriegsgefangene aus dem Stalag II B Hammerstein auf dem Gut arbeiten. Nach Kriegsende soll das Dorf zunächst Adamów geheißen haben; in amtlichen Drucken ist dieser Name nicht belegt. Der Name Wyczechy wurde am 28. April 1947 im Stettiner Woiwodschaftsamtsblatt und 1948 im Monitor Polski veröffentlicht. Später prägten der staatliche Landwirtschaftsbetrieb und die 1965 gegründete Sortenprüfstation das Dorf. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [75](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [45](https://monitorpolski.gov.pl/M1948014005501.pdf#page=4) [48](https://karzniczka.coboru.gov.pl/rys_hist)
+Seit Oktober 1939 mussten Kriegsgefangene aus dem Stalag II B Hammerstein auf dem Gut arbeiten. Am 14. Februar 1945 fand eine Flüchtlingsfrau das Dorf „vollkommen verlassen und tot“. Am 25. Februar griff das sowjetische 3. Panzerkorps in Richtung Geglenfelde an. Das Bundesarchiv verwahrt in Ost-Dok 3 zwei Seelenlisten und einen Ortsplan. [120](https://archive.org/details/courage_202505) [121](http://militera.lib.ru/h/zavialov_kalyadin/04.html) [123](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49) Nach Kriegsende soll das Dorf zunächst Adamów geheißen haben; in amtlichen Drucken ist dieser Name nicht belegt. Der Name Wyczechy wurde am 28. April 1947 im Stettiner Woiwodschaftsamtsblatt und 1948 im Monitor Polski veröffentlicht. Später prägten der staatliche Landwirtschaftsbetrieb und die 1965 gegründete Sortenprüfstation das Dorf. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [75](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [45](https://monitorpolski.gov.pl/M1948014005501.pdf#page=4) [48](https://karzniczka.coboru.gov.pl/rys_hist)
 
 1974 leitete Tadeusz Sroczyński den landwirtschaftlichen Betriebskomplex Wyczechy mit rund 8.000 Hektar in mehreren Orten. 1995 bot die staatliche Agentur die Liegenschaft Wyczechy mit 663,01 Hektar einschließlich Gutshaus und Park zur Pacht an. Die beiden Flächenangaben beziehen sich auf unterschiedliche Einheiten. [96](https://bibliotekacyfrowa.eu/Content/74756/PDF/80266.pdf#page=6) [103](https://bibliotekacyfrowa.eu/Content/29346/29469-0001.pdf#page=4)
 
 ## Źródła i opracowania
 
-Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy opisy katalogowe. Pięć starszych pozycji pozostaje do ponownego sprawdzenia. Dotyczy to również opisu kontroli z lat 1968–1969. W tym wydaniu doszły pozycje 91–108 oraz nowe odczyty źródeł 34, 61, 74 i 82. W starszych numerach zachowujemy oznaczenia z poprzedniego wydania.
+Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy opisy katalogowe. Pięć starszych pozycji pozostaje do ponownego sprawdzenia. Dotyczy to również opisu kontroli z lat 1968–1969. W tym wydaniu doszły pozycje 91–108 oraz nowe odczyty źródeł 34, 61, 74 i 82. 22 grudnia 2026 roku dopisano pozycje 109–123. W starszych numerach zachowujemy oznaczenia z poprzedniego wydania.
 
 1. [Urząd Miasta i Gminy Czarne, Galeria sołectwa Wyczechy–Łoża](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) · PL  
    Rozwinięty opis wsi na stronie urzędu. To przedruk wpisu grupy „Człuchowska Grupa Eksploracyjna II”, opartego na zestawieniu AGoFF, a nie opracowanie urzędu. Nadanie z 1360 r., zmiany własności, młyn, park, lokalne hipotezy o pochodzeniu nazwy. — Sprawdzono w tekście strony · XII 2026
@@ -1225,6 +1302,51 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 108. [Burmistrz Gminy Czarne, zarządzenie nr 0050.141.2026 z 4 XII 2026](https://bip.czarne.pl/pobierz/14108#page=6) · PL  
    Załącznik nr 3, obraz 6 pliku. Fundusz sołecki, część I, Wyczechy–Łoża. Plan wydatków po zmianach. — Sprawdzono na obrazie strony · XII 2026
+
+109. [A. A. Mützell, L. Krug, Neues topographisch-statistisch-geographisches Wörterbuch des preussischen Staats, t. 2, Halle 1821](https://archive.org/details/10000946bsb/page/n19/mode/1up) · DE  
+   Poz. 482, Geglenfelde. T. 3, poz. 2986, Loosen: https://archive.org/details/10000947bsb/page/n133/mode/1up. Rok wydania tomu 2 widać na skanie tylko w przebiciu. — Odczyt ze skanu · XII 2026
+
+110. [„Posener Zeitung”, nr 94, 7 II 1880 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0093_NDIGCZAS040439_106849872/page/n7/mode/1up) · DE  
+   Wiadomości rodzinne. Zgon Anny Rieck z domu von Zitzewitz. — Odczyt ze skanu · XII 2026
+
+111. [Kürschners Deutscher Literatur-Kalender, rocznik 30, red. H. Klenz](https://archive.org/details/kurschnersdeutsc2230unse_3/page/n197/mode/1up) · DE  
+   Hasło Döring, Hermann. Data i miejsce urodzenia, adres, wykaz prac. Rok wydania, najpewniej 1908, obliczono z numeru rocznika. — Odczyt ze skanu · XII 2026
+
+112. [„Danziger Neueste Nachrichten”, nr 161, lipiec 1897 r.](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr161/page/n8/mode/1up) · DE  
+   Korespondencja z Człuchowa z 11 lipca. Ostre strzelanie 19 lipca. — Odczyt ze skanu · XII 2026
+
+113. [„Danziger Neueste Nachrichten”, nr 188, sierpień 1898 r.](https://archive.org/details/pbc.gda.pl.X_533_2_1898_nr188/page/n9/mode/1up) · DE  
+   Korespondencja z 11 sierpnia. Ostre strzelanie 15 sierpnia. — Odczyt ze skanu · XII 2026
+
+114. [„Der Gesellige”, nr 213, 10 IX 1899 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_213_259458/page/n13/mode/1up) · DE  
+   Ogłoszenie ogrodnika Schlaaka o sprzedaży psa myśliwskiego. — Odczyt ze skanu · XII 2026
+
+115. [„The Birmingham Age-Herald”, Birmingham, Alabama, 26 XI 1915 r., s. 4](https://archive.org/details/per_birmingham-age-herald_1915-11) · EN  
+   Plik per_birmingham-age-herald_1915-11-26, obraz 3. Notatka o matce feldmarszałka. Po angielsku. — Odczyt ze skanu · XII 2026
+
+116. [„Familiengeschichtliche Blätter”, rocznik 15, 1917 r., recenzja książki K. Thoringa](https://archive.org/details/familiengeschichtliche-blatter-jg-15/page/n93/mode/1up) · DE  
+   K. Thoring, Die Mutter des Feldmarschalls von Mackensen, Berlin 1916, 96 stron. Samej książki nie widzieliśmy. Początek recenzji odczytano ze skanu, dalszy ciąg tylko z tekstu cyfrowego. — Odczyt ze skanu · XII 2026
+
+117. [„Militär-Wochenblatt”, rocznik 104, nr 21, sierpień 1919 r.](https://archive.org/details/milwb-1041/page/n357/mode/1up) · DE  
+   Wiadomości rodzinne. Zaręczyny kapitana v. Mackensena z Margarete Mackensen. — Odczyt ze skanu · XII 2026
+
+118. [„Mitteilungen der Deutschen Dendrologischen Gesellschaft”, nr 31–33, początek lat dwudziestych](https://archive.org/details/mitteilungenderd3133deut/page/n798/mode/1up) · DE  
+   Lista członków. Mackensen, właściciel dóbr, Geglenfelde. Rocznika listy nie ustalono. — Odczyt ze skanu · XII 2026
+
+119. [„Militär-Wochenblatt”, 18 VIII 1928 r.](https://archive.org/details/dlibra.bibliotekaelblaska.pl.07.37469764/page/n18/mode/1up) · DE  
+   Ogłoszenie majora Mackensena. Kupno konia wierzchowego. — Odczyt ze skanu · XII 2026
+
+120. [„Courage. Aktuelle Frauenzeitung”, zeszyt specjalny 3, Alltag im 2. Weltkrieg, Berlin, ok. 1980 r., s. 38](https://archive.org/details/courage_202505) · DE  
+   Plik courage_sh03, obraz 37. Dziennik uchodźczyni podpisanej Anita M., wpisy z 14–16 II 1945 r. Roku wydania nie podano na okładce. — Odczyt ze skanu · XII 2026
+
+121. [A. S. Zawjałow, T. J. Kaladin, Wostoczno-pomieranskaja nastupatielnaja opieracyja, Moskwa 1960](http://militera.lib.ru/h/zavialov_kalyadin/04.html) · RU  
+   S. 112, 119–120. Radziecki opis operacji, po rosyjsku. — Odczyt tekstu cyfrowego · XII 2026
+
+122. [K. Rokossowski, Sołdatskij dołg](http://militera.lib.ru/memo/russian/rokossovsky/23.html) · RU  
+   S. 318–319. Wspomnienia dowódcy 2 Frontu Białoruskiego. Tekst rosyjski porównano ze skanem wydania angielskiego, A Soldier’s Duty, s. 298. — Odczyt tekstu cyfrowego · XII 2026
+
+123. [Kreplin, Ost-Dok 3. Gemeindeseelenlisten und Ortspläne, powiat Schlochau](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49) · DE  
+   Poz. 27, Geglenfelde. Dwie listy mieszkańców i jeden plan miejscowości. Wykaz informuje tylko o istnieniu dokumentów w Bundesarchiv. — Sprawdzono na obrazie strony · XII 2026
 
 ## O opracowaniu
 
