@@ -129,6 +129,8 @@ W obu seriach widnieją Andreas, Gottlieb i Michel Bakso. Trzy razy to samo nazw
 
 Powracają również Peter Patzwal, Frantz Ross, Christian Schenrog i Daniel Schultz. Gdy imiona w obu wykazach są zgodne, łatwo przejść od jednej karty do drugiej. Trudniej z osobą zapisaną w jednej serii jako Frantz Fomsin, w drugiej jako Frantz Domsin. Czy pomylił się pisarz, odczytujący rękopis, czy też mamy przed sobą dwóch ludzi? W indeksie na dole strony zachowaliśmy oba warianty. [10](https://www.odessa3.org/collections/land/wprussia/)
 
+Indeks wymienia tylko głowy rodzin. Wszystkich mieszkańców policzył z odpisów tego samego katastru Georg Dabinnus. W Wyczechach było ich 98, na 13 włókach. Właściciel, Franz von Manteuffel, mieszkał w sąsiedniej Łoży. [174](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138)
+
 > **Jak wrócić do tej samej wsi na mikrofilmie?**  
 > Dla obu serii wskazówką jest numer 18113044 i pozycja 8. Na filmie 6039 należy zajrzeć na stronę 118, a na filmie 6041 na stronę 33. Łącznie znaleźliśmy 27 zapisów. Wiele z nich się powtarza. [10](https://www.odessa3.org/collections/land/wprussia/)
 
@@ -920,6 +922,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 | Rok | Osoby | Kogo uwzględniono |
 |---|---|---|
+| 1772 | 98 | Cała wieś z folwarkiem. Policzone z odpisów katastru. [174](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138) |
 | 1821 | 47 | Słownik Mützella i Kruga, wpis o majątku. Nie wiadomo, czy z wsią. [109](https://archive.org/details/10000946bsb/page/n19/mode/1up) |
 | 1835 | 129 | Wydanie słownika Müllera. [13](https://sbc.org.pl/Content/657990/PDF/Ea62-1835-02-0001.pdf#page=154) |
 | 1858 | 161 | Dobra i wieś razem. [64](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n345/mode/1up) |
@@ -1691,6 +1694,9 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 173. [Coburger Zeitung, 6 XII 1917](https://www.digitale-sammlungen.de/de/view/bsb00001155?page=1242) · DE  
    Szkic o rodzicach feldmarszałka: dobra o 2000 mórg, śmierć ojca 11 V 1890 r. — Odczyt ze skanu · XII 2026
+
+174. [Georg Dabinnus, Die ländliche Bevölkerung Pommerellens im Jahre 1772, 1953](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138) · DE  
+   S. 128, poz. 464: „Geglenfelde”, właściciel „F. v. Manteuffel”, 13 włók, 98 mieszkańców. S. 25: rodzina właściciela. Praca na podstawie odpisów katastru z lat 1772–1773, bo oryginałów autor nie miał. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
