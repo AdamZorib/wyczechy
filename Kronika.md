@@ -511,6 +511,14 @@ Wyczechy były ważnym miejscem dla sąsiadów już wcześniej. W sierpniu 1952 
 
 Punkt 3 wskazuje Wyczechy jako siedzibę rady i wylicza pięć dotychczasowych gromad gminy Łoża. [76](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
+W 1961 roku rada gromadzka w Wyczechach liczyła piętnaście osób. Tyle samo miało Sierpowo i kilka innych gromad. Mniejszej rady w powiecie nie było. [131](https://archive.org/details/jbc.bj.uj.edu.pl.0002_NDIGCZAS038477_106116149/page/n2/mode/1up)
+
+W kwietniu 1967 roku władze wojewódzkie wybrały wsie, w których miały powstawać usługi dla całej okolicy. Pod Czarnem wskazano dwie, Wyczechy i Domisław. W takiej wsi przewidywano między innymi ośmioklasową szkołę, przedszkole, bibliotekę, ośrodek zdrowia, pocztę i wodociąg. Co z tego planu wykonano w Wyczechach, uchwała nie mówi. [132](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up)
+
+Śluby i narodziny zgłaszano w mieście. Według ogłoszenia z maja 1968 roku urząd stanu cywilnego w Czarnem obejmował także gromady Wyczechy i Sierpowo. [133](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038477_106116500/page/n1/mode/1up)
+
+W spisie dróg lokalnych z końca 1966 roku z Wyczech wychodziły trzy: do Domisławia i Krzemieniewa, do Gockowa oraz przez Łożę do Biskupnicy. W 1971 roku dwie pierwsze miały już wspólny numer 430. [134](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up) [135](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n5/mode/1up)
+
 Uchwałami z 29 września 1971 roku zniesiono gromady Sierpowo i Wyczechy i utworzono z nich gromadę Czarne, a Gockowo, Gockówko i Zalesie przeniesiono do gromady Rzeczenica. Zmiany weszły w życie 31 grudnia 1971 roku. Rok później, uchwałą z 9 grudnia 1972 roku, powstała gmina Czarne z dziewięciu sołectw. Wyczechy są wśród nich, Łoży osobno nie ma. Statut z 21 listopada 2007 roku mówi wprost, że sołectwo obejmuje Wyczechy i Łożę. [78](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [79](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430) [47](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=6) [85](https://bip.czarne.pl/pobierz/8238)
 
 ![Dziewięć sołectw gminy Czarne](assets/gmina72.webp)
@@ -737,6 +745,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **31 XII 1959** — Biernatka przechodzi do gromady Wyczechy. [77](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977)
 
 **1965** — Powstanie stacji oceny odmian. [48](https://karzniczka.coboru.gov.pl/rys_hist)
+
+**19 IV 1967** — Wyczechy wśród wsi wybranych do rozbudowy usług. [132](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up)
 
 **20 VII 1967** — Relacja z koszenia rzepaku w PGR Wyczechy. [95](https://bibliotekacyfrowa.eu/Content/66687/PDF/72699-0011.pdf#page=3)
 
@@ -1422,6 +1432,21 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 130. [Karl Kasiske, Ordenskomturei Schlochau](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up) · DE  
    Elbing 1937. S. 45–46, najazdy i pustki z 1437 roku. Dobra rycerskie tylko ogólnie, bez nazw wsi. — Odczyt ze skanu · XII 2026
+
+131. [Dziennik Urzędowy WRN w Koszalinie, nr 1 z 10 II 1961 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0002_NDIGCZAS038477_106116149/page/n2/mode/1up) · PL  
+   Poz. 5, uchwała PRN w Człuchowie nr 3/1/61 z 30 I 1961 r. o liczbie członków gromadzkich rad narodowych. — Odczyt ze skanu · XII 2026
+
+132. [Dziennik Urzędowy WRN w Koszalinie, nr 6 z 1 VII 1967 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up) · PL  
+   Poz. 27, uchwała Prezydium WRN nr 65/965/67 z 19 IV 1967 r. o sieci osadniczej. Załącznik 1 z wykazem miejscowości na s. 2, załącznik 2 z wykazem urządzeń na s. 4–5. — Odczyt ze skanu · XII 2026
+
+133. [Dziennik Urzędowy WRN w Koszalinie, nr 5 z 31 V 1968 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038477_106116500/page/n1/mode/1up) · PL  
+   Poz. 29, rejonowe urzędy stanu cywilnego w powiecie człuchowskim. Urząd w Czarnem dla miasta oraz gromad Sierpowo i Wyczechy. — Odczyt ze skanu · XII 2026
+
+134. [Dziennik Urzędowy WRN w Koszalinie, nr 2 z 15 II 1968 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n7/mode/1up) · PL  
+   Poz. 11, wykaz dróg lokalnych i zakładowych według stanu z 31 XII 1966 r. Drogi lokalne powiatu człuchowskiego, s. 7–8. — Odczyt ze skanu · XII 2026
+
+135. [Dziennik Urzędowy WRN w Koszalinie, nr 10 z 15 IX 1972 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n5/mode/1up) · PL  
+   Poz. 57, wykaz dróg lokalnych i zakładowych według stanu z 31 XII 1971 r. Drogi lokalne powiatu człuchowskiego, s. 6–7. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
