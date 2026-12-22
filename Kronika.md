@@ -951,6 +951,8 @@ Tych rzeczy nie udało się ustalić albo znamy je tylko z drugiej ręki. Każda
 
 17. Luty 1945 roku. Brakuje dnia wyjazdu mieszkańców i dnia zajęcia wsi. Pomóc mogą listy z zespołu Ost-Dok 3. [120](https://archive.org/details/courage_202505) [123](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49)
 
+18. Francuska dywizja Waffen-SS „Charlemagne”. Jej 57. pułk miał pod koniec lutego 1945 roku przechodzić przez Geglenfelde. Nazwę wsi wymieniają książki Tony’ego Le Tissiera „SS-Charlemagne” i Roberta Forbesa „For Europe”, obie z 2010 roku. Znamy z nich tylko krótkie fragmenty z wyszukiwarki, bez dnia i bez podstawy źródłowej. Dlatego nie opisujemy tego w kronice. Trzeba sprawdzić całe rozdziały, a także książkę Łukasza Gładysiaka „Fated to Defeat”.
+
 ## Mapa okolicy
 
 ### Wyczechy (Geglenfelde)
