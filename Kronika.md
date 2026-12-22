@@ -916,10 +916,10 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 | 1925 | 275 | Gmina w granicach z 1 XII 1930, czyli wieś i majątek. Sam majątek 178 osób. [34](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [72](https://archive.org/details/zpsl-67) |
 | 1933 | 211 | Gmina po połączeniu z majątkiem. [35](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [18](https://www.territorial.de/pommern/schlocha/loosen.htm) |
 | 1939 | 179 | Przedwojenna gmina. [35](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 1998 | 856 | Dane GUS dla miejscowości. [159](https://bdl.stat.gov.pl/bdl/dane/podgrup/temat) |
-| 2002 | 857 | Narodowy spis powszechny. [159](https://bdl.stat.gov.pl/bdl/dane/podgrup/temat) |
+| 1988 | 856 | Narodowy spis powszechny. [159](https://bdl.stat.gov.pl/bdl/start) |
+| 2002 | 857 | Narodowy spis powszechny. [159](https://bdl.stat.gov.pl/bdl/start) |
 | 2011 | 791 | Spis powszechny, mieszkańcy. [83](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx) |
-| 2021 | 691 | Narodowy spis powszechny. [159](https://bdl.stat.gov.pl/bdl/dane/podgrup/temat) |
+| 2021 | 691 | Narodowy spis powszechny. [159](https://bdl.stat.gov.pl/bdl/start) |
 | 2021 | 693 | Zameldowani na koniec roku. [56](https://bip.czarne.pl/pobierz/13271#page=11) |
 | 2025 | 647 | Zameldowani 31 grudnia. [82](https://bip.czarne.pl/pobierz/13669) |
 
@@ -1631,8 +1631,8 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 158. [Spis telefonów szczecińskiego i koszalińskiego okręgu poczty i telekomunikacji na rok 1954](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up) · PL  
    Warszawa 1954. S. 52, sieć Czarne k. Szczecinka: PGR, zespół Wyczechy, centrala, nr 13; niżej Idaszewo 9, Sokole 2 nr 17, Sokole 1 nr 19. S. 57, sieć Domisław: PGR, zespół Wyczechy, nr 2. — Sprawdzono na obrazie strony · XII 2026
 
-159. [GUS, Bank Danych Lokalnych, ludność miejscowości Wyczechy w 1998 i 2002 roku](https://bdl.stat.gov.pl/bdl/dane/podgrup/temat) · PL  
-   Miejscowość o identyfikatorze 0742687, tematy P2883 i P2867. 1998: 856 osób, 2002: 857 osób. W 2021 roku 691 osób (temat P4182). — Odczyt danych · XII 2026
+159. [GUS, Bank Danych Lokalnych, ludność miejscowości Wyczechy w spisach z 1988 i 2002 roku](https://bdl.stat.gov.pl/bdl/start) · PL  
+   Identyfikator 0742687. Spis z 1988 r.: 856 osób (temat P2883), spis z 2002 r.: 857 osób (temat P2867). Bank podaje pierwszą liczbę pod rokiem 1998, bo spis z 1988 r. przeliczono na podział terytorialny z 1 I 1998 r. W spisie z 2021 r. 691 osób (temat P4182, identyfikator 1005198). — Odczyt danych · XII 2026
 
 160. [Lech Łbik, Średniowieczne parafie w Ostrowitem i Silnie koło Chojnic](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_13_242955/page/n68/mode/1up) · PL  
    Baszta 13, Chojnice 2016, s. 67 i przypis 7. Wykaz osiemnastu kościołów wzniesionych przez luteranów w powiecie człuchowskim w drugiej połowie XVI wieku. — Sprawdzono na obrazie strony · XII 2026
