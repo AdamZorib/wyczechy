@@ -150,6 +150,8 @@ Skróty „H.” i „E.” oznaczają domy i mieszkańców. Wydawca posługiwa�
 
 W słowniku Mützella i Kruga z 1821 roku wpis był jeszcze krótszy. Geglenfelde to *Hauptgut*, główny majątek, w rękach szlacheckich. Doliczono się 47 osób. Poczta była w Czarnem. Słownik nie wyjaśnia, czy liczba obejmuje chłopów ze wsi, dlatego trudno ją porównać ze 129 mieszkańcami z 1835 roku. Następny tom podaje przy Łoży, że podlegała ona majątkowi Geglenfelde. [109](https://archive.org/details/10000946bsb/page/n19/mode/1up) [13](https://sbc.org.pl/Content/657990/PDF/Ea62-1835-02-0001.pdf#page=154)
 
+Dokładnie te same liczby, 14 domów i 129 mieszkańców, powtórzył w 1845 roku Eugen Huhn w leksykonie Niemiec. Najpewniej przepisano je ze starszego wykazu, więc nie są nowym rachunkiem. Huhn dodaje, że Geglenfelde należy do parafii w Raciniewie. [126](https://archive.org/details/11121973bsb/page/n528/mode/1up) [13](https://sbc.org.pl/Content/657990/PDF/Ea62-1835-02-0001.pdf#page=154)
+
 ### List za tysiąc talarów
 
 W grudniu 1847 roku w Rathsthal doszło do pożaru. Według zgłoszenia von Toporskiego ogień strawił list zastawny nr 10 wystawiony na dobrach Łoża i Wyczechy. Był wart tysiąc talarów. Razem z nim miały spłonąć kupony odsetkowe sięgające Bożego Narodzenia 1850 roku. [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS018713_67332498/page/n3/mode/1up)
@@ -171,11 +173,11 @@ W latach 1873–1877 dokumentowano również znoszenie świadczeń w naturze, kt
 
 ### Dziewiętnaście domów i gospodarstwo numer pięć
 
-W podręczniku adresowym z 1858 roku Geglenfelde to dobra szlacheckie i wieś ze 161 mieszkańcami. Właścicielem jest „Rittergutsbes. Rieck zu Lessen”. Tak w druku; najpewniej chodzi o Loosen, czyli Łożę, gdzie ten sam podręcznik wymienia Riecka jako właściciela. Ewangelików przypisano do Raciniewa, katolików i pocztę do Czarnego. [64](https://archive.org/details/WestPrussia-AddressBooks) [89](https://adamzorib.github.io/loza/)
+W podręczniku adresowym z 1858 roku Geglenfelde to dobra szlacheckie i wieś ze 161 mieszkańcami. Właścicielem jest „Rittergutsbes. Rieck zu Lessen”. Tak w druku; najpewniej chodzi o Loosen, czyli Łożę, gdzie ten sam podręcznik wymienia Riecka jako właściciela. Ewangelików przypisano do Raciniewa, katolików i pocztę do Czarnego. [64](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n345/mode/1up) [89](https://adamzorib.github.io/loza/)
 
 ![Rieck w podręczniku z 1858 roku](assets/hb58.webp)
 
-Dwa pierwsze wiersze: dobra szlacheckie i wieś, 161 mieszkańców, właściciel. Trójkąt oznacza parafię ewangelicką, krzyż katolicką. [64](https://archive.org/details/WestPrussia-AddressBooks)
+Dwa pierwsze wiersze: dobra szlacheckie i wieś, 161 mieszkańców, właściciel. Trójkąt oznacza parafię ewangelicką, krzyż katolicką. [64](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n345/mode/1up)
 
 Dziesięć lat później, w podręczniku statystycznym wydanym w 1868 roku, E. Jacobson połączył wieś i dobra rycerskie w wierszu nr 89. Spośród 47 budynków 19 służyło za mieszkania. Żyło w nich 170 osób, w tym 168 ewangelików i dwóch katolików. Związek szkolny mieścił się w Łoży. W rubryce powierzchni widzimy osobne zapisy dla wsi i majątku. Do majątku należało przeszło trzy razy więcej ziemi. [16](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
 
@@ -271,17 +273,17 @@ Elektrownia Lottin nad Gwdą pracowała od 1 stycznia 1904 roku. Należała do s
 
 ### Wdowa Marie i zarządca Buchholz
 
-Kto był właścicielem pałacu? Część opracowań przypisuje Wyczechy Augustowi von Mackensenowi. Tymczasem w księdze adresowej z 1903 roku w kolumnie właściciela widnieje **Witwe Marie Mackensen**. W sąsiedniej kolumnie podano zarządcę, Buchholza. Marie występuje także w ogólnoniemieckiej księdze adresowej z 1906 roku: „Geglenfelde b. Hammerstein. Marie Mackensen.” W październiku 1911 roku toruńska gazeta odnotowała ukończenie przez nią 85 lat i dodała, że gospodaruje w Geglenfelde „z fachową pomocą”. August był jej synem. [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/) [28](https://archive.org/details/WestPrussia-AddressBooks) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [67](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen) [70](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_244_166400)
+Kto był właścicielem pałacu? Część opracowań przypisuje Wyczechy Augustowi von Mackensenowi. Tymczasem w księdze adresowej z 1903 roku w kolumnie właściciela widnieje **Witwe Marie Mackensen**. W sąsiedniej kolumnie podano zarządcę, Buchholza. Marie występuje także w ogólnoniemieckiej księdze adresowej z 1906 roku: „Geglenfelde b. Hammerstein. Marie Mackensen.” W październiku 1911 roku toruńska gazeta odnotowała ukończenie przez nią 85 lat i dodała, że gospodaruje w Geglenfelde „z fachową pomocą”. August był jej synem. [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/) [28](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [67](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen) [70](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_244_166400)
 
 ![Nazwisko właścicielki i stan inwentarza](assets/marie03.webp)
 
-W lewej części oryginalnej rozkładówki znalazły się hektary i zwierzęta. Prawa podaje nazwiska, odległość do Czarnego i urzędy. [28](https://archive.org/details/WestPrussia-AddressBooks)
+W lewej części oryginalnej rozkładówki znalazły się hektary i zwierzęta. Prawa podaje nazwiska, odległość do Czarnego i urzędy. [28](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up)
 
-Z 490 hektarów aż 458 przypadało na grunty orne i ogrody, 9 na łąki, 11 na las. Czysty dochód gruntowy wyceniono na 3449 marek. W stajniach i oborach wykazano 34 konie oraz 62 sztuki bydła, w tym 38 krów. Do tego dochodziło 106 świń. Największą liczbę wydrukowano w rubryce *Schafe*. W majątku trzymano **845 owiec**. [28](https://archive.org/details/WestPrussia-AddressBooks)
+Z 490 hektarów aż 458 przypadało na grunty orne i ogrody, 9 na łąki, 11 na las. Czysty dochód gruntowy wyceniono na 3449 marek. W stajniach i oborach wykazano 34 konie oraz 62 sztuki bydła, w tym 38 krów. Do tego dochodziło 106 świń. Największą liczbę wydrukowano w rubryce *Schafe*. W majątku trzymano **845 owiec**. [28](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up)
 
 We wrześniu 1899 roku ogrodnik Schlaak z Geglenfelde ogłosił, że sprzeda starszego brązowego wyżła krótkowłosego za 30 marek. Najpewniej pracował przy pałacu, choć w ogłoszeniu tego nie napisał. [114](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_213_259458/page/n13/mode/1up)
 
-Późniejsze dzieje rodziny prowadzą do młodszego brata Augusta, Viktora, i jego syna Gottfrieda. Tak przedstawia je szkic z Brzeźna Szlacheckiego. Atlas cmentarzy ewangelickich przytacza kolejne księgi adresowe: w 1909 i 1912 roku wdowa Marie, w 1922 roku Gottfried Mackensen, major w stanie spoczynku. Tych roczników sami nie widzieliśmy. Do odtworzenia wszystkich zmian między zakupem a 1945 rokiem potrzeba jeszcze księgi gruntowej. [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [28](https://archive.org/details/WestPrussia-AddressBooks)
+Późniejsze dzieje rodziny prowadzą do młodszego brata Augusta, Viktora, i jego syna Gottfrieda. Tak przedstawia je szkic z Brzeźna Szlacheckiego. Atlas cmentarzy ewangelickich przytacza kolejne księgi adresowe: w 1909 i 1912 roku wdowa Marie, w 1922 roku Gottfried Mackensen, major w stanie spoczynku. Tych roczników sami nie widzieliśmy. Do odtworzenia wszystkich zmian między zakupem a 1945 rokiem potrzeba jeszcze księgi gruntowej. [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [28](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up)
 
 ### Kto mówił po polsku
 
@@ -646,7 +648,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1847–1848** — Pożar i wezwanie dotyczące listu zastawnego. [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS018713_67332498/page/n3/mode/1up)
 
-**1858** — 161 mieszkańców, właścicielem Rieck. [64](https://archive.org/details/WestPrussia-AddressBooks)
+**1858** — 161 mieszkańców, właścicielem Rieck. [64](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n345/mode/1up)
 
 **1862** — Akta dotyczące opału dla mieszkańców wsi. [15](https://www.szukajwarchiwach.gov.pl/de/seria?_Seria_cur=1&_Seria_delta=200&_Seria_id_serii=486374&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
@@ -674,7 +676,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **19 VII 1897** — Zapowiedź ostrego strzelania artylerii w pobliżu wsi. [112](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr161/page/n8/mode/1up)
 
-**1903** — Księga majątków wymienia Marie Mackensen i zarządcę Buchholza. [28](https://archive.org/details/WestPrussia-AddressBooks)
+**1903** — Księga majątków wymienia Marie Mackensen i zarządcę Buchholza. [28](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up)
 
 **1905** — Trzy osoby z polskim jako językiem ojczystym. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
 
@@ -778,7 +780,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 |---|---|---|
 | 1821 | 47 | Słownik Mützella i Kruga, wpis o majątku. Nie wiadomo, czy z wsią. [109](https://archive.org/details/10000946bsb/page/n19/mode/1up) |
 | 1835 | 129 | Wydanie słownika Müllera. [13](https://sbc.org.pl/Content/657990/PDF/Ea62-1835-02-0001.pdf#page=154) |
-| 1858 | 161 | Dobra i wieś razem. [64](https://archive.org/details/WestPrussia-AddressBooks) |
+| 1858 | 161 | Dobra i wieś razem. [64](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n345/mode/1up) |
 | 1868 | 170 | Wieś i majątek we wspólnym wierszu. [16](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) |
 | 1885 | 234 | Wieś 82, majątek 152. [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
 | 1905 | 274 | Wieś 110, majątek 164. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
@@ -803,7 +805,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 | 1570 | Geilenfelda w rejestrze. [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253) |
 | XVII w. | Gegenfeldt według tekstu na stronie gminy. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) |
 | XIX–XX w. | Gilgenfeld w Słowniku geograficznym i w herbarzu, obok urzędowego Geglenfelde. [63](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/763) [6](https://bc.radom.pl/Content/44457/53-2764.pdf#page=137) |
-| XVIII w. – 1945 | Geglenfelde, Kreis Schlochau. [12](https://archive.org/details/10000859bsb/page/n207/mode/1up) [28](https://archive.org/details/WestPrussia-AddressBooks) [42](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up) |
+| XVIII w. – 1945 | Geglenfelde, Kreis Schlochau. [12](https://archive.org/details/10000859bsb/page/n207/mode/1up) [28](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up) [42](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up) |
 | Po 1945 | Przejściowo Adamów według opracowania gminnego. W drukach urzędowych nazwy nie znaleziono. [4](https://czarne.pl/solectwo-wyczechy-loza.html) |
 | Od 1947 | Wyczechy w dzienniku wojewódzkim z 28 IV 1947 i w „Monitorze Polskim” z 12 II 1948. Opracowanie gminne podaje rok 1946. [75](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [45](https://monitorpolski.gov.pl/M1948014005501.pdf#page=4) [4](https://czarne.pl/solectwo-wyczechy-loza.html) |
 
@@ -899,7 +901,7 @@ Liczba obok nazwiska oznacza, ile razy indeks wymienia je pod Geglenfelde. Zacho
 
 ### Gdzie szukać metryk?
 
-W przypadku ewangelików zacznij od **Elsenau**, dzisiejszego Olszanowa; tam przypisuje Geglenfelde zestawienie AGoFF. Sprawdź również Ruthenberg, czyli Raciniewo. Z Raciniewem wiążą wieś podręcznik z 1858 roku, spis z 1910 roku i almanach parafialny z 1913 roku, przytoczony w atlasie cmentarzy. Kościół w Raciniewie należał do parafii w Olszanowie, więc oba tropy prowadzą do tych samych ksiąg. Według opisu parafii księgi od 1691 roku były w 1908 roku na miejscu, a duplikaty z lat 1822–1874 w sądzie w Człuchowie. Gdzie są dziś, nie ustalono. [58](https://agoff.de/?p=94682) [64](https://archive.org/details/WestPrussia-AddressBooks) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [60](https://poewangelicku.pl/przewodnik/de/kirchspiele/olszanowo-elsenau.html) [90](https://adamzorib.github.io/raciniewo/)
+W przypadku ewangelików zacznij od **Elsenau**, dzisiejszego Olszanowa; tam przypisuje Geglenfelde zestawienie AGoFF. Sprawdź również Ruthenberg, czyli Raciniewo. Z Raciniewem wiążą wieś podręcznik z 1858 roku, spis z 1910 roku i almanach parafialny z 1913 roku, przytoczony w atlasie cmentarzy. Kościół w Raciniewie należał do parafii w Olszanowie, więc oba tropy prowadzą do tych samych ksiąg. Według opisu parafii księgi od 1691 roku były w 1908 roku na miejscu, a duplikaty z lat 1822–1874 w sądzie w Człuchowie. Gdzie są dziś, nie ustalono. [58](https://agoff.de/?p=94682) [64](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n345/mode/1up) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [60](https://poewangelicku.pl/przewodnik/de/kirchspiele/olszanowo-elsenau.html) [90](https://adamzorib.github.io/raciniewo/)
 
 Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html).
 
@@ -1005,7 +1007,7 @@ Wyczechy, das frühere Geglenfelde im Kreis Schlochau, gehört heute zur Gemeind
 
 Das Vasallenverzeichnis von 1774–1776 führt Franz von Manteuffel als Besitzer von Loosen und Geglenfelde. Er wohnte bei seiner Tochter in Schlochau. Goldbeck verzeichnete 1789 elf Feuerstellen. [11](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) [12](https://archive.org/details/10000859bsb/page/n207/mode/1up)
 
-1858 und 1885 erscheint die Familie Rieck als Besitzer. 1887 kaufte Ökonomierat Ludwig Mackensen, der Vater des späteren Generalfeldmarschalls, das Gut; er starb im Mai 1890. 1903 gehörte das 490 Hektar große Rittergut der Witwe Marie Mackensen. Bei der Volkszählung von 1910 lebten 103 Menschen in der Landgemeinde und 135 im Gutsbezirk, 1925 im Gutsbezirk 178. Am 30. September 1928 wurde der Gutsbezirk in die Landgemeinde eingegliedert. Für Familienforscher sind das Standesamt Loosen, die evangelischen Kirchenbücher von Elsenau mit Ruthenberg und die katholischen von Hammerstein mit der Filiale Hansfelde wichtig. [64](https://archive.org/details/WestPrussia-AddressBooks) [65](https://archive.org/details/17524144128888bsb-11654085) [26](https://archive.org/details/bc.wbp.lodz.pl.Deutsche_Lodzer_Zeitung_1915_nr275a_48713/page/n4/mode/1up) [66](https://archive.org/details/jbc.bj.uj.edu.pl.0225_NDIGCZAS042923_110225372) [28](https://archive.org/details/WestPrussia-AddressBooks) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [72](https://archive.org/details/zpsl-67) [18](https://www.territorial.de/pommern/schlocha/loosen.htm) [59](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html)
+1858 und 1885 erscheint die Familie Rieck als Besitzer. 1887 kaufte Ökonomierat Ludwig Mackensen, der Vater des späteren Generalfeldmarschalls, das Gut; er starb im Mai 1890. 1903 gehörte das 490 Hektar große Rittergut der Witwe Marie Mackensen. Bei der Volkszählung von 1910 lebten 103 Menschen in der Landgemeinde und 135 im Gutsbezirk, 1925 im Gutsbezirk 178. Am 30. September 1928 wurde der Gutsbezirk in die Landgemeinde eingegliedert. Für Familienforscher sind das Standesamt Loosen, die evangelischen Kirchenbücher von Elsenau mit Ruthenberg und die katholischen von Hammerstein mit der Filiale Hansfelde wichtig. [64](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n345/mode/1up) [65](https://archive.org/details/17524144128888bsb-11654085) [26](https://archive.org/details/bc.wbp.lodz.pl.Deutsche_Lodzer_Zeitung_1915_nr275a_48713/page/n4/mode/1up) [66](https://archive.org/details/jbc.bj.uj.edu.pl.0225_NDIGCZAS042923_110225372) [28](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [72](https://archive.org/details/zpsl-67) [18](https://www.territorial.de/pommern/schlocha/loosen.htm) [59](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html)
 
 Das Gemeindelexikon von 1930 führt für Geglenfelde in den damaligen Gemeindegrenzen 275 Einwohner auf, davon 258 evangelisch und 17 katholisch. Die Zählung vom 16. Juni 1925 ergab 53 Haushaltungen in 27 bewohnten Wohnhäusern. Das Schulverzeichnis von 1927 nennt in Loosen eine Schule mit 57 Kindern. Am 16. Dezember 1937 berichtete die „Ostdeutsche Bau-Zeitung“ vom Richtfest des Schulneubaus in Geglenfelde. Das Datum der Eröffnung ist noch unbekannt. [34](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [72](https://archive.org/details/zpsl-67) [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112) [91](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/16659647) [93](https://bibliotekacyfrowa.pl/Content/13884/PDF/document.pdf#page=12)
 
@@ -1098,7 +1100,7 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 27. [Czy Wyczechy były majątkiem słynnego feldmarszałka?](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) · PL  
    Brzeźno Szlacheckie, szkic rodzinny z 14 XI 2022. Sekcje o Mackensenach i śladach rodziny. Zestawiono z wydawnictwem Niekammera, prasą z lat 1915–1916 i książką telefoniczną. — Sprawdzono w tekście strony · XII 2026
 
-28. [Westpreussisches Güter-Adressbuch, wyd. Niekammera](https://archive.org/details/WestPrussia-AddressBooks) · DE  
+28. [Westpreussisches Güter-Adressbuch, wyd. Niekammera](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up) · DE  
    Szczecin 1903, s. 142–143, Geglenfelde, Rittergut. W pliku z 1903 r. obrazy 178–179. Połączono nagłówki i wiersze z dwóch stron. Grunty orne 458, łąki 9, las 11, nieużytki 12 ha, czysty dochód 3449 marek. — Sprawdzono na obrazie strony · XII 2026
 
 29. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) · DE  
@@ -1206,7 +1208,7 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 63. [Słownik geograficzny Królestwa Polskiego i innych krajów słowiańskich](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/763) · PL  
    T. V, Warszawa 1884, s. 763, hasło Łoża: „w Gilgenfeldzie luterscy mieszkańcy zbór sobie wystawili”, z odesłaniem do książki ks. Fankidejskiego, s. 335. T. II, 1881, s. 534: hasło „Geglenfelde (niem.), wś i dobra ryc., pow. człuchowski, st. p. Czarne”. Hasła Wyczechy w słowniku nie znaleziono. — Sprawdzono na obrazie strony · XII 2026
 
-64. [Statistisch-Topographisches Adress-Handbuch von Westpreussen, 1858](https://archive.org/details/WestPrussia-AddressBooks) · DE  
+64. [Statistisch-Topographisches Adress-Handbuch von Westpreussen, 1858](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n345/mode/1up) · DE  
    S. 198 (obraz 345): „Geglenfelde, adl. Gut u. Df., 161 E., Rittergutsbes. Rieck zu Lessen”, parafia ewangelicka Ruthenberg, katolicka i poczta Hammerstein. — Sprawdzono na obrazie strony · XII 2026
 
 65. [C. Leuchs, Adressbuch aller Länder der Erde, tom dla Prus Zachodnich, 1885](https://archive.org/details/17524144128888bsb-11654085) · DE  
@@ -1391,6 +1393,9 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 125. [Adolf Ludin, Die Wasserkräfte, t. 1](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up) · DE  
    Berlin 1913, s. 364, ryc. 179, plan sieci elektrowni Lottin; s. 368, stan z 1 lipca 1906 r. Ten sam plan: „Elektrotechnische Zeitschrift”, 24 X 1907, s. 1028. Przy Geglenfelde rozwidlenie linii, bez znaku transformatora. — Odczyt ze skanu · XII 2026
+
+126. [Eugen Huhn, Topographisch-statistisch-historisches Lexikon von Deutschland, t. 2](https://archive.org/details/11121973bsb/page/n528/mode/1up) · DE  
+   Hildburghausen 1845, s. 499. „Geglenfelde”, powiat Schlochau, majątek główny w parafii Ruthenberg, własność szlachecka, 14 domów i 129 mieszkańców. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
