@@ -62,6 +62,18 @@ W pierwszej połowie XV wieku zakon spisywał swoje dochody i ludzi winnych mu
 
 Był to zły czas. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. Cztery lata później we wsiach należących do samego zakonu zajęta była niewiele ponad jedna czwarta gospodarstw. Historyk Karl Kasiske przypuszcza, że dobra rycerskie ucierpiały podobnie. Liczb dla Wyczech nie podaje i my ich nie znamy. [130](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up)
 
+### Dwaj właściciele w 1526 roku
+
+21 czerwca 1526 roku w Gdańsku Zygmunt Stary dał nowy przywilej szlachcicowi Henningowi de Wolde. Dawne dokumenty jego przodków przepadły w czasie wojen w Prusach. Do Henninga należały Wyczechy, zapisane jako *Gegenwelde*, ale bez ośmiu łanów. Miał też całą Łożę, cztery łany w Raciniewie i młyn. [136](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html)
+
+Osiem brakujących łanów trzymał szlachcic Thomas Becker. Król dał mu na nie osobny przywilej, razem z połową Gockowa. [136](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html) W 1570 roku od ośmiu łanów w Wyczechach rozliczał się Jakub Becker, a od pozostałych Maciej a Walde. Podział wsi między te dwie rodziny trwał więc co najmniej czterdzieści cztery lata. Pokrewieństwa obu Beckerów źródła nie podają, choć jest bardzo prawdopodobne. [136](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html) [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
+
+31 października 1557 roku Zygmunt August potwierdził przywilej Henningowi a Walde z Łoży i jego czterem braciom. Osiem łanów Beckera znów z niego wyłączono. [137](http://agadd2.home.net.pl/metrykalia/MK/0091/PL_1_4_1-091_0026.html)
+
+![Osiem łanów Thomasa Beckera](assets/mk1526.webp)
+
+Wpis z 1526 roku wymienia „octo mansos” w „Gegenwelde” i połowę wsi „Goczkaw”, czyli Gockowa. Metryka Koronna, księga 40, s. 93. [136](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html)
+
 ### Ile kosztowała karczma
 
 Po pokoju toruńskim z 1466 roku wieś znalazła się w granicach Prus Królewskich. W rejestrze podatkowym z 1570 roku można zajrzeć do rachunków dwóch właścicieli. Pisarza interesowała różnica między tym, ile kto posiadał, a tym, od czego można było pobrać pieniądze. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [7](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=158) [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
@@ -644,6 +656,10 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **XV wiek** — Wieś wśród dóbr lennych komturii człuchowskiej. [129](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_021_06_255251/page/n380/mode/1up)
 
+**21 VI 1526** — Przywileje dla Henninga de Wolde i Thomasa Beckera, właściciela ośmiu łanów. [136](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html)
+
+**31 X 1557** — Zygmunt August potwierdza przywilej braciom a Walde. [137](http://agadd2.home.net.pl/metrykalia/MK/0091/PL_1_4_1-091_0026.html)
+
 **1570** — Rejestr poborowy: wieś z kościołem, 24 łany, Maciej a Walde i Jakub Becker. [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
 
 **1653** — Według Bahra Wyczechy i Raciniewo należą do Łoży. [7](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=158)
@@ -824,6 +840,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 | 1374 | Geylenfelde przy imieniu Clawko. [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) |
 | 1390 | Geylenfeld i Geylenfelde w dokumencie warmińskim. [62](https://archive.org/details/codexdiplomatic00ermlgoog) |
 | 1382–1405 | Geilenfelt w wykazie świadków. [3](https://zapiskihistoryczne.pl/files/issues/f2de2d610f5c6ddbed0be3d3c433cdf8_ZH_2018_83-2_06_Dlugokecki_Siminski_N.pdf#page=18) |
+| 1526 | Gegenwelde i Gegenwoelde w Metryce Koronnej. [136](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html) |
 | 1570 | Geilenfelda w rejestrze. [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253) |
 | XVII w. | Gegenfeldt według tekstu na stronie gminy. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) |
 | XIX–XX w. | Gilgenfeld w Słowniku geograficznym i w herbarzu, obok urzędowego Geglenfelde. [63](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/763) [6](https://bc.radom.pl/Content/44457/53-2764.pdf#page=137) |
@@ -1447,6 +1464,12 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 135. [Dziennik Urzędowy WRN w Koszalinie, nr 10 z 15 IX 1972 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n5/mode/1up) · PL  
    Poz. 57, wykaz dróg lokalnych i zakładowych według stanu z 31 XII 1971 r. Drogi lokalne powiatu człuchowskiego, s. 6–7. — Odczyt ze skanu · XII 2026
+
+136. [Metryka Koronna, księga MK 40, s. 95–97](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. Przywilej Zygmunta Starego dla Henninga de Wolde, Gdańsk, 21 czerwca 1526 r. Wpis dla Thomasa Beckera: s. 93, poz. 14631 w streszczeniu. Tekst łaciński. Streszczenie: „Matricularum Regni Poloniae summaria”, cz. 4, poz. 14634. — Odczyt ze skanu · XII 2026
+
+137. [Metryka Koronna, księga MK 91, k. 20–21v](http://agadd2.home.net.pl/metrykalia/MK/0091/PL_1_4_1-091_0026.html) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. Zygmunt August potwierdza przywilej braciom a Walde, Wilno, 31 października 1557 r. (data za streszczeniem). Tekst łaciński. Drukowane streszczenie, „Matricularum Regni Poloniae summaria”, cz. 5, poz. 8126, datuje starszy przywilej na 1506 rok. W księdze stoi 1526. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
