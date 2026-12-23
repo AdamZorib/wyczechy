@@ -154,6 +154,8 @@ Pozycja 555 zawiera dobra ojca, miejsce jego zamieszkania i wykaz synów. W pozy
 
 Młodszy Franz miał trzydzieści lat i gospodarował w Olszanowie. Starszy od niego Karl, kapitan w stanie spoczynku, dzierżawił pod Gdańskiem „Cartensche Häuser”, a więc domy, nie dobra ziemskie. August i Ludwig byli porucznikami; pierwszego zapisano przy Frankfurcie, drugiego przy Głogowie. Dzięki wiekowi można odróżnić dwóch Franzów, ojca z Łoży i Wyczech oraz syna z Olszanowa. Przy Olszanowie wykaz wylicza kolejnych posiadaczy: Joachim von Manteufel, od 1756 roku jego syn Joachim Ernst, od 1759 Ignatius von Wieziolowski, od 1772 Franz Ewald von Manteufel. [11](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html)
 
+27 września 1772 roku w Malborku szlachta przejętych ziem składała hołd królowi pruskiemu. Na liście jest Franz von Manteuffel-Kiełpiński, asesor sądu ziemskiego w Człuchowie. To najpewniej starszy Franz, właściciel Łoży i Wyczech. Sam nie pojechał. Hołd złożył za niego Franz Ewald z Olszanowa, najpewniej jego syn. Przy obu wpisano herb Rogala. [187](https://www.digitale-sammlungen.de/de/view/bsb11825837?page=60)
+
 ### Jedenaście dymów
 
 W 1789 roku Johann Friedrich Goldbeck opisał Geglenfelde jako wieś szlachecką z folwarkiem. W rubryce dymów widnieje **11**. Dym był sposobem liczenia domostw. O liczbie dzieci, krewnych i służby mieszkających pod jednym dachem tabela milczy. W rubryce kościelnej pojawia się Elsenau, dzisiejsze Olszanowo, a na prawym skraju strony dopisek o przynależności do Łoży. [12](https://archive.org/details/10000859bsb/page/n207/mode/1up)
@@ -271,7 +273,7 @@ Z rodziny Riecków znamy jeszcze jedno imię. 7 lutego 1880 roku poznańska gaze
 
 W tym samym miesiącu urząd ogłosił zmianę w okręgu stanu cywilnego. Zastępcą urzędnika został Stiemert, który zastępował też w Wyczechach przełożonego obszaru dworskiego. Zajął miejsce von Zitzewitza, który wyprowadził się z Bińcza. [155](https://www.digitale-sammlungen.de/de/view/bsb11575906?page=113)
 
-Spis z grudnia 1885 roku pokazał, jak różniło się życie po obu stronach administracyjnej granicy. Gmina wiejska miała 183 hektary, majątek 490. W gminie na 14 budynków mieszkalnych przypadały 82 osoby, wszystkie wyznania ewangelickiego. W majątku w ośmiu takich budynkach spisano aż 152 osoby, w tym ośmioro katolików. Średnio na jeden budynek przypadało tu dziewiętnaście osób, we wsi niespełna sześć. W obrębie jednego domu mogło mieszkać kilka rodzin. [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+Spis z grudnia 1885 roku pokazał, jak różniło się życie po obu stronach administracyjnej granicy. Gmina wiejska miała 183 hektary, majątek 490. W gminie na 14 budynków mieszkalnych przypadały 82 osoby, wszystkie wyznania ewangelickiego. W majątku w ośmiu takich budynkach spisano aż 152 osoby, w tym ośmioro katolików. Średnio na jeden budynek przypadało tu dziewiętnaście osób, we wsi niespełna sześć. W obrębie jednego domu mogło mieszkać kilka rodzin. [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) Z gminy nikt nie wyjeżdżał na lato „na saksy”, do pracy przy burakach w Saksonii. Tak podaje książka z 1890 roku. Majątku w tabeli nie znaleźliśmy. [186](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
 ### Autor urodzony w Geglenfelde
 
@@ -765,6 +767,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **8 VI 1718** — Piotr Ewald Manteuffel-Kiełpiński zawiera ugodę z wdową po poprzednim właścicielu. [183](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=460)
 
 **1772–1773** — Dwie serie pruskich wykazów z nazwiskami mieszkańców. [10](https://www.odessa3.org/collections/land/wprussia/)
+
+**27 IX 1772** — Hołd królowi pruskiemu w Malborku. Franza von Manteuffel-Kiełpińskiego zastępuje właściciel Olszanowa. [187](https://www.digitale-sammlungen.de/de/view/bsb11825837?page=60)
 
 **1774–1776** — Franz von Manteuffel mieszka u córki w Człuchowie. [11](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33)
 
@@ -1762,6 +1766,12 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 185. [Amtsblatt der Regierung zu Schneidemühl, 1939, nr 22](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=169) · DE  
    3 VI 1939, s. 112–117, poz. 221: rozporządzenie landrata w Człuchowie z 25 IV 1939 o pomnikach przyrody. Nr 21 na liście: klon w parku dworskim w Geglenfelde, właścicielka działki. — Odczyt ze skanu · XII 2026
+
+186. [Karl Kaerger, Die Sachsengängerei](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
+   Berlin (Parey) 1890, tabela XVI, s. 263–264. Gmina Geglenfelde: 82 mieszkańców, nikt nie wyjeżdżał. Roku tabela nie podaje. Najnowsze liczby dla powiatu w tekście są z 1888 r. — Odczyt ze skanu · XII 2026
+
+187. [Lista szlachty składającej hołd w 1772 roku](https://www.digitale-sammlungen.de/de/view/bsb11825837?page=60) · DE  
+   Vierteljahrsschrift für Wappen-, Siegel- und Familienkunde, t. 20, 1892, s. 52, nr 119. Mocodawca: „von Manteuffel-Kielpinski, Franz, Landgerichts-Assessor von Schlochau (W.: Rogala)”. Pełnomocnik: Franz Ewald auf Elsenau. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
