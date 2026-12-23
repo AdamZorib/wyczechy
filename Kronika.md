@@ -60,7 +60,7 @@ Tuż przed ludźmi z Geilenfelt wymieniono bartników z Hannsfelt, dzisiejszego 
 
 W pierwszej połowie XV wieku zakon spisywał swoje dochody i ludzi winnych mu służbę. Lotar Weber zestawił z takich ksiąg majątki komturii człuchowskiej. Wieś Wyczechy stoi wśród dóbr lennych, czyli takich, których posiadacze służyli zakonowi. Wsie płacące czynsz mają osobną listę. Nazwę wydrukował jako *Gegenfeld*, ale obok podał późniejszą, Geglenfelde. Ważnym źródłem był spis z lat 1437–1438, lecz przy samych nazwach Weber nie podaje daty. [129](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_021_06_255251/page/n380/mode/1up)
 
-Był to zły czas. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. Cztery lata później we wsiach należących do samego zakonu zajęta była niewiele ponad jedna czwarta gospodarstw. Historyk Karl Kasiske przypuszcza, że dobra rycerskie ucierpiały podobnie. Liczb dla Wyczech nie podaje i my ich nie znamy. [130](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up)
+Pierwsza połowa XV wieku była złym czasem. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. Cztery lata później we wsiach należących do samego zakonu zajęta była niewiele ponad jedna czwarta gospodarstw. Historyk Karl Kasiske przypuszcza, że dobra rycerskie ucierpiały podobnie. Liczb dla Wyczech nie podaje i my ich nie znamy. [130](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up)
 
 ### Dwaj właściciele w 1526 roku
 
@@ -76,7 +76,7 @@ Osiem brakujących łanów trzymał szlachcic Thomas Becker. Król dał mu na ni
 
 Wpis z 1526 roku wymienia „octo mansos” w „Gegenwelde” i połowę wsi „Goczkaw”, czyli Gockowa. Metryka Koronna, księga 40, s. 93. [136](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html)
 
-### Ile kosztowała karczma
+### Ile podatku płaciła karczma
 
 Po pokoju toruńskim z 1466 roku wieś znalazła się w granicach Prus Królewskich. W rejestrze podatkowym z 1570 roku można zajrzeć do rachunków dwóch właścicieli. Pisarza interesowała różnica między tym, ile kto posiadał, a tym, od czego można było pobrać pieniądze. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [7](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=158) [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
 
@@ -100,7 +100,7 @@ Tuż przy nazwie wsi poborca dopisał, że jest w niej kościół. Jeszcze więc
 
 Pierwsze słowa następnego wpisu w rejestrze z 1570 roku pozwalają odczytać zasięg parafii. [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
 
-Ernst Bahr, rekonstruując granice dekanatów, zaliczył Wyczechy i Raciniewo do Łoży zarówno w 1570, jak i w 1653 roku. Dla roku 1570 powołał jednak stronę rejestru z wpisami Łoży i Raciniewa, a wpis Wyczech stoi kilka stron wcześniej i mówi o własnym kościele. Dla wcześniejszej daty zachowujemy więc brzmienie rejestru; zdanie Bahra może dotyczyć 1653 roku. W rejestrze podatkowym z 1682 roku, który Bahr streszcza, Geglenfelde stoi wśród wsi szlacheckich okręgu człuchowskiego. [7](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=158) [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
+Ernst Bahr, rekonstruując granice dekanatów, zaliczył Wyczechy i Raciniewo do Łoży zarówno w 1570, jak i w 1653 roku. Dla roku 1570 powołał jednak stronę rejestru z wpisami Łoży i Raciniewa, a wpis Wyczech stoi kilka stron wcześniej i mówi o własnym kościele. Najpewniej więc w 1570 roku Wyczechy miały jeszcze własny kościół, a do Łoży należały dopiero w 1653. W rejestrze podatkowym z 1682 roku, który Bahr streszcza, Geglenfelde stoi wśród wsi szlacheckich okręgu człuchowskiego. [7](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=158) [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
 
 Pozostaje pytanie o tutejszy kościół ewangelicki. Według badań Aleksandra Klempa powstał pod koniec XVI albo w pierwszej połowie XVII wieku i zanikł po 1653 roku. Słownik geograficzny w haśle o Łoży przekazuje, że Raciniewo i „Gilgenfeld” dawały dawniej proboszczowi w Łoży tacę, ale w Gilgenfeldzie „luterscy mieszkańcy zbór sobie wystawili i nie chcieli dla tego nic płacić”. Nie wiadomo, czy zbór stał dokładnie tam, gdzie poprzednia świątynia. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [63](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/763)
 
@@ -121,7 +121,7 @@ W 1718 roku majątek zmienił właściciela, pozostając w rodzinie. Tak podają
 
 Elżbieta Perpetua, zapisywana też jako Petronela, była wdową po Broniewskim. Wyczechy odkupił od niej Peter Ewald von Manteuffel-Kiełpiński. Tak przedstawiają transakcję oba opracowania. Nie podają ceny ani warunków spłaty i nie wskazują dokumentu. W pruskim wykazie z lat 1774–1776 wypisu z księgi hipotecznej dla Łoży i Wyczech nie ma. Tę datę, podobnie jak późniejszą sprzedaż z 1804 roku, znamy więc wyłącznie z drugiej ręki. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/) [11](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) Jest jednak ślad pośredni. W listopadzie 1722 roku rejestr królewskiej kancelarii wpisał przy sąsiedniej Łoży podpułkownika de Manteuffel Kiełpińskiego, bez imienia. O Wyczechach nie wspomina. [150](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2020/pages/PL_1_4_3-20_0021.htm)
 
-Dwa człony nazwiska potrafią zmylić podczas poszukiwań. W polskich opisach występują Manteufflowie i Kiełpińscy, w historii transakcji nazwiska łączy się ze sobą, a w późniejszym pruskim spisie właścicieli pojawia się krótsza forma *von Manteuffel*. Najpewniejszą wskazówką jest wówczas para nazw miejscowych, która powraca w wykazach przez całe pokolenia. To Loosen i Geglenfelde. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [11](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33)
+Dwa człony nazwiska potrafią zmylić podczas poszukiwań. W polskich opisach występują Manteufflowie i Kiełpińscy, w historii transakcji nazwiska łączy się ze sobą, a w późniejszym pruskim spisie właścicieli pojawia się krótsza forma *von Manteuffel*. Najpewniejszą wskazówką jest wówczas para nazw miejscowych, która powraca w wykazach przez całe pokolenia. To Loosen, czyli Łoża, i Geglenfelde, czyli Wyczechy. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [11](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33)
 
 ### Andreas, Gottlieb i Michel
 
@@ -144,11 +144,11 @@ Pruski wykaz wasali z lat 1774–1776 odpowiada na pytanie, gdzie mieszkał ówc
 
 Pozycja 555 zawiera dobra ojca, miejsce jego zamieszkania i wykaz synów. W pozycji 556 wraca imię Franz. [11](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33)
 
-Młodszy Franz miał trzydzieści lat i gospodarował w Olszanowie. Starszy od niego Karl, kapitan w stanie spoczynku, dzierżawił pod Gdańskiem „Cartensche Häuser”, a więc domy, nie dobra ziemskie. August i Ludwig byli porucznikami; pierwszego zapisano przy Frankfurcie, drugiego przy Głogowie. Właśnie dzięki wiekowi można odróżnić dwóch Franzów i zrozumieć, dlaczego obok Wyczech w miejscowych dziejach występują obie sąsiednie wsie. Przy Olszanowie wykaz wylicza kolejnych posiadaczy: Joachim von Manteufel, od 1756 roku jego syn Joachim Ernst, od 1759 Ignatius von Wieziolowski, od 1772 Franz Ewald von Manteufel. [11](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html)
+Młodszy Franz miał trzydzieści lat i gospodarował w Olszanowie. Starszy od niego Karl, kapitan w stanie spoczynku, dzierżawił pod Gdańskiem „Cartensche Häuser”, a więc domy, nie dobra ziemskie. August i Ludwig byli porucznikami; pierwszego zapisano przy Frankfurcie, drugiego przy Głogowie. Dzięki wiekowi można odróżnić dwóch Franzów, ojca z Łoży i Wyczech oraz syna z Olszanowa. Przy Olszanowie wykaz wylicza kolejnych posiadaczy: Joachim von Manteufel, od 1756 roku jego syn Joachim Ernst, od 1759 Ignatius von Wieziolowski, od 1772 Franz Ewald von Manteufel. [11](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html)
 
 ### Jedenaście dymów
 
-W 1789 roku Johann Friedrich Goldbeck opisał Geglenfelde jako wieś szlachecką z folwarkiem. W rubryce dymów widnieje **11**. Dym był sposobem liczenia domostw. O liczbie dzieci, krewnych i służby mieszkających pod jednym dachem tabela milczy. W rubryce kościelnej pojawia się Elsenau, a na prawym skraju strony dopisek o przynależności do Łoży. [12](https://archive.org/details/10000859bsb/page/n207/mode/1up)
+W 1789 roku Johann Friedrich Goldbeck opisał Geglenfelde jako wieś szlachecką z folwarkiem. W rubryce dymów widnieje **11**. Dym był sposobem liczenia domostw. O liczbie dzieci, krewnych i służby mieszkających pod jednym dachem tabela milczy. W rubryce kościelnej pojawia się Elsenau, dzisiejsze Olszanowo, a na prawym skraju strony dopisek o przynależności do Łoży. [12](https://archive.org/details/10000859bsb/page/n207/mode/1up)
 
 ![Wiersz w topografii Prus Zachodnich](assets/goldbeck.webp)
 
@@ -253,7 +253,7 @@ W księdze zgonów USC Łoża z 1876 roku nagłówek pierwszego wpisu wskazuje W
 
 Obwieszczenie z 21 listopada 1884 roku pozwala połączyć nazwisko właściciela z funkcją urzędową. [20](https://pbc.gda.pl/Content/76306/Nr_48.pdf#page=2)
 
-Księga adresowa z 1885 roku wymienia przy Geglenfelde Hermanna Riecka, a przy Łoży panią Charlotte Rieck. Kim był Hermann dla zmarłego rok wcześniej naczelnika, wykaz nie mówi. Mógł być spadkobiercą; księga mogła też powtarzać starsze dane. [65](https://archive.org/details/17524144128888bsb-11654085) [20](https://pbc.gda.pl/Content/76306/Nr_48.pdf#page=2)
+Księga adresowa z 1885 roku wymienia przy Geglenfelde Hermanna Riecka, a przy Łoży panią Charlotte Rieck. Czy Hermann to naczelnik, który zmarł rok wcześniej? Całkiem możliwe, bo takie księgi często powtarzały starsze dane. Mógł to być jednak także spadkobierca. [65](https://archive.org/details/17524144128888bsb-11654085) [20](https://pbc.gda.pl/Content/76306/Nr_48.pdf#page=2)
 
 ![Rieckowie w księdze adresowej z 1885 roku](assets/rieck85.webp)
 
@@ -291,7 +291,7 @@ Ten sam rok pojawia się w historii rodziny Mackensenów. Wilhelm Renner opisał
 
 „Stettiner Zeitung” z 17 maja 1890 roku, wiadomości rodzinne z innych gazet. Imię Ludwig, tytuł radcy ekonomicznego i nazwa majątku w nawiasie. [66](https://archive.org/details/jbc.bj.uj.edu.pl.0225_NDIGCZAS042923_110225372)
 
-Dzień śmierci źródła podają rozbieżnie: Renner 1 maja, szkic rodzinny 11 maja 1890 roku. Datę 11 maja ma też gazeta z Coburga z grudnia 1917 roku. Pasuje do niej wydanie szczecińskiej gazety, więc jest bardziej prawdopodobna. [173](https://www.digitale-sammlungen.de/de/view/bsb00001155?page=1242) Notatki w szczecińskiej gazecie ukazały się 14 i 17 maja. Pochowano go, jak pisze Renner, pod dębami i jodłami na małym wiejskim cmentarzu. Zarząd dóbr objęła wdowa Marie. Od kogo i za ile Mackensen kupił majątek, nie udało się ustalić. Dwa lata przed kupnem księga adresowa wymieniała tu Hermanna Riecka. [26](https://archive.org/details/bc.wbp.lodz.pl.Deutsche_Lodzer_Zeitung_1915_nr275a_48713/page/n4/mode/1up) [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [66](https://archive.org/details/jbc.bj.uj.edu.pl.0225_NDIGCZAS042923_110225372) [65](https://archive.org/details/17524144128888bsb-11654085)
+Zmarł najpewniej 11 maja 1890 roku. Tak podaje szkic rodzinny, a Renner pisze o 1 maja. Datę 11 maja ma też gazeta z Coburga z grudnia 1917 roku. Pasuje do niej wydanie szczecińskiej gazety. [173](https://www.digitale-sammlungen.de/de/view/bsb00001155?page=1242) Notatki w szczecińskiej gazecie ukazały się 14 i 17 maja. Pochowano go, jak pisze Renner, pod dębami i jodłami na małym wiejskim cmentarzu. Zarząd dóbr objęła wdowa Marie. Od kogo i za ile Mackensen kupił majątek, nie udało się ustalić. Dwa lata przed kupnem księga adresowa wymieniała tu Hermanna Riecka. [26](https://archive.org/details/bc.wbp.lodz.pl.Deutsche_Lodzer_Zeitung_1915_nr275a_48713/page/n4/mode/1up) [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [66](https://archive.org/details/jbc.bj.uj.edu.pl.0225_NDIGCZAS042923_110225372) [65](https://archive.org/details/17524144128888bsb-11654085)
 
 ![Jak rodzina trafiła do Geglenfelde](assets/majatek.webp)
 
@@ -311,7 +311,7 @@ W końcowych kolumnach przy Wyczechach widnieje Loosen i dopisek „statt Hammer
 
 ### Dwie godziny ognia artyleryjskiego
 
-Wyczechy trafiły też do podręcznikowego zadania dla oficerów. W 1895 roku pismo wojskowe opisało ćwiczenie dla załogi obozu w Czarnem. Z Debrzna przez Barkowo i Bińcze jedzie wielki transport amunicji. 14 sierpnia około dziewiątej rano ma dotrzeć pod Geglenfelde. Kapitan z dwiema kompaniami piechoty i plutonem huzarów ma go bezpiecznie sprowadzić, bo w okolicy jest już przeciwnik. Wozy miały udawać żółte chorągiewki. [172](https://www.digitale-sammlungen.de/de/view/bsb11531480?page=278)
+Wyczechy trafiły też do podręcznikowego zadania dla oficerów. W 1895 roku pismo wojskowe opisało ćwiczenie dla załogi obozu w Czarnem. Z Debrzna przez Barkowo i Bińcze jedzie wielki transport amunicji. 14 sierpnia około dziewiątej rano ma dotrzeć pod Geglenfelde. Kapitan z dwiema kompaniami piechoty i plutonem huzarów ma go bezpiecznie sprowadzić, bo w okolicy jest już przeciwnik. Zamiast prawdziwych wozów ustawiano żółte chorągiewki. [172](https://www.digitale-sammlungen.de/de/view/bsb11531480?page=278)
 
 W poniedziałek 19 lipca 1897 roku od ósmej do dziesiątej rano oddział 2. pułku artylerii polowej miał strzelać ostrą amunicją. Ćwiczył na poligonie w Czarnem, a ogień kierował na wschód. Gdańska gazeta wyliczyła miejscowości na granicy ostrzeliwanego terenu. Były wśród nich Nadziejewo, Wyczechy, Łoża i Olszanowo. [112](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr161/page/n8/mode/1up)
 
@@ -377,13 +377,13 @@ Poprzedni numer tej gazety przyniósł krótki życiorys w korespondencji z Czar
 
 „Die Presse” nr 109, korespondencja z 8 maja. W środku szpalty imię męża, kilka wierszy niżej błędny rok 1870. [69](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_109_169744)
 
-Jeszcze w 1916 roku K. Thoring wydał w Berlinie książkę „Die Mutter des Feldmarschalls von Mackensen”. Miała 96 stron. Znamy ją tylko z recenzji. Recenzent nazywa zmarłą Anną Luise z domu Rink. Imienia Marie w tym miejscu nie podaje. [116](https://archive.org/details/familiengeschichtliche-blatter-jg-15/page/n93/mode/1up)
-
-Trzy dni po zawiadomieniu ta sama gazeta przedrukowała relację z pogrzebu, oznaczoną skrótem innej gazety. Zmarła chciała, żeby w pożegnaniu mogli wziąć udział pracownicy dworu i mieszkańcy wsi. Trumnę ustawiono więc w parku, pośród wiosennej zieleni i kwiatów. Kondukt ruszył na mały cmentarz. W relacji zachował się szczegół, którego próżno szukać w rodzinnym zawiadomieniu. W drodze śpiewały dzieci ze wsi. [33](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_113_169748/page/n1/mode/1up)
+14 maja toruńska gazeta opisała pogrzeb. Zmarła chciała, żeby w pożegnaniu mogli wziąć udział pracownicy dworu i mieszkańcy wsi. Trumnę ustawiono więc w parku, pośród wiosennej zieleni i kwiatów. Kondukt ruszył na mały cmentarz. W relacji zachował się szczegół, którego próżno szukać w rodzinnym zawiadomieniu. W drodze śpiewały dzieci ze wsi. [33](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_113_169748/page/n1/mode/1up)
 
 ![Z parku na wiejski cmentarz](assets/pogrzeb.webp)
 
 Relacja z 11 maja ukazała się 14 maja 1916 roku. Pod koniec tekstu korespondent wspomina śpiew dzieci. [33](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_113_169748/page/n1/mode/1up)
+
+Jeszcze w 1916 roku K. Thoring wydał w Berlinie książkę „Die Mutter des Feldmarschalls von Mackensen”. Miała 96 stron. Znamy ją tylko z recenzji. Recenzent nazywa zmarłą Anną Luise z domu Rink. Imienia Marie w tym miejscu nie podaje. [116](https://archive.org/details/familiengeschichtliche-blatter-jg-15/page/n93/mode/1up)
 
 ### Geglenfelde na listach strat
 
@@ -437,9 +437,9 @@ Różnica, 97 osób, daje przybliżoną ludność samej wsi. Przybliżoną, bo 7
 
 Na lewo od liczby 275 stoją liczby 27 i 53. Oznaczają zamieszkane domy i gospodarstwa domowe. Pełne nagłówki zachowały się u góry strony. [34](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
 
-### Jak czytać wiersz 30
+### Kto mieszkał w 27 domach
 
-W kolumnie trzeciej podano powierzchnię gminy w roku 1930, w siódmej liczbę ludności z czerwca 1925 roku. Zmieniając granice, statystycy zachowali dzień spisu. Dlatego nie wolno dodawać 178 do 275. Mieszkańców majątku już uwzględniono w większej liczbie. [34](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [72](https://archive.org/details/zpsl-67) [18](https://www.territorial.de/pommern/schlocha/loosen.htm)
+W 1925 roku w 27 domach żyło 53 gospodarstwa domowe, 258 ewangelików i 17 katolików. Mieszkańcy majątku są już w tych liczbach. [34](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [72](https://archive.org/details/zpsl-67) [18](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
 *Geglenfelde · powiat Schlochau, s. 18, poz. 30*
 
@@ -532,13 +532,15 @@ Walki pod Olszanowem i Bińczem opisuje, ze źródłami, Kronika Bińcza. [88](h
 
 Po wojnie gospodarstwa wokół Czarnego podlegały komendanturze w Wyczechach. W miejscowej pamięci pozostał życzliwy dla pierwszych osadników kapitan. Zapamiętano, że był Czechem. Jego nazwiska nie podano. [4](https://czarne.pl/solectwo-wyczechy-loza.html)
 
-### Trzy nazwy w ciągu kilku lat
+### Kto wyjechał, kto przyjechał
 
 Koniec wojny oznaczał rozpad dawnej wspólnoty i napływ polskich rodzin. Powiatowe dokumenty dotyczące osadnictwa gromadził między innymi oddział Państwowego Urzędu Repatriacyjnego w Człuchowie. Dla samej wsi drugim miejscem poszukiwań są akta powojennej gminy Łoża, przechowywane w Słupsku. Dopiero zestawienie tych archiwaliów z relacjami rodzinnymi pozwoliłoby przypisać nazwiska pierwszych osadników konkretnym domom. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [43](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299) [44](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970)
 
-Dla samej wsi nie znamy liczb, ale znamy je dla powiatu. We wrześniu 1945 roku były w nim 5732 gospodarstwa do 100 hektarów, a osadnicy zajęli 2325. 15 stycznia 1946 roku do wysiedlenia przeznaczono 23 639 Niemców, z tego 18 208 na wsi. [176](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) W marcu 1947 roku zostało ich w powiecie około 14 tysięcy. [177](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520)
+Ile gospodarstw zajęli osadnicy w samej wsi i ilu Niemców stąd wysiedlono, nie wiemy. Znamy liczby dla całego powiatu. We wrześniu 1945 roku były w nim 5732 gospodarstwa do 100 hektarów, a osadnicy zajęli 2325. 15 stycznia 1946 roku do wysiedlenia przeznaczono 23 639 Niemców, z tego 18 208 na wsi. [176](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) W marcu 1947 roku zostało ich w powiecie około 14 tysięcy. [177](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520)
 
 W 1947 roku do powiatu człuchowskiego przywieziono 1662 rodziny ukraińskie, wysiedlone przymusowo z południowo-wschodniej Polski w ramach akcji „Wisła”. Starostwo spisało wsie, w których je osiedlono, według stanu z 14 września 1947 roku. Wyczech w tym wykazie nie ma. Przypis wyjaśnia, że pominięto miejscowości nieobjęte tym osadnictwem. Do tego dnia najpewniej nie skierowano więc tu rodzin z tej akcji. Nie jest to jednak dowód, bo małe osady mogły być liczone razem z większą wsią. Późniejszych przeprowadzek wykaz nie obejmuje. [157](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=11)
+
+### Trzy nazwy w ciągu kilku lat
 
 Po nazwie Geglenfelde miał przyjść przejściowy **Adamów**. Tak podaje opracowanie gminne; w urzędowych drukach z lat 1947–1948 tej nazwy nie znaleźliśmy. Pierwszą znaną nam urzędową publikacją nazwy Wyczechy jest „Szczeciński Dziennik Wojewódzki” z **28 kwietnia 1947 roku**. W ogłoszeniu z 6 marca, pod numerem 26 wykazu wsi powiatu człuchowskiego, stoi: Wyczechy, -chów, wyczeski, dawniej Geglenfelde. Rozporządzenie ministrów z 9 grudnia 1947 roku, ogłoszone w „Monitorze Polskim” 12 lutego 1948 roku, powtórzyło tę nazwę. Opracowanie gminne datuje jej używanie na 1946 rok. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [75](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [45](https://monitorpolski.gov.pl/M1948014005501.pdf#page=4)
 
@@ -617,7 +619,7 @@ Reportaż rozróżnia to, co już zbudowano, i zamiary dyrekcji. W samych Wyczec
 
 ### Osiem kombajnów i wizyta z Warszawy
 
-Gminna historia wymienia czterech gości. Dla dwóch z nich znamy datę podróży po gospodarstwach regionu. **18 sierpnia 1977 roku** Edward Gierek i ówczesny sekretarz KC PZPR Józef Pińkowski odwiedzali żniwiarzy. Relacja wydrukowana następnego dnia wymienia Buchowo, Uniechówek i kompleks rolny Wyczechy. Tu osiem kombajnów brygady Jerzego Drozda zbierało zboże na dwustu hektarach. Z tekstu nie wynika, w której wsi leżało pole ani czy goście odwiedzili pałac. Przyjazdy Piotra Jaroszewicza i Stanisława Gucwy do samych Wyczech pozostają do sprawdzenia. [97](https://www.wbc.poznan.pl/Content/567701/PDF/GW_1977_Wyd.A_0187.pdf#page=1) [4](https://czarne.pl/solectwo-wyczechy-loza.html)
+Według gminnej historii Wyczechy odwiedziło czterech ważnych polityków PRL: Edward Gierek, Józef Pińkowski, Piotr Jaroszewicz i Stanisław Gucwa. Dla dwóch z nich znamy datę podróży po gospodarstwach regionu. **18 sierpnia 1977 roku** Edward Gierek i ówczesny sekretarz KC PZPR Józef Pińkowski odwiedzali żniwiarzy. Relacja wydrukowana następnego dnia wymienia Buchowo, Uniechówek i kompleks rolny Wyczechy. Tu osiem kombajnów brygady Jerzego Drozda zbierało zboże na dwustu hektarach. Z tekstu nie wynika, w której wsi leżało pole ani czy goście odwiedzili pałac. Przyjazdy Piotra Jaroszewicza i Stanisława Gucwy do samych Wyczech pozostają do sprawdzenia. [97](https://www.wbc.poznan.pl/Content/567701/PDF/GW_1977_Wyd.A_0187.pdf#page=1) [4](https://czarne.pl/solectwo-wyczechy-loza.html)
 
 ### Gdzie po części, gdzie po pomoc w remoncie
 
