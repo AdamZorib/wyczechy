@@ -66,6 +66,8 @@ Pierwsza połowa XV wieku była złym czasem. W 1433 roku kraj niszczyli husyci
 
 W 1511 roku Wyczechy miały stać puste. Tak podał w 1956 roku geograf Walther Maas. Uważał, że wieś założono drugi raz w XVI wieku i że w spisach podatkowych wraca w 1564 roku. Wiadomość o 1511 roku miał najpewniej z wizytacji kościelnej, na którą powołuje się w tym samym artykule. Właściciele byli tu na pewno już w 1526 roku. [175](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=390)
 
+Do pustej wsi pasuje jeszcze jeden dokument. Około 1510 roku spisano dziesięciny, które wsie na Pomorzu płaciły arcybiskupowi gnieźnieńskiemu. Są w nim Łoża, Bińcze i Czarne. Wyczech nie ma. [231](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109) To słaby dowód, bo w spisie brakuje też Raciniewa i Olszanowa.
+
 21 czerwca 1526 roku w Gdańsku Zygmunt Stary dał nowy przywilej szlachcicowi Henningowi de Wolde. Dawne dokumenty jego przodków przepadły w czasie wojen w Prusach. Do Henninga należały Wyczechy, zapisane jako *Gegenwelde*, ale bez ośmiu łanów. Miał też całą Łożę, cztery łany w Raciniewie i młyn. [136](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html)
 
 Osiem brakujących łanów trzymał szlachcic Thomas Becker. Król dał mu na nie osobny przywilej, razem z połową Gockowa. [136](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html) W 1570 roku od ośmiu łanów w Wyczechach rozliczał się Jakub Becker, a od pozostałych Maciej a Walde. Podział wsi między te dwie rodziny trwał więc co najmniej czterdzieści cztery lata. Pokrewieństwa obu Beckerów źródła nie podają, choć jest bardzo prawdopodobne. [136](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html) [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
@@ -276,6 +278,8 @@ W tym samym miesiącu urząd ogłosił zmianę w okręgu stanu cywilnego. Zastę
 Spis z grudnia 1885 roku pokazał, jak różniło się życie po obu stronach administracyjnej granicy. Gmina wiejska miała 183 hektary, majątek 490. W gminie na 14 budynków mieszkalnych przypadały 82 osoby, wszystkie wyznania ewangelickiego. W majątku w ośmiu takich budynkach spisano aż 152 osoby, w tym ośmioro katolików. Średnio na jeden budynek przypadało tu dziewiętnaście osób, we wsi niespełna sześć. W obrębie jednego domu mogło mieszkać kilka rodzin. [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) Z gminy nikt nie wyjeżdżał na lato „na saksy”, do pracy przy burakach w Saksonii. Tak podaje książka z 1890 roku. Majątku w tabeli nie znaleźliśmy. [186](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
 W 1890 roku było ich trochę mniej: 76 w gminie i 142 w majątku. Gmina nadal była w całości ewangelicka, a przy dworze mieszkało dwunastu katolików. [189](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
+
+2 grudnia 1895 roku w gminie spisano 98 osób, a w majątku 145. We wsi na 40 mężczyzn przypadało aż 58 kobiet. Dlaczego, spis nie mówi. Przy dworze liczby były prawie równe. Katolików było trzynastu, wszyscy w majątku. [230](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
 
 ### Autor urodzony w Geglenfelde
 
@@ -848,6 +852,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **XV wiek** — Wieś wśród dóbr lennych komturii człuchowskiej. [129](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_021_06_255251/page/n380/mode/1up)
 
+**1510–1511** — W spisie dziesięcin arcybiskupa brak Wyczech. Wieś mogła stać pusta. [231](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109)
+
 **21 VI 1526** — Przywileje dla Henninga de Wolde i Thomasa Beckera, właściciela ośmiu łanów. [136](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html)
 
 **31 X 1557** — Zygmunt August potwierdza przywilej braciom a Walde. [137](http://agadd2.home.net.pl/metrykalia/MK/0091/PL_1_4_1-091_0026.html)
@@ -923,6 +929,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **V 1890** — Śmierć radcy Ludwiga Mackensena. [26](https://archive.org/details/bc.wbp.lodz.pl.Deutsche_Lodzer_Zeitung_1915_nr275a_48713/page/n4/mode/1up) [66](https://archive.org/details/jbc.bj.uj.edu.pl.0225_NDIGCZAS042923_110225372)
 
 **1 XII 1890** — Spis: 76 osób w gminie i 142 w majątku. [189](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
+
+**2 XII 1895** — Spis: 98 osób we wsi i 145 w majątku. [230](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
 
 **1897–1898** — Otwarcie punktu pocztowego, później zmiana rewiru doręczeń. [23](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_062_264064/page/n1/mode/1up) [24](https://pbc.gda.pl/Content/75781/Nr_18.pdf#page=3)
 
@@ -1116,6 +1124,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 | 1858 | 161 | Dobra i wieś razem. [64](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n345/mode/1up) |
 | 1868 | 170 | Wieś i majątek we wspólnym wierszu. [16](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) |
 | 1885 | 234 | Wieś 82, majątek 152. [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
+| 1895 | 243 | Wieś 98, majątek 145. [230](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
 | 1905 | 274 | Wieś 110, majątek 164. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
 | 1910 | 238 | Wieś 103, majątek 135. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
 | 1925 | 275 | Gmina w granicach z 1 XII 1930, czyli wieś i majątek. Sam majątek 178 osób. [34](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [72](https://archive.org/details/zpsl-67) |
@@ -2050,6 +2059,12 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 229. [„Konitzer Tageblatt”, Dwór szuka gospodyni](https://bibliotekacyfrowa.eu/Content/84940/91897.pdf#page=4) · DE  
    3 III 1889, nr 53, s. 4. Ogłoszenie majątku. — Odczyt ze skanu · XII 2026
+
+230. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) · DE  
+   Berlin 1898, powiat Schlochau. Gmina nr 30 na s. 156–157, majątek nr 100 na s. 160–161. — Odczyt ze skanu · XII 2026
+
+231. [Jan Korytkowski, Arcybiskupi gnieźnieńscy, t. 1](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109) · PL  
+   Poznań 1888, s. 94–95. Dziesięciny arcybiskupa z lat 1510–1511. Wyczech na liście nie ma. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
