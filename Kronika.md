@@ -115,11 +115,19 @@ Zestawienie opublikowane w 1938 roku można porównać z widocznym wyżej wpisem
 
 ## 1700–1804 · Dwie wsie w rękach jednej rodziny
 
-W 1718 roku majątek zmienił właściciela, pozostając w rodzinie. Tak podają dwa opracowania regionalne. Sprzedawała owdowiała siostra, kupował brat. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/)
+Dwa opracowania regionalne podają, że w 1718 roku majątek przeszedł z rąk do rąk w jednej rodzinie. Sprzedawała owdowiała siostra, kupował brat. Dokument z epoki opowiada to inaczej. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/)
 
 ### Elżbieta i Piotr Ewald
 
-Elżbieta Perpetua, zapisywana też jako Petronela, była wdową po Broniewskim. Wyczechy odkupił od niej Peter Ewald von Manteuffel-Kiełpiński. Tak przedstawiają transakcję oba opracowania. Nie podają ceny ani warunków spłaty i nie wskazują dokumentu. W pruskim wykazie z lat 1774–1776 wypisu z księgi hipotecznej dla Łoży i Wyczech nie ma. Tę datę, podobnie jak późniejszą sprzedaż z 1804 roku, znamy więc wyłącznie z drugiej ręki. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/) [11](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) Jest jednak ślad pośredni. W listopadzie 1722 roku rejestr królewskiej kancelarii wpisał przy sąsiedniej Łoży podpułkownika de Manteuffel Kiełpińskiego, bez imienia. O Wyczechach nie wspomina. [150](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2020/pages/PL_1_4_3-20_0021.htm)
+Elżbieta Perpetua, zapisywana też jako Petronela, była wdową po Broniewskim. Wyczechy odkupił od niej Peter Ewald von Manteuffel-Kiełpiński. Tak przedstawiają transakcję oba opracowania. Nie podają ceny ani warunków spłaty i nie wskazują dokumentu. W pruskim wykazie z lat 1774–1776 wypisu z księgi hipotecznej dla Łoży i Wyczech nie ma. Sprzedaż z 1718 roku, podobnie jak późniejszą z 1804 roku, znamy więc wyłącznie z drugiej ręki. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/) [11](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) Jest jednak ślad pośredni. W listopadzie 1722 roku rejestr królewskiej kancelarii wpisał przy sąsiedniej Łoży podpułkownika de Manteuffel Kiełpińskiego, bez imienia. O Wyczechach nie wspomina. [150](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2020/pages/PL_1_4_3-20_0021.htm)
+
+### Wdowa po rotmistrzu Puttkamerze
+
+20 lipca 1723 roku na zamku w Wałczu stanęła Elżbieta ze Stolińskich, żona majora Joachima Gottfrieda Borna z Raciniewa. Jej pierwszym mężem był królewski rotmistrz Joachim Gottfried Puttkamer. Na wypadek wdowieństwa zapisał jej 4900 guldenów pruskich na dobrach „Loza i Jeglefelt”, czyli na Łoży i Wyczechach. Zeznanie wpisano do ksiąg po łacinie. Niemieckie tłumaczenie wydrukowano w 1889 roku w dziejach rodu von dem Borne. [183](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=460)
+
+Po Puttkamerze majątek przejęli jego następcy prawni. Jednym z nich był Piotr Ewald Manteuffel-Kiełpiński. 8 czerwca 1718 roku w Chojnicach ułożył się z Elżbietą i uznał jej prawo do pieniędzy. Spotkali się tam, bo sąd ziemski w Człuchowie był zamknięty. [183](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=460)
+
+Rok 1718 i Piotr Ewald mają więc oparcie w dokumencie. Reszta się nie zgadza. Ta Elżbieta była wdową po Puttkamerze, a nie po Broniewskim. Nie sprzedawała wsi, tylko dochodziła swoich pieniędzy. Może opracowania pomyliły dwie kobiety, a może opisują inną umowę z tego samego roku. Tego nie wiemy. Puttkamer zmarł przed jesienią 1709 roku, bo 3 października Elżbieta była już żoną Borna. [183](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=460) [184](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=454)
 
 Dwa człony nazwiska potrafią zmylić podczas poszukiwań. W polskich opisach występują Manteufflowie i Kiełpińscy, w historii transakcji nazwiska łączy się ze sobą, a w późniejszym pruskim spisie właścicieli pojawia się krótsza forma *von Manteuffel*. Najpewniejszą wskazówką jest wówczas para nazw miejscowych, która powraca w wykazach przez całe pokolenia. To Loosen, czyli Łoża, i Geglenfelde, czyli Wyczechy. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [11](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33)
 
@@ -516,7 +524,9 @@ W porównaniu ze skalą przedwojennej wsi była to duża grupa. Nie zachowała s
 
 W spisie z 1942 roku po imieniu „Elisab.” widnieje skrót „Saatgutw.”, związany z gospodarstwem nasiennym, oraz nazwa Geglenfelde. [42](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
 
-Książka telefoniczna pozwala dopisać do historii miejscowości imię Elisabeth Mackensen. Był to jedyny wpis z Geglenfelde w sieci Loosen, liczącej wtedy dziewiętnaście pozycji. Szkic rodzinny łączy ją z Elisabeth Bohnstedt, którą Gottfried poślubił w 1913 roku, i przytacza pogląd, że to ona do końca zarządzała majątkiem. Spis abonentów mówi, z kim można było się połączyć. Sam wpis nie rozstrzyga, do kogo formalnie należała wówczas ziemia. [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [42](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
+Książka telefoniczna pozwala dopisać do historii miejscowości imię Elisabeth Mackensen. Był to jedyny wpis z Geglenfelde w sieci Loosen, liczącej wtedy dziewiętnaście pozycji. Szkic rodzinny łączy ją z Elisabeth Bohnstedt, którą Gottfried poślubił w 1913 roku, i przytacza pogląd, że to ona do końca zarządzała majątkiem. Spis abonentów mówi, z kim można było się połączyć. Do kogo należała ziemia, ze spisu się nie dowiemy. [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [42](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
+
+Odpowiada na to inny druk, i to przez drzewo. Wiosną 1939 roku landrat z Człuchowa ogłosił listę pomników przyrody. Pod numerem 21 jest klon w parku dworskim w Geglenfelde. Jako właścicielkę działki wpisano panią „Elisabeth Mackensen geb. Bohnstedt” i podano numer jej księgi gruntowej. Szkic rodzinny dobrze więc wskazał, kim była pani z książki telefonicznej. Kilka miesięcy przed wojną przynajmniej ta część majątku należała do niej. [185](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=169)
 
 ### „Opuszczona i martwa”
 
@@ -659,7 +669,7 @@ Od 2000 roku placówka podlega Karzniczce. W 2005 roku nosiła nazwę Punktu Do�
 
 ### Co zostało z parku i cmentarza
 
-Do pałacu prowadził szpaler buków i lip. Dalej rozciągały się sady i luźno zadrzewiona część parku. Budowę pałacu jedno opracowanie datuje na koniec XIX wieku, drugie na początek XX. **13 lutego 1996 roku** zespół pałacowy z parkiem wpisano do rejestru zabytków, dziś pod numerem A-1581. Według szkicu rodzinnego pożar wybuchł 14 lutego 2007 roku. Baza dworów i pałaców podaje tylko rok i dodaje, że strażacy dogaszali budynek kilka dni. Dwa lata później na zdjęciu można jeszcze rozpoznać obramienia okien i część dachu. Tekst na stronie gminy mówi, że pałac po pożarze wyburzono. [81](https://bip.czarne.pl/pobierz/3140) [86](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-wyczechy) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [80](https://nid.pl/wp-content/uploads/2026/08/POM-rej_13.08.2026.pdf) [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [50](https://commons.wikimedia.org/wiki/File:Rittergut_Geglenfelde.jpg) [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html)
+Do pałacu prowadził szpaler buków i lip. Dalej rozciągały się sady i luźno zadrzewiona część parku. Budowę pałacu jedno opracowanie datuje na koniec XIX wieku, drugie na początek XX. **13 lutego 1996 roku** zespół pałacowy z parkiem wpisano do rejestru zabytków, dziś pod numerem A-1581. Według szkicu rodzinnego pożar wybuchł 14 lutego 2007 roku. Baza dworów i pałaców podaje tylko rok i dodaje, że strażacy dogaszali budynek kilka dni. Dwa lata później na zdjęciu można jeszcze rozpoznać obramienia okien i część dachu. Tekst na stronie gminy mówi, że pałac po pożarze wyburzono. [81](https://bip.czarne.pl/pobierz/3140) [86](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-wyczechy) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [80](https://nid.pl/wp-content/uploads/2026/08/POM-rej_13.08.2026.pdf) [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [50](https://commons.wikimedia.org/wiki/File:Rittergut_Geglenfelde.jpg) [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) W 1939 roku w parku rósł klon chroniony jako pomnik przyrody. Czy jeszcze stoi, nie wiemy. [185](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=169)
 
 Co do rejestru źródła się rozchodzą. Gminny program opieki nad zabytkami z 2015 roku podaje, że pałac wykreślono, a ochroną objęta pozostała część parku. Wykaz Narodowego Instytutu Dziedzictwa według stanu z 30 czerwca 2026 roku nadal wymienia w Wyczechach zespół pałacowy: pałac i park. [81](https://bip.czarne.pl/pobierz/3140) [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [80](https://nid.pl/wp-content/uploads/2026/08/POM-rej_13.08.2026.pdf)
 
@@ -751,6 +761,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1653** — Według Bahra Wyczechy i Raciniewo należą do Łoży. [7](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=158)
 
 **1718** — Według opracowań Piotr Ewald kupuje majątek od siostry. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/)
+
+**8 VI 1718** — Piotr Ewald Manteuffel-Kiełpiński zawiera ugodę z wdową po poprzednim właścicielu. [183](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=460)
 
 **1772–1773** — Dwie serie pruskich wykazów z nazwiskami mieszkańców. [10](https://www.odessa3.org/collections/land/wprussia/)
 
@@ -1092,7 +1104,7 @@ W Archiwum Federalnym w Niemczech, w zespole Ost-Dok 3, są dla Geglenfelde dwie
 
 Tych rzeczy nie udało się ustalić albo znamy je tylko z drugiej ręki. Każda wymaga wizyty w archiwum lub bibliotece.
 
-1. Księga gruntowa i akta sprzedaży. Daty 1718 i 1804 znamy tylko z opracowań. Nie wiadomo, czy nabywca z 1804 roku nazywał się Przytarski, czy Przywidzki, ani od kogo i za ile majątek kupił około 1887 roku Ludwig Mackensen. [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/) [11](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) [65](https://archive.org/details/17524144128888bsb-11654085)
+1. Księga gruntowa i akta sprzedaży. Rok 1718 potwierdza dokument, ale mówi o ugodzie z wdową po Puttkamerze, a nie o sprzedaży. Sprzedaż z 1804 roku znamy tylko z opracowań. Nie wiadomo, czy nabywca z 1804 roku nazywał się Przytarski, czy Przywidzki, ani od kogo i za ile majątek kupił około 1887 roku Ludwig Mackensen. [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/) [11](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) [65](https://archive.org/details/17524144128888bsb-11654085)
 
 2. Granice spisu. Leksykon potwierdza 53 gospodarstwa domowe w 27 zamieszkanych budynkach. Pozostaje ustalić, czy na gruncie odłączonym w 1927 roku stał zamieszkany dom. [34](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [18](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
@@ -1120,7 +1132,7 @@ Tych rzeczy nie udało się ustalić albo znamy je tylko z drugiej ręki. Każda
 
 14. Spis z 2021 roku. Wyjaśnione: Bank Danych Lokalnych podaje 691 mieszkańców. [159](https://bdl.stat.gov.pl/bdl/start) [83](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
 
-15. Ewidencja parku w Łoży z 1979 roku twierdzi bez wskazania źródeł, że do 1648 roku Łoża była połączona z Wyczechami, a w 1700 roku obie wsie miał Joachim Gottfried von Puttkammer. [89](https://adamzorib.github.io/loza/)
+15. Ewidencja parku w Łoży z 1979 roku twierdzi bez wskazania źródeł, że do 1648 roku Łoża była połączona z Wyczechami, a w 1700 roku obie wsie miał Joachim Gottfried von Puttkammer. [89](https://adamzorib.github.io/loza/) Puttkamera potwierdza dokument z 1723 roku. Kiedy i od kogo dostał obie wsie, nie wiemy. [183](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=460)
 
 16. Książka K. Thoringa z 1916 roku o Marie Mackensen, 96 stron, Berlin, wydawnictwo Karl Curtius. Może opisywać dom i ludzi z majątku. [116](https://archive.org/details/familiengeschichtliche-blatter-jg-15/page/n93/mode/1up)
 
@@ -1741,6 +1753,15 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 182. [„Z regionu”, „Zbliżenia” nr 6 (470) z lutego 1989 r.](http://bibliotekacyfrowa.eu/Content/2104/Image001.pdf#page=2) · PL  
    S. 2: spotkanie dyrektorów przedsiębiorstw rolnych województwa słupskiego w PGR Wyczechy. — Odczyt ze skanu · XII 2026
+
+183. [Georg Schmidt, Die Familie von dem Borne, t. II](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=460) · DE  
+   Merseburg 1889, dokumenty nr 707–710, s. 446–448. Zeznania Elżbiety Bornowej ze Stolińskich z 20 VII 1723 na zamku w Wałczu, tłumaczenie z łaciny. Nr 707: ugoda z 8 VI 1718 o pieniądze zapisane na dobrach „Loza und Jeglefelt”. — Odczyt ze skanu · XII 2026
+
+184. [Georg Schmidt, Die Familie von dem Borne, t. II](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=454) · DE  
+   Dokument nr 699, s. 440–441. 3 X 1709 Elżbieta ze Stolińskich jest już żoną majora Joachima Gottfrieda Borna. — Odczyt ze skanu · XII 2026
+
+185. [Amtsblatt der Regierung zu Schneidemühl, 1939, nr 22](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=169) · DE  
+   3 VI 1939, s. 112–117, poz. 221: rozporządzenie landrata w Człuchowie z 25 IV 1939 o pomnikach przyrody. Nr 21 na liście: klon w parku dworskim w Geglenfelde, właścicielka działki. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
