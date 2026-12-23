@@ -627,6 +627,14 @@ Wiosną 1983 roku PGR Wyczechy ogłosił sprzedaż części zamiennych po cenach
 
 W 1984 roku dziennikarz „Zbliżeń” zajął się stanem pałacu w Gockowie. Dyrektor PGR Henryk Hryniewicz mówił mu także o pilnym remoncie siedziby gospodarstwa w Wyczechach. Wojewódzki konserwator zabytków potwierdził przyznanie na ten cel kilkumilionowej dotacji. Część pieniędzy miał wyłożyć zakład. Z rozmowy nie dowiemy się, które prace wykonano. [99](https://bibliotekacyfrowa.eu/Content/1814/Image001.pdf#page=7)
 
+Na początku 1989 roku w Wyczechach spotkali się dyrektorzy państwowych przedsiębiorstw rolnych z całego województwa słupskiego. Podsumowali poprzedni rok. Żadne z nich nie miało straty, a razem zarobiły ponad 7 miliardów ówczesnych złotych. Sześć lat później majątek po zlikwidowanym PGR Wyczechy wystawiono na przetarg. [182](http://bibliotekacyfrowa.eu/Content/2104/Image001.pdf#page=2)
+
+### Młodzicy lepsi od seniorów
+
+W 1981 roku piłkarze z Wyczech grali w klasie „A”, w grupie „południe”. 10 maja seniorzy przegrali z Czarnem 1:5 i byli na ósmym miejscu wśród dziesięciu drużyn. Młodzicy tego samego dnia zremisowali z Czarnem 1:1. W tabeli zajmowali piąte miejsce, o jedno wyżej niż rówieśnicy z miasta. Tydzień później seniorzy zremisowali z Debrznem 1:1, a młodzicy przegrali 1:4. [179](http://bibliotekacyfrowa.eu/Content/2174/Image001.pdf#page=12) [180](http://bibliotekacyfrowa.eu/Content/1680/Image001.pdf#page=12)
+
+W czerwcu 1982 roku seniorzy LZS Wyczechy skończyli sezon na ostatnim, dziesiątym miejscu. Młodzicy byli szóści. [181](http://bibliotekacyfrowa.eu/Content/1781/Image001.pdf#page=10)
+
 ### Wyczechy przeciwko reszcie gminy
 
 Latem 1988 roku na boisku w Bińczu rywalizowało dziewięć wsi. Wyczechy wygrały zawody strażackie, a w całym turnieju uplasowały się między Krzemieniewem a Bińczem, na drugim miejscu. Gazeta odnotowała nawet rozstrzygnięcie meczu Wyczech z reprezentacją pozostałych miejscowości. Po rzutach karnych wygrała reszta gminy. [101](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8)
@@ -882,11 +890,15 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **18 VIII 1977** — Żniwa brygady Jerzego Drozda podczas wizyty Gierka i Pińkowskiego w regionie. [97](https://www.wbc.poznan.pl/Content/567701/PDF/GW_1977_Wyd.A_0187.pdf#page=1)
 
+**V 1981** — Seniorzy i młodzicy z Wyczech grają w klasie „A”. [179](http://bibliotekacyfrowa.eu/Content/2174/Image001.pdf#page=12)
+
 **1982** — Pierwsza msza w kościele urządzonym w dawnym domu. [84](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze)
 
 **1984** — Dyrektor PGR mówi o remoncie pałacu w Wyczechach. [99](https://bibliotekacyfrowa.eu/Content/1814/Image001.pdf#page=7)
 
 **VIII 1988** — Prasa opisuje zwycięstwo OSP Wyczechy na turnieju w Bińczu. [101](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8)
+
+**II 1989** — Dyrektorzy PGR z całego województwa spotykają się w Wyczechach. [182](http://bibliotekacyfrowa.eu/Content/2104/Image001.pdf#page=2)
 
 **1992** — Karta cmentarza wspomina sześć nagrobków i starą lipę. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html)
 
@@ -1717,6 +1729,18 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 178. [„Zbliżenia” nr 27 (179) z 7 VII 1983 r.](http://bibliotekacyfrowa.eu/Content/1717/Image001.pdf#page=5) · PL  
    S. 5: dzień otwartych drzwi w stacjach i ośrodkach rolniczych, wśród nich stacja oceny odmian w Wyczechach. — Odczyt ze skanu · XII 2026
+
+179. [„Parada tabel”, „Zbliżenia” nr 22 z maja 1981 r.](http://bibliotekacyfrowa.eu/Content/2174/Image001.pdf#page=12) · PL  
+   S. 12: wyniki z 10 V 1981 r. i tabele klasy „A”, grupa „południe”, seniorzy i młodzicy. — Odczyt ze skanu · XII 2026
+
+180. [„Rozgrywki z 17 maja”, „Zbliżenia” nr 23 z czerwca 1981 r.](http://bibliotekacyfrowa.eu/Content/1680/Image001.pdf#page=12) · PL  
+   S. 12: wyniki i czołówka klasy „A”, grupa Południe. — Odczyt ze skanu · XII 2026
+
+181. [„Piłkarskie obrachunki”, „Zbliżenia” nr 19 z czerwca 1982 r.](http://bibliotekacyfrowa.eu/Content/1781/Image001.pdf#page=10) · PL  
+   S. 10: tabele klasy A po zakończeniu rozgrywek, seniorzy i młodzicy, grupa południe. — Odczyt ze skanu · XII 2026
+
+182. [„Z regionu”, „Zbliżenia” nr 6 (470) z lutego 1989 r.](http://bibliotekacyfrowa.eu/Content/2104/Image001.pdf#page=2) · PL  
+   S. 2: spotkanie dyrektorów przedsiębiorstw rolnych województwa słupskiego w PGR Wyczechy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
