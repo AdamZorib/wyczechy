@@ -536,6 +536,8 @@ Po wojnie gospodarstwa wokół Czarnego podlegały komendanturze w Wyczechach. W
 
 Koniec wojny oznaczał rozpad dawnej wspólnoty i napływ polskich rodzin. Powiatowe dokumenty dotyczące osadnictwa gromadził między innymi oddział Państwowego Urzędu Repatriacyjnego w Człuchowie. Dla samej wsi drugim miejscem poszukiwań są akta powojennej gminy Łoża, przechowywane w Słupsku. Dopiero zestawienie tych archiwaliów z relacjami rodzinnymi pozwoliłoby przypisać nazwiska pierwszych osadników konkretnym domom. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [43](https://www.szukajwarchiwach.gov.pl/de/zespol/-/zespol/68299) [44](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/76970)
 
+Dla samej wsi nie znamy liczb, ale znamy je dla powiatu. We wrześniu 1945 roku były w nim 5732 gospodarstwa do 100 hektarów, a osadnicy zajęli 2325. 15 stycznia 1946 roku do wysiedlenia przeznaczono 23 639 Niemców, z tego 18 208 na wsi. [176](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) W marcu 1947 roku zostało ich w powiecie około 14 tysięcy. [177](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520)
+
 W 1947 roku do powiatu człuchowskiego przywieziono 1662 rodziny ukraińskie, wysiedlone przymusowo z południowo-wschodniej Polski w ramach akcji „Wisła”. Starostwo spisało wsie, w których je osiedlono, według stanu z 14 września 1947 roku. Wyczech w tym wykazie nie ma. Przypis wyjaśnia, że pominięto miejscowości nieobjęte tym osadnictwem. Do tego dnia najpewniej nie skierowano więc tu rodzin z tej akcji. Nie jest to jednak dowód, bo małe osady mogły być liczone razem z większą wsią. Późniejszych przeprowadzek wykaz nie obejmuje. [157](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=11)
 
 Po nazwie Geglenfelde miał przyjść przejściowy **Adamów**. Tak podaje opracowanie gminne; w urzędowych drukach z lat 1947–1948 tej nazwy nie znaleźliśmy. Pierwszą znaną nam urzędową publikacją nazwy Wyczechy jest „Szczeciński Dziennik Wojewódzki” z **28 kwietnia 1947 roku**. W ogłoszeniu z 6 marca, pod numerem 26 wykazu wsi powiatu człuchowskiego, stoi: Wyczechy, -chów, wyczeski, dawniej Geglenfelde. Rozporządzenie ministrów z 9 grudnia 1947 roku, ogłoszone w „Monitorze Polskim” 12 lutego 1948 roku, powtórzyło tę nazwę. Opracowanie gminne datuje jej używanie na 1946 rok. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [75](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [45](https://monitorpolski.gov.pl/M1948014005501.pdf#page=4)
@@ -1702,6 +1704,12 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 175. [Walther Maas, Mittelalterliche und spätere Siedlungsräume. Dargestellt am Schlochauer Land, 1956](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=390) · DE  
    „Zeitschrift für Ostforschung” 5, s. 367, 369 i 374: „Geglenfelde 14. Jh. […] 1511 wüst, Neugründung 16. Jh.” Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+176. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 4, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) · DE  
+   S. 189, dokument 61b: Niemcy przeznaczeni do wysiedlenia w powiecie, 15 I 1946 r. S. 138, przypis 3: raport Jana Krupińskiego z września 1945 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+177. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 3, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520) · DE  
+   S. 512, dokument 232: plan wysiedleń z 12 marca 1947 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
