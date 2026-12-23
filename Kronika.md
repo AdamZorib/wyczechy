@@ -275,6 +275,8 @@ W tym samym miesiącu urząd ogłosił zmianę w okręgu stanu cywilnego. Zastę
 
 Spis z grudnia 1885 roku pokazał, jak różniło się życie po obu stronach administracyjnej granicy. Gmina wiejska miała 183 hektary, majątek 490. W gminie na 14 budynków mieszkalnych przypadały 82 osoby, wszystkie wyznania ewangelickiego. W majątku w ośmiu takich budynkach spisano aż 152 osoby, w tym ośmioro katolików. Średnio na jeden budynek przypadało tu dziewiętnaście osób, we wsi niespełna sześć. W obrębie jednego domu mogło mieszkać kilka rodzin. [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) Z gminy nikt nie wyjeżdżał na lato „na saksy”, do pracy przy burakach w Saksonii. Tak podaje książka z 1890 roku. Majątku w tabeli nie znaleźliśmy. [186](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
+W 1890 roku było ich trochę mniej: 76 w gminie i 142 w majątku. Gmina nadal była w całości ewangelicka, a przy dworze mieszkało dwunastu katolików. [189](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
+
 ### Autor urodzony w Geglenfelde
 
 25 stycznia 1873 roku urodził się tu Hermann Döring. Wydał podręcznik do egzaminów dla urzędników policji i administracji, w 1905 roku dramat „Miranda”, a rok później sztukę „Die Klosterglocke”. Kalendarz literacki z początku XX wieku podaje jego adres w podberlińskim Friedenau. Kim byli rodzice i jak długo rodzina mieszkała we wsi, nie ustalono. [111](https://archive.org/details/kurschnersdeutsc2230unse_3/page/n197/mode/1up)
@@ -825,6 +827,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1887** — Mackensen kupuje majątek. Latem przez wieś przejeżdża botanik Caspary. [26](https://archive.org/details/bc.wbp.lodz.pl.Deutsche_Lodzer_Zeitung_1915_nr275a_48713/page/n4/mode/1up) [22](https://upload.wikimedia.org/wikipedia/commons/2/2e/Schriften_der_physikalisch-%C3%B6konomischen_Gesellschaft_zu_K%C3%B6nigsberg_in_Pr._Jg._29%2C_1888_%28IA_schriftenderphys29phys%29.pdf#page=103)
 
 **V 1890** — Śmierć radcy Ludwiga Mackensena. [26](https://archive.org/details/bc.wbp.lodz.pl.Deutsche_Lodzer_Zeitung_1915_nr275a_48713/page/n4/mode/1up) [66](https://archive.org/details/jbc.bj.uj.edu.pl.0225_NDIGCZAS042923_110225372)
+
+**1 XII 1890** — Spis: 76 osób w gminie i 142 w majątku. [189](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
 
 **1897–1898** — Otwarcie punktu pocztowego, później zmiana rewiru doręczeń. [23](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_062_264064/page/n1/mode/1up) [24](https://pbc.gda.pl/Content/75781/Nr_18.pdf#page=3)
 
@@ -1777,6 +1781,9 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 188. [Ks. Jakub Fankidejski, Utracone kościoły i kaplice w dzisiejszej dyecezyi chełmińskiej](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) · PL  
    Pelplin 1880, s. 335, „Kościół w Łozie”, z przypisem 4 do wizytacji Trebnica z 1653 roku. Tam zdanie o zborze w „Gilgenfeldzie”. — Odczyt ze skanu · XII 2026
+
+189. [Stefan Ramułt, Statystyka ludności kaszubskiej](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) · PL  
+   Kraków 1899, s. 173 i 178. Geglenfelde, wieś i obwód dworski. Liczby ze spisu z 1 grudnia 1890 roku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
