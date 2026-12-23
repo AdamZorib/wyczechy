@@ -1703,13 +1703,13 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
    S. 128, poz. 464: „Geglenfelde”, właściciel „F. v. Manteuffel”, 13 włók, 98 mieszkańców. S. 25: rodzina właściciela. Praca na podstawie odpisów katastru z lat 1772–1773, bo oryginałów autor nie miał. — Odczyt ze skanu · XII 2026
 
 175. [Walther Maas, Mittelalterliche und spätere Siedlungsräume. Dargestellt am Schlochauer Land, 1956](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=390) · DE  
-   „Zeitschrift für Ostforschung” 5, s. 367, 369 i 374: „Geglenfelde 14. Jh. […] 1511 wüst, Neugründung 16. Jh.” Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   „Zeitschrift für Ostforschung” 5, s. 367, 369 i 374: „Geglenfelde 14. Jh. […] 1511 wüst, Neugründung 16. Jh.” — Odczyt ze skanu · XII 2026
 
 176. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 4, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) · DE  
-   S. 189, dokument 61b: Niemcy przeznaczeni do wysiedlenia w powiecie, 15 I 1946 r. S. 138, przypis 3: raport Jana Krupińskiego z września 1945 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 189, dokument 61b: Niemcy przeznaczeni do wysiedlenia w powiecie, 15 I 1946 r. S. 138, przypis 3: raport Jana Krupińskiego z września 1945 r. — Odczyt ze skanu · XII 2026
 
 177. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 3, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520) · DE  
-   S. 512, dokument 232: plan wysiedleń z 12 marca 1947 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 512, dokument 232: plan wysiedleń z 12 marca 1947 r. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
