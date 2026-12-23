@@ -102,7 +102,7 @@ Pierwsze słowa następnego wpisu w rejestrze z 1570 roku pozwalają odczytać z
 
 Ernst Bahr, rekonstruując granice dekanatów, zaliczył Wyczechy i Raciniewo do Łoży zarówno w 1570, jak i w 1653 roku. Dla roku 1570 powołał jednak stronę rejestru z wpisami Łoży i Raciniewa, a wpis Wyczech stoi kilka stron wcześniej i mówi o własnym kościele. Najpewniej więc w 1570 roku Wyczechy miały jeszcze własny kościół, a do Łoży należały dopiero w 1653. W rejestrze podatkowym z 1682 roku, który Bahr streszcza, Geglenfelde stoi wśród wsi szlacheckich okręgu człuchowskiego. [7](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=158) [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
 
-Pozostaje pytanie o tutejszy kościół ewangelicki. Według badań Aleksandra Klempa powstał pod koniec XVI albo w pierwszej połowie XVII wieku i zanikł po 1653 roku. Słownik geograficzny w haśle o Łoży przekazuje, że Raciniewo i „Gilgenfeld” dawały dawniej proboszczowi w Łoży tacę, ale w Gilgenfeldzie „luterscy mieszkańcy zbór sobie wystawili i nie chcieli dla tego nic płacić”. Nie wiadomo, czy zbór stał dokładnie tam, gdzie poprzednia świątynia. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [63](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/763)
+Pozostaje pytanie o tutejszy kościół ewangelicki. Według badań Aleksandra Klempa powstał pod koniec XVI albo w pierwszej połowie XVII wieku i zanikł po 1653 roku. Słownik geograficzny w haśle o Łoży przekazuje, że Raciniewo i „Gilgenfeld” dawały dawniej proboszczowi w Łoży tacę, ale w Gilgenfeldzie „luterscy mieszkańcy zbór sobie wystawili i nie chcieli dla tego nic płacić”. Zdanie pochodzi z książki księdza Jakuba Fankidejskiego z 1880 roku. Powołał się on na wizytację z 1653 roku, więc zbór stał już najpewniej wtedy. [188](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) Nie wiadomo, czy dokładnie tam, gdzie poprzednia świątynia. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [63](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/763)
 
 Historyk Lech Łbik datuje budowę na drugą połowę XVI wieku. Zalicza Wyczechy do osiemnastu miejscowości powiatu, w których luteranie wznieśli wtedy nowe kościoły. [160](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_13_242955/page/n68/mode/1up)
 
@@ -762,6 +762,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1653** — Według Bahra Wyczechy i Raciniewo należą do Łoży. [7](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=158)
 
+**1653** — Według wizytatora mieszkańcy mają własny zbór i nie chcą płacić proboszczowi w Łoży. [188](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155)
+
 **1718** — Według opracowań Piotr Ewald kupuje majątek od siostry. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/)
 
 **8 VI 1718** — Piotr Ewald Manteuffel-Kiełpiński zawiera ugodę z wdową po poprzednim właścicielu. [183](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=460)
@@ -1116,7 +1118,7 @@ Tych rzeczy nie udało się ustalić albo znamy je tylko z drugiej ręki. Każda
 
 4. Szkoła. Wiechę potwierdza grudniowy numer gazety z 1937 roku. Kiedy rozpoczęto naukę? W Pile warto sprawdzić teczki 5527 i 5528, zwłaszcza protokół odbioru. Osobną kwestią pozostaje data otwarcia powojennej szkoły z halą. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112) [91](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/16659647) [92](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/16659676) [93](https://bibliotekacyfrowa.pl/Content/13884/PDF/document.pdf#page=12) [4](https://czarne.pl/solectwo-wyczechy-loza.html)
 
-5. Zbór luterański. Słownik geograficzny odsyła do książki ks. Fankidejskiego o utraconych kościołach, s. 335. Bahr powołuje wizytację z 1653 roku w „Fontes”, z. 11–15, s. 84. Żadnej z tych pozycji nie otwarto. [63](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/763) [7](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=158)
+5. Zbór luterański. Słownik geograficzny odsyła do książki ks. Fankidejskiego o utraconych kościołach, s. 335. Bahr powołuje wizytację z 1653 roku w „Fontes”, z. 11–15, s. 84. Książkę przeczytaliśmy, zdanie o zborze jest w niej oparte na tej samej wizytacji. [188](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) Samej wizytacji nie otwarto. [63](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/763) [7](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=158)
 
 6. Clawko. Czy odbiorca nadania z 1360 roku i Claws wymieniony w dokumencie dla Klausfelde to jedna osoba? Sam Panske miał wątpliwości. Warto porównać obie edycje z materiałem zebranym przez Klemensa Bruskiego, s. 259–260. [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [3](https://zapiskihistoryczne.pl/files/issues/f2de2d610f5c6ddbed0be3d3c433cdf8_ZH_2018_83-2_06_Dlugokecki_Siminski_N.pdf#page=18) [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=55)
 
@@ -1772,6 +1774,9 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 187. [Lista szlachty składającej hołd w 1772 roku](https://www.digitale-sammlungen.de/de/view/bsb11825837?page=60) · DE  
    Vierteljahrsschrift für Wappen-, Siegel- und Familienkunde, t. 20, 1892, s. 52, nr 119. Mocodawca: „von Manteuffel-Kielpinski, Franz, Landgerichts-Assessor von Schlochau (W.: Rogala)”. Pełnomocnik: Franz Ewald auf Elsenau. — Odczyt ze skanu · XII 2026
+
+188. [Ks. Jakub Fankidejski, Utracone kościoły i kaplice w dzisiejszej dyecezyi chełmińskiej](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) · PL  
+   Pelplin 1880, s. 335, „Kościół w Łozie”, z przypisem 4 do wizytacji Trebnica z 1653 roku. Tam zdanie o zborze w „Gilgenfeldzie”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
