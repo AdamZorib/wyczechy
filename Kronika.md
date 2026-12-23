@@ -687,7 +687,7 @@ Od 2011 roku oczyszczalnię prowadziła gminna spółka. Przejęła ją od Spó�
 
 ### Czy Wyczechy i Łoża miały się rozdzielić
 
-Jesienią 2024 roku mieszkańcy wspólnego sołectwa wypowiadali się w konsultacjach o utworzeniu dwóch osobnych jednostek. Wniosek w tej sprawie złożono w lipcu. Konsultacje odbyły się 29 października. Według Weekend FM padły 42 głosy za podziałem i 36 przeciw, a frekwencja wyniosła 13,5 procent. Protokół sesji podaje liczby osobno dla każdej wsi: w Łoży głosowały 24 osoby z 72 uprawnionych, w Wyczechach 58 z 536. [52](https://bip.czarne.pl/dokumenty/7855) [53](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5) [54](https://weekendfm.pl/?n=120540&slug=wyczechy-i-oza-w-gminie-czarne-nadal-beda-tworzyc-jedno-soectwo-radni-nie-zgodzili-sie-na-podzia)
+Jesienią 2024 roku mieszkańcy wspólnego sołectwa wypowiadali się w konsultacjach o utworzeniu dwóch osobnych jednostek. Wniosek w tej sprawie złożono w lipcu. Konsultacje odbyły się 29 października. Według Weekend FM padły 42 głosy za podziałem i 36 przeciw, a frekwencja wyniosła 13,5 procent. Protokół sesji podaje liczby osobno dla każdej wsi: w Łoży głosowały 24 osoby z 72 uprawnionych, w Wyczechach 58 z 536. To razem 82 osoby, a głosów za i przeciw było 78. Skąd różnica, źródła nie mówią. [52](https://bip.czarne.pl/dokumenty/7855) [53](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5) [54](https://weekendfm.pl/?n=120540&slug=wyczechy-i-oza-w-gminie-czarne-nadal-beda-tworzyc-jedno-soectwo-radni-nie-zgodzili-sie-na-podzia)
 
 13 czerwca 2025 roku na sesji Rady Miejskiej dyskutowano między innymi o tym, kiedy nowe sołectwa mogłyby skorzystać z funduszu sołeckiego. Dziesięcioro radnych sprzeciwiło się uchwale, dwoje wstrzymało się od głosu. Wyczechy i Łoża pozostały razem. [53](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5) [54](https://weekendfm.pl/?n=120540&slug=wyczechy-i-oza-w-gminie-czarne-nadal-beda-tworzyc-jedno-soectwo-radni-nie-zgodzili-sie-na-podzia)
 
@@ -1028,7 +1028,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **Przytarscy** — Według opracowań kupili dobra w 1804 roku.
 
-**Rieck** — Właściciel dóbr, pierwszy naczelnik okręgu Loosen i urzędnik stanu cywilnego. Zmarł przed listopadem 1884.
+**Rieck** — Właściciel dóbr, pierwszy naczelnik okręgu Loosen i urzędnik stanu cywilnego. Zmarł przed 21 listopada 1884.
 
 **Rieck, Anna z domu von Zitzewitz** — O jej śmierci pisała gazeta w lutym 1880 roku.
 
