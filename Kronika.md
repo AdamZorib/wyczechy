@@ -645,6 +645,8 @@ Wyczechy mają dziś kościół filialny pod wezwaniem Podwyższenia Krzyża Św
 
 Historia sołectwa umieszcza powstanie placówki oceny odmian w latach siedemdziesiątych. Sama stacja w Karzniczce prowadzi swój kalendarz dokładniej. Wskazuje **1965 rok** jako początek stacji w Wyczechach, podlegającej wtedy Kisielicom. Kolejne zmiany organizacyjne datuje na lata 1975, 1982 i 1993. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [48](https://karzniczka.coboru.gov.pl/rys_hist)
 
+W ostatnią niedzielę czerwca 1983 roku stację w Wyczechach mógł obejrzeć każdy. W całym województwie słupskim był to dzień otwartych drzwi w stacjach doświadczalnych i wzorowych gospodarstwach. [178](http://bibliotekacyfrowa.eu/Content/1717/Image001.pdf#page=5)
+
 Od 2000 roku placówka podlega Karzniczce. W 2005 roku nosiła nazwę Punktu Doświadczalnego Oceny Odmian, a w 2011 roku uzyskała formę Zakładu Doświadczalnego Oceny Odmian. Co się pod tą nazwą kryje, można było zobaczyć 31 maja 2025 roku podczas Dni Pola. Na poletkach ze zbożami ozimymi, rzepakiem i kukurydzą porównywano odmiany, nawożenie, ochronę roślin i techniki siewu. [48](https://karzniczka.coboru.gov.pl/rys_hist) [55](https://karzniczka.coboru.gov.pl/wydarzenia/2025/20250531)
 
 ### Co zostało z parku i cmentarza
@@ -1712,6 +1714,9 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 177. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 3, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520) · DE  
    S. 512, dokument 232: plan wysiedleń z 12 marca 1947 r. — Odczyt ze skanu · XII 2026
+
+178. [„Zbliżenia” nr 27 (179) z 7 VII 1983 r.](http://bibliotekacyfrowa.eu/Content/1717/Image001.pdf#page=5) · PL  
+   S. 5: dzień otwartych drzwi w stacjach i ośrodkach rolniczych, wśród nich stacja oceny odmian w Wyczechach. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
