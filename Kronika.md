@@ -170,6 +170,8 @@ Czytając od nazwy ku prawej krawędzi, można przejść od rodzaju osady przez 
 
 Według tych samych opracowań w 1804 roku Manteufflowie-Kiełpińscy sprzedali dobra Przytarskim. W pruskim wykazie takiego nazwiska w okolicy nie ma. Sąsiednie Raciniewo należało wcześniej do Przywidzkich i być może to ich nazwisko zniekształcono. W 1789 roku miał je już jednak baron von Mehling. To przypuszczenie, które rozstrzygnie dopiero księga gruntowa. Związek z Łożą przeżył tę sprzedaż. Jeszcze w połowie XIX wieku obie miejscowości występowały razem na jednym dokumencie kredytowym. O jego istnieniu dowiadujemy się, ponieważ spłonął. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [9](https://zamkilubuskie.pl/wyczechy-geglenfelde/) [90](https://adamzorib.github.io/raciniewo/) [14](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS018713_67332498/page/n3/mode/1up)
 
+Układ wsi z tego czasu znamy z mapy zmierzonej w latach 1796–1802. Kilka czworoboków zabudowy tworzy zwartą grupę, a dwór stoi od zachodu. Kościoła nie ma. Trakt z Czarnego do Człuchowa mija wieś od północy. Między Wyczechami a Łożą stał wiatrak. [243](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [Starą mapę można nałożyć na dzisiejsze zdjęcie](https://adamzorib.github.io/czarne/okolica-1800.html#wyczechy).
+
 ### Wojsko w okolicy, 1807 i 1813
 
 W lutym 1807 roku wojska Napoleona ciągnęły pod Gdańsk. Dywizja z Badenii szła ze Szczecinka przez Człuchów i Chojnice, a przed nią legia złożona z Polaków. Badeński generał von Cloßmann skarżył się na legię. Pisał, że tam, skąd odchodzi, zostają tylko ślady spustoszenia. Na nocleg wojsko schodziło nieraz trzy, cztery godziny w bok od rozjeżdżonej drogi. [138](https://archive.org/details/bub_gb_QuugAAAAMAAJ/page/n46/mode/1up)
@@ -2134,6 +2136,9 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 242. [Karl Kasiske, Ordenskomturei Schlochau](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) · DE  
    Elbing 1937, s. 3–12 i 20–29. Kasztelania szczycieńska i zakładanie wsi. Autor chwali Zakon, bierzemy z książki tylko fakty. — Odczyt ze skanu · XII 2026
+
+243. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · DE  
+   Mapa 1∶150 000 z pomiarów w latach 1796–1802, rytowana w Berlinie w 1806 roku. Egzemplarz ze zbioru Davida Rumseya w serwisie Mapster. Plik ma 38 MB. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
