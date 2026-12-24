@@ -506,6 +506,8 @@ Pola wokół Wyczech obsiewano żytem i owsem. Osobną gałęzią produkcji był
 
 Wyczechy leżą w całości na arkuszu 2368 Ruthenberg. Na wydaniu z uzupełnieniami z 1935 roku napis „Gut”, majątek, stoi po zachodniej stronie zabudowy, a skrót „Denkm.”, pomnik, przy północnym skrzyżowaniu. Staw widać w południowo-wschodniej części wsi. Cmentarz zaznaczono około trzystu metrów dalej na południe, przy drodze do Raciniewa. Sąsiedni arkusz 2367 Hammerstein zaczyna się dopiero na zachód od wsi i obejmuje Czarne. [39](http://igrek.amzp.pl/details.php?id=7233) [38](https://www.deutschefotothek.de/documents/obj/71052489/df_dk_0010001_2368) [37](http://igrek.amzp.pl/TK25_2367)
 
+W 2009 roku stał we wsi inny pomnik, już polski. To kamień z napisem „Tym, którzy przywrócili naszą ziemię macierzy”. Kto go postawił i kiedy, nie wiemy. Nie wiemy też, czy stoi tam, gdzie pomnik z mapy. [248](http://westernpomerania.com.pl/gm-Czarne-590+/Wyczechy-1208+1122)
+
 ![Geglenfelde na arkuszu 2368](assets/wies35.webp)
 
 Majątek po zachodniej stronie, pomnik przy skrzyżowaniu na północy, staw w południowo-wschodniej części zabudowy, cmentarz z krzyżykami przy drodze na południe. [39](http://igrek.amzp.pl/details.php?id=7233)
@@ -538,7 +540,7 @@ Prawie wszyscy żyli obok jednego dużego majątku. Do dworu należało 79 proce
 
 ### Jeńcy ze Stalagu II B
 
-Od października 1939 roku do pracy w majątku skierowano około stu jeńców wojennych ze Stalagu II B Hammerstein w Czarnem. Początkowo byli to Polacy, później pracowali tu także jeńcy innych narodowości. Opracowanie gminne, jedyne źródło tych wiadomości, datuje odzyskanie przez nich wolności na luty 1945 roku. Atlas cmentarzy ewangelickich podaje osobno, że pracowało tu 24 Polaków wywiezionych na roboty przymusowe. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html)
+Od października 1939 roku do pracy w majątku skierowano około stu jeńców wojennych ze Stalagu II B Hammerstein w Czarnem. Początkowo byli to Polacy, później pracowali tu także jeńcy innych narodowości. Opracowanie gminne, jedyne źródło tych wiadomości, datuje odzyskanie przez nich wolności na luty 1945 roku. Atlas cmentarzy ewangelickich podaje osobno, że pracowało tu 24 Polaków wywiezionych na roboty przymusowe. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) Zobacz też, [gdzie jeszcze pracowali jeńcy](https://adamzorib.github.io/czarne/jency.html).
 
 W porównaniu ze skalą przedwojennej wsi była to duża grupa. Nie zachowała się w wykorzystanym opisie lista nazwisk, numer komanda ani wskazanie budynku, w którym jeńców zakwaterowano. Fotografia stawu również nie daje podstaw do rozpoznania miejsca ich pobytu. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [41](https://archive.org/details/rcin.org.pl.WA51_169630_PANBKS233-r1940_Gro-deutschland-in-_153506/page/n69/mode/1up) [35](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
 
@@ -2163,6 +2165,9 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 247. [„Der Kreis Schlochau”, Kilonia 1976, opis wsi](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers) · DE  
    Książka dawnych mieszkańców powiatu, opracowanie Manfred Vollack i Heinrich Lemke, za stroną Heimatkreis Schlochau. Hasło Geglenfelde: obszar gminy, udział dworu, gospodarstwa domowe. Rok danych najpewniej 1939. — Opracowanie wtórne · XII 2026
+
+248. [Wyczechy w serwisie Western Pomerania](http://westernpomerania.com.pl/gm-Czarne-590+/Wyczechy-1208+1122) · PL  
+   Zdjęcia i opis kamiennego pomnika, 30 IV 2009 r., autorka Beata Zbonikowska. — Strona internetowa · XII 2026
 
 ## O opracowaniu
 
