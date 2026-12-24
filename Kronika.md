@@ -550,6 +550,10 @@ Ten zapis wskazuje, że większość mieszkańców wyjechała najpewniej przed 1
 
 Radzieckie natarcie dotarło w te strony pod koniec miesiąca. 25 lutego o jedenastej radziecki 3. gwardyjski korpus pancerny generała Panfiłowa uderzył na północ, w kierunku Geglenfelde i Fernheide. Tak piszą zgodnie marszałek Rokossowski i autorzy radzieckiego opracowania operacji. Według obu relacji do czternastej czołówki doszły na linię Elsenau–Bärenhütte. W natarciu na Czarne grupa żołnierzy 577. pułku piechoty jechała na działach samobieżnych drogą od strony Geglenfelde. Żaden z tych opisów nie podaje, kiedy zajęto samą wieś ani co stało się z ludźmi, którzy w niej zostali. [121](http://militera.lib.ru/h/zavialov_kalyadin/04.html) [122](http://militera.lib.ru/memo/russian/rokossovsky/23.html)
 
+Więcej podały dopiero powojenne gazety. W 1985 roku pułkownik rezerwy Henryk Czeponko opisał w „Głosie Pomorza” drogę czołgów. Na Wyczechy i dalej na Drzonowo szła 18. Gwardyjska Brygada Pancerna. Jej czołowy oddział dziewięć razy trafił w lasach na zaminowane zapory ze ściętych drzew. Pod Drzonowem był o północy. [235](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324)
+
+Piętnaście lat wcześniej „Głos Słupski” wydrukował kalendarz zajęcia miejscowości, ułożony na podstawie dwóch książek o wojnie. Wyczechy stoją w nim pod datą 26 lutego. Redakcja uprzedziła, że daty w opisach bywają różne. [236](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Obie wiadomości mogą być prawdziwe. Czołgi mogły przejechać 25 lutego, a piechota zająć wieś nazajutrz. To nasze odczytanie, żaden autor tak tego nie ujął. Co stało się z ludźmi, nadal nie wiemy.
+
 Walki pod Olszanowem i Bińczem opisuje, ze źródłami, Kronika Bińcza. [88](https://adamzorib.github.io/bincze/)
 
 ## 1945–2026 · Z Adamowa do Wyczech
@@ -595,6 +599,8 @@ W sierpniu 1953 roku w gospodarstwach zespołu pracowali junacy z województwa �
 
 Zespół PGR w Wyczechach miał w spisie telefonów na rok 1954 własną centralę, pod numerem 13 w sieci Czarnego. Pod tym samym hasłem wpisano trzy gospodarstwa: Idaszewo pod numerem 9, „Sokole 2” pod 17 i „Sokole 1” pod 19. Drugi telefon zespołu, numer 2, był w sieci Domisławia. Osobnej sieci Wyczechy nie miały. Spis mówi tylko o tym, kto miał telefon, a nie o wszystkim, co działało we wsi. [158](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up)
 
+Jednym z pierwszych dyrektorów był Jan Ziemiński, który przyjechał na Pomorze z Lubelskiego. Po trzydziestu latach wspominał, że gospodarstwo miało wtedy ponad dziesięć tysięcy hektarów, a warunki były ciężkie. „Nikt nie pytał wtedy, za ile i dlaczego”, mówił. W styczniu 1955 roku przeniósł się do Barwic. [237](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3325)
+
 W 1948 roku Wyczechy były jedną z gromad w gminie Łoża. Uchwałą z 5 października 1954 roku Wojewódzka Rada Narodowa w Koszalinie utworzyła gromadę Wyczechy z siedzibą gromadzkiej rady narodowej w Wyczechach. Weszły do niej dotychczasowe gromady Wyczechy, Nadziejewo, Raciniewo, Łoża i Zalesie. Z końcem 1959 roku doszła Biernatka, przeniesiona z gromady Bińcze. Nazwa „gromada” pozostała w obiegu, lecz zmieniły się zarówno jej granice, jak i zadania. [46](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18) [76](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [77](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106109977) [47](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=6)
 
 ![Gromada Wyczechy w uchwale z 5 października 1954 roku](assets/gromada54.webp)
@@ -622,6 +628,8 @@ Uchwałami z 29 września 1971 roku zniesiono gromady Sierpowo i Wyczechy i utwo
 W 1972 roku w gospodarstwie w Wyczechach postawiono dom dla ośmiu rodzin. Budowało go przedsiębiorstwo z Człuchowa. Rok później dostało za niego drugie miejsce w wojewódzkim konkursie na najstaranniej wykonany budynek mieszkalny. [205](https://bibliotekacyfrowa.eu/Content/72825/PDF/78876.pdf#page=7)
 
 Wiosną 1973 roku reporterzy objeżdżali województwo i oglądali porządki. Zatrzymali się w Wyczechach. Zobaczyli świeżo pomalowane, kolorowe płoty. Wielu rolników malowało też okiennice i poprawiało dachy. [204](https://bibliotekacyfrowa.eu/Content/72524/PDF/78660.pdf#page=6)
+
+W niedzielę 8 kwietnia 1973 roku porządki robiła młodzież. W powiecie pracowało ponad trzydzieści kół młodzieży wiejskiej i klubów sportowych, a wśród nich koło z Wyczech. [241](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72522)
 
 ![Dziewięć sołectw gminy Czarne](assets/gmina72.webp)
 
@@ -681,6 +689,8 @@ Wiosną 1969 roku brygady budowlane z Chojnic stawiały w PGR Wyczechy wypajalni
 
 Gospodarstwo miało też pasiekę. W kwietniu 1969 roku szukało od zaraz pszczelarza do siedemdziesięciu uli. W ogłoszeniu zachęcało, że szkoła, sklep i przystanek PKS są na miejscu. [198](https://bibliotekacyfrowa.eu/Content/69765/PDF/74747.pdf#page=4)
 
+Latem 1969 roku spaliła się wielka stodoła PGR. Robotnicy zobaczyli dym i otworzyli wrota, żeby wyciągnąć młocarnię. Wtedy buchnęły płomienie. Spłonęło kilkadziesiąt ton siana, a stratę oceniono na ponad 200 tysięcy złotych. Prokurator oskarżył dwudziestosześcioletniego zastępcę dyrektora, że kazał zwozić wilgotne siano, choć brygadziści się sprzeciwiali. [239](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70192) Sąd go uniewinnił. Był dopiero stażystą i zastępował chorego dyrektora, a ogień wybuchł w innej części stodoły. [238](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70223)
+
 ### Dlaczego na jednej mapie było osiem tysięcy hektarów
 
 W 1974 roku dziennikarz opisał pięć egzemplarzy tej samej mapy. Jedną powieszono u dyrektora Człuchowskiego Przedsiębiorstwa Rolno-Przemysłowego, cztery u kierowników jego kompleksów. Barwy odróżniały pola gospodarstw państwowych, rolników indywidualnych i Państwowego Funduszu Ziemi. Kompleks prowadzony przez Tadeusza Sroczyńskiego obejmował około ośmiu tysięcy hektarów w różnych miejscowościach. Stąd tak wielka różnica w porównaniu z 641 hektarami użytkowanymi przez PGR w samych Wyczechach trzy lata wcześniej. [96](https://bibliotekacyfrowa.eu/Content/74756/PDF/80266.pdf#page=6) [4](https://czarne.pl/solectwo-wyczechy-loza.html)
@@ -690,6 +700,8 @@ Reportaż rozróżnia to, co już zbudowano, i zamiary dyrekcji. W samych Wyczec
 ### Osiem kombajnów i wizyta z Warszawy
 
 Według gminnej historii Wyczechy odwiedziło czterech ważnych polityków PRL: Edward Gierek, Józef Pińkowski, Piotr Jaroszewicz i Stanisław Gucwa. Dla dwóch z nich znamy datę podróży po gospodarstwach regionu. **18 sierpnia 1977 roku** Edward Gierek i ówczesny sekretarz KC PZPR Józef Pińkowski odwiedzali żniwiarzy. Relacja wydrukowana następnego dnia wymienia Buchowo, Uniechówek i kompleks rolny Wyczechy. Tu osiem kombajnów brygady Jerzego Drozda zbierało zboże na dwustu hektarach. Z tekstu nie wynika, w której wsi leżało pole ani czy goście odwiedzili pałac. Przyjazdy Piotra Jaroszewicza i Stanisława Gucwy do samych Wyczech pozostają do sprawdzenia. [97](https://www.wbc.poznan.pl/Content/567701/PDF/GW_1977_Wyd.A_0187.pdf#page=1) [4](https://czarne.pl/solectwo-wyczechy-loza.html)
+
+Na początku grudnia 1981 roku, kilka dni przed stanem wojennym, o Wyczechach mówiono na naradzie partii w Słupsku. Jeden z mówców opisał „skomplikowaną i konfliktową sytuację społeczną” w tutejszym zakładzie rolnym. [240](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3645) O co był spór, gazeta nie napisała.
 
 ### Gdzie po części, gdzie po pomoc w remoncie
 
@@ -986,6 +998,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **25 II 1945** — Radziecki gwardyjski korpus pancerny naciera w kierunku wsi. [121](http://militera.lib.ru/h/zavialov_kalyadin/04.html) [122](http://militera.lib.ru/memo/russian/rokossovsky/23.html)
 
+**26 II 1945** — Zajęcie wsi według kalendarza z „Głosu Słupskiego”. [236](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+
 **28 IV 1947** — Nazwa Wyczechy w „Szczecińskim Dzienniku Wojewódzkim”. [75](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087)
 
 **12 II 1948** — Nazwa ogłoszona w „Monitorze Polskim”. [45](https://monitorpolski.gov.pl/M1948014005501.pdf#page=4)
@@ -1001,6 +1015,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1954** — Zespół PGR w Wyczechach ma centralę pod numerem 13 w sieci Czarnego. [158](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up)
 
 **5 X 1954** — Uchwała o gromadzie Wyczechy z siedzibą rady we wsi. [76](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+
+**I 1955** — Dyrektor Jan Ziemiński odchodzi z PGR Wyczechy do Barwic. [237](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3325)
 
 **X 1957** — Koło LZS w Wyczechach. [163](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS050988_1957_014/page/n5/mode/1up)
 
@@ -1036,6 +1052,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **20 VII 1969** — Zapowiedziane otwarcie stadionu, basenu, przystanku PKS i sklepu. [200](https://bibliotekacyfrowa.eu/Content/69981/PDF/74830-0001.pdf#page=9)
 
+**lato 1969** — Płonie wielka stodoła PGR z kilkudziesięcioma tonami siana. [239](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70192)
+
 **VII 1970** — Pół miliona złotych dla gromady w ogólnopolskim konkursie na czyny społeczne. [202](https://bibliotekacyfrowa.eu/Content/70522/PDF/76666-0001.pdf#page=1)
 
 **1970** — W Wyczechach leży 357 z 1525 hektarów najlepszej ziemi ornej w powiecie. [233](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
@@ -1053,6 +1071,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **18 VIII 1977** — Żniwa brygady Jerzego Drozda podczas wizyty Gierka i Pińkowskiego w regionie. [97](https://www.wbc.poznan.pl/Content/567701/PDF/GW_1977_Wyd.A_0187.pdf#page=1)
 
 **V 1981** — Seniorzy i młodzicy z Wyczech grają w klasie „A”. [179](http://bibliotekacyfrowa.eu/Content/2174/Image001.pdf#page=12)
+
+**XII 1981** — Na naradzie partii w Słupsku mowa o konflikcie w Zakładzie Rolnym Wyczechy. [240](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3645)
 
 **1982** — Pierwsza msza w kościele urządzonym w dawnym domu. [84](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze)
 
@@ -2086,6 +2106,27 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 234. [Amtsblatt der Regierung zu Marienwerder, okręgi urzędów stanu cywilnego](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) · DE  
    Dodatek nadzwyczajny z 1 X 1874 do nr 39. S. 2, nr 7, Loosen. — Odczyt ze skanu · XII 2026
+
+235. [„Głos Pomorza”, Henryk Czeponko, Pod Białym Borem 25 lutego 1945](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) · PL  
+   25 II 1985, nr 47, s. 3. Drogi natarcia brygad 3. Gwardyjskiego Korpusu Pancernego. Odczyt z tekstu rozpoznanego maszynowo. — Odczyt ze skanu · XII 2026
+
+236. [„Głos Słupski”, kalendarz zajęcia miejscowości w 1945 roku](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+   24 II 1970, nr 55, s. 5. Ułożony na podstawie książek Bolesława Dolaty i Edmunda Kosiarza. Wyczechy pod datą 26 lutego. Odczyt z tekstu rozpoznanego maszynowo. — Odczyt ze skanu · XII 2026
+
+237. [„Głos Pomorza”, Zrozumieć ludzi](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3325) · PL  
+   26 II 1985, nr 48, s. 5. Wspomnienie Jana Ziemińskiego, dyrektora PGR Wyczechy w pierwszej połowie lat pięćdziesiątych. Odczyt z tekstu rozpoznanego maszynowo. — Odczyt ze skanu · XII 2026
+
+238. [„Głos Słupski”, P.o. dyrektora uniewinniony](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70223) · PL  
+   11 II 1970, nr 42, s. 2. Wyrok Sądu Wojewódzkiego w Koszalinie. Odczyt z tekstu rozpoznanego maszynowo. — Odczyt ze skanu · XII 2026
+
+239. [„Głos Słupski”, Niepotrzebny pożar](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70192) · PL  
+   23 I 1970, nr 23, s. 3. Pożar stodoły PGR latem 1969 roku. Odczyt z tekstu rozpoznanego maszynowo. — Odczyt ze skanu · XII 2026
+
+240. [„Głos Pomorza”, relacja z plenum Komitetu Wojewódzkiego PZPR w Słupsku](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3645) · PL  
+   4–6 XII 1981, nr 242, s. 3. Zdanie o zakładzie rolnym w Wyczechach. Odczyt z tekstu rozpoznanego maszynowo. — Odczyt ze skanu · XII 2026
+
+241. [„Głos Słupski”, o niedzieli czynów młodzieży](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72522) · PL  
+   11 IV 1973, nr 101, s. 4. Odczyt z tekstu rozpoznanego maszynowo. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
