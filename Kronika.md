@@ -661,6 +661,8 @@ W lipcu 1985 roku gazeta wydrukowała list mieszkanki Wyczech. Autorka była zł
 
 Młodzi odpowiedzieli po dwunastu dniach. Pisali, że w klubie urządzili bal sylwestrowy, Dzień Kobiet i zajęcia plastyczne dla dzieci, a także turniej wsi. Budowali boisko do siatkówki i kończyli plac zabaw. Przystanek miał stanąć w nowym miejscu, trwały już pomiary. O basenie w wydrukowanych fragmentach listu nie ma ani słowa. [210](https://bibliotekacyfrowa.eu/Content/3520/Image001.pdf#page=10)
 
+Basen był jeszcze na mapie ze stanem na 1986 rok. Mały prostokąt ze skrótem „bas.” leży obok placu sportowego. Dalej widać osiedle bloków, ogródki działkowe i PGR z silosami. [244](https://www.geoportal.gov.pl/pl/dane/mapy/) [Dziś w miejscu basenu rosną drzewa](https://adamzorib.github.io/czarne/rok-1986.html#wyczechy).
+
 ### Do szkoły „bonanzą”
 
 Po przejęciu gruntów od radzieckiej administracji wojskowej w Wyczechach urządzono ośrodek zarządzający okolicznymi majątkami państwowymi. W 1971 roku PGR użytkował tu 641 hektarów. Na rolników indywidualnych przypadało 17 hektarów. Z czasem tutejszy zakład stał się częścią Człuchowskiego Kombinatu Rolnego. W dawnym pałacu pracowali urzędnicy zakładu. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html)
@@ -716,6 +718,8 @@ W 1984 roku dziennikarz „Zbliżeń” zajął się stanem pałacu w Gockowie. 
 W ośrodku zdrowia w Wyczechach przyjmował wtedy lekarz ogólny, ale dentysty nie było. Pod koniec 1984 roku mieszkanka wsi napisała o tym do „Głosu Pomorza”. Prosiła, żeby dentysta przynajmniej dojeżdżał z Człuchowa, bo inaczej pacjenci muszą jechać trzydzieści kilometrów. W lutym przyszła odpowiedź. Szukano kandydata przez ogłoszenia i dawano mieszkanie, ale nikt się nie zgłosił. Dojazdów odmówiono, bo dentystów brakowało wszędzie. [206](https://bibliotekacyfrowa.eu/Content/3321/Image001.pdf#page=5)
 
 W 1985 roku PGR Wyczechy gospodarował na ziemi czterech gmin. Miał własną suszarnię zielonek i zboża oraz mieszalnię pasz, z której korzystali też okoliczni rolnicy. [207](https://bibliotekacyfrowa.eu/Content/3322/Image001.pdf#page=5)
+
+Wodę czerpano z trzech głębokich studni. Pierwszą wywiercono w 1965 roku przy szkole, dwie następne w 1972 i 1975 roku dla PGR. Mają od 35 do 50 metrów. Woda jest tu płytko, osiem metrów pod ziemią. Dwie studnie PGR przejęła potem spółdzielnia mieszkaniowa „Nadzieja”. [245](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0162objasnienia.pdf)
 
 W maju 1985 roku strażacy ochotnicy ćwiczyli na boisku przed gminnymi zawodami. Dzieci pomagały im rozwijać węże. Jednostka liczyła 21 osób, a dowodził nią Piotr Fudala. Od początku roku trzy razy wyjeżdżała do pożarów. Nie miała porządnej remizy, więc postanowiła przerobić na nią starą zlewnię mleka. Strażacy chcieli to zrobić sami, czekali tylko na materiały. [208](https://bibliotekacyfrowa.eu/Content/3395/Image001.pdf#page=8)
 
@@ -1031,6 +1035,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1965** — Powstanie stacji oceny odmian. [48](https://karzniczka.coboru.gov.pl/rys_hist)
 
 **14 VII 1965** — Kierownik szkoły wysyła gazecie monetę z 1754 roku znalezioną na polu w Łoży. [190](https://bibliotekacyfrowa.eu/Content/65836/PDF/72088-0001.pdf#page=1)
+
+**1965** — Głęboka studnia przy szkole. [245](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0162objasnienia.pdf)
 
 **19 IV 1967** — Wyczechy wśród wsi wybranych do rozbudowy usług. [132](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up)
 
@@ -2139,6 +2145,12 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 243. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · DE  
    Mapa 1∶150 000 z pomiarów w latach 1796–1802, rytowana w Berlinie w 1806 roku. Egzemplarz ze zbioru Davida Rumseya w serwisie Mapster. Plik ma 38 MB. — Odczyt ze skanu · XII 2026
+
+244. [Mapa topograficzna 1∶10 000, układ 1965, arkusz Czarne Północne](https://www.geoportal.gov.pl/pl/dane/mapy/) · PL  
+   Główny Urząd Geodezji i Kartografii, stan na 1986 rok według skorowidza map. Oglądana w usłudze przeglądania Geoportalu. — Odczyt ze skanu · XII 2026
+
+245. [Ewa Prussak, Objaśnienia do Mapy hydrogeologicznej Polski 1∶50 000, arkusz Rzeczenica (0162)](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0162objasnienia.pdf) · PL  
+   Państwowy Instytut Geologiczny, Warszawa 2004, tabele 1a, A i B. Rok wiercenia, głębokość i użytkownik każdej studni. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
