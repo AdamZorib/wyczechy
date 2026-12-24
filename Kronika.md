@@ -566,6 +566,8 @@ W 1947 roku do powiatu człuchowskiego przywieziono 1662 rodziny ukraińskie, wy
 
 Po nazwie Geglenfelde miał przyjść przejściowy **Adamów**. Tak podaje opracowanie gminne; w urzędowych drukach z lat 1947–1948 tej nazwy nie znaleźliśmy. Pierwszą znaną nam urzędową publikacją nazwy Wyczechy jest „Szczeciński Dziennik Wojewódzki” z **28 kwietnia 1947 roku**. W ogłoszeniu z 6 marca, pod numerem 26 wykazu wsi powiatu człuchowskiego, stoi: Wyczechy, -chów, wyczeski, dawniej Geglenfelde. Rozporządzenie ministrów z 9 grudnia 1947 roku, ogłoszone w „Monitorze Polskim” 12 lutego 1948 roku, powtórzyło tę nazwę. Opracowanie gminne datuje jej używanie na 1946 rok. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [75](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [45](https://monitorpolski.gov.pl/M1948014005501.pdf#page=4)
 
+Starszej polskiej nazwy najwyraźniej nie znano. W 1920 roku wojskowi kartografowie z Poznania ułożyli skorowidz do polskiej mapy Pomorza. Korzystali ze słowników, starych druków i kartoteki komisji nazw. Przy Geglenfelde zostawili puste miejsce. Oznaczało ono, że polskiej nazwy nie udało się znaleźć albo że jej nie było. [232](https://polona.pl/preview/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc)
+
 ![Wyczechy w wykazie z 1947 roku](assets/nazwa47.webp)
 
 Pozycja 26: nazwa polska, dopełniacz z przymiotnikiem i dawna nazwa niemiecka. Niżej Nadziejewo, Jaromierz i Łoża, zapisana jeszcze jako Łojża. [75](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087)
@@ -637,6 +639,8 @@ Stadion z basenem miano otworzyć w niedzielę 20 lipca 1969 roku o trzeciej po 
 
 W lipcu 1970 roku gromada Wyczechy dostała 500 tysięcy złotych w ogólnopolskim konkursie na czyny społeczne. W województwie koszalińskim startowało 67 gromad i 15 miast. Główna komisja w Warszawie przyznała tu tylko dwie takie nagrody. Drugą wziął Słupsk. Wyczechy nagrodzono za wszystko, co mieszkańcy zrobili razem. Wręczenie wyznaczono na 4 lipca w Urzędzie Rady Ministrów. [202](https://bibliotekacyfrowa.eu/Content/70522/PDF/76666-0001.pdf#page=1)
 
+Skąd taka nagroda, widać w roczniku statystycznym powiatu. W latach 1966–1970 prace społeczne w gromadzie Wyczechy wyceniono na 2 miliony 220 tysięcy złotych. Na jednego mieszkańca wypadło 1370 złotych, najwięcej w powiecie. W poprzednich pięciu latach było to 245 złotych. [233](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) W tę sumę wchodziła praca wszystkich wsi gromady, także Raciniewa, Nadziejewa, Łoży i Biernatki.
+
 W tym samym roku nagrodzono też strażaków. W konkursie na wiejskie zbiorniki z wodą do gaszenia pożarów startowało w województwie 118 jednostek. Prace ochotników z Wyczech gazeta zaliczyła do najlepszych. [203](https://bibliotekacyfrowa.eu/Content/70667/PDF/76887.pdf#page=3)
 
 W lipcu 1985 roku gazeta wydrukowała list mieszkanki Wyczech. Autorka była zła po artykule, w którym chwalono miejscowe koło młodzieży. Przy boisku stała jedna ławka, a ogrodzenie gdzieś zniknęło. Basen, otwarty szesnaście lat wcześniej, zamienił się w śmietnik. Przystanek stał na niebezpiecznym skrzyżowaniu. Dzieci nie miały ani huśtawki, ani piaskownicy. Bilet do objazdowego kina kosztował 80 złotych. [209](https://bibliotekacyfrowa.eu/Content/3510/Image001.pdf#page=8)
@@ -646,6 +650,8 @@ Młodzi odpowiedzieli po dwunastu dniach. Pisali, że w klubie urządzili bal sy
 ### Do szkoły „bonanzą”
 
 Po przejęciu gruntów od radzieckiej administracji wojskowej w Wyczechach urządzono ośrodek zarządzający okolicznymi majątkami państwowymi. W 1971 roku PGR użytkował tu 641 hektarów. Na rolników indywidualnych przypadało 17 hektarów. Z czasem tutejszy zakład stał się częścią Człuchowskiego Kombinatu Rolnego. W dawnym pałacu pracowali urzędnicy zakładu. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html)
+
+Była to najlepsza ziemia w powiecie. Klasy I ani II nie miała tu żadna wieś. Następnej, klasy IIIa, cały powiat miał w 1970 roku 1525 hektarów, z tego 357 w samych Wyczechach. Żadna inna wieś nie miała jej tyle. Miejscowi rolnicy nie uprawiali z tego ani jednego hektara. Ich 17 hektarów to klasy od IVa do VI. [233](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
 
 Według opisu archiwalnego w aktach koszalińskiej delegatury Najwyższej Izby Kontroli z lat 1968–1969 miejscowa szkoła pojawia się obok szkół ze Szczecinka, Czarnego i Człuchowa. Kontrolerów interesowało wychowanie techniczne. To ślad działalności szkoły jeszcze przed budową nowego obiektu z halą sportową, którą opracowanie gminne umieszcza w latach siedemdziesiątych. Szkoła Podstawowa w Wyczechach działa do dziś. W 2017 roku z sześcioletniej stała się ośmioletnią. [49](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/14311644) [4](https://czarne.pl/solectwo-wyczechy-loza.html) [87](https://bip.czarne.pl/dokumenty/3814) [82](https://bip.czarne.pl/pobierz/13669)
 
@@ -1027,6 +1033,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **20 VII 1969** — Zapowiedziane otwarcie stadionu, basenu, przystanku PKS i sklepu. [200](https://bibliotekacyfrowa.eu/Content/69981/PDF/74830-0001.pdf#page=9)
 
 **VII 1970** — Pół miliona złotych dla gromady w ogólnopolskim konkursie na czyny społeczne. [202](https://bibliotekacyfrowa.eu/Content/70522/PDF/76666-0001.pdf#page=1)
+
+**1970** — W Wyczechach leży 357 z 1525 hektarów najlepszej ziemi ornej w powiecie. [233](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
 
 **1971** — 641 ha w PGR i 17 ha u rolników indywidualnych. [4](https://czarne.pl/solectwo-wyczechy-loza.html)
 
@@ -2065,6 +2073,12 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 231. [Jan Korytkowski, Arcybiskupi gnieźnieńscy, t. 1](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109) · PL  
    Poznań 1888, s. 94–95. Dziesięciny arcybiskupa z lat 1510–1511. Wyczech na liście nie ma. — Odczyt ze skanu · XII 2026
+
+232. [Skorowidz polsko-niemiecki i niemiecko-polski miejscowości województwa pomorskiego i w. m. Gdańska](https://polona.pl/preview/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc) · PL  
+   Zakład Kartograficzny Dowództwa Okręgu Generalnego, Poznań 1920, s. 111. Przy Geglenfelde rubryka z polską nazwą jest pusta. — Odczyt ze skanu · XII 2026
+
+233. [Rocznik Statystyczny Powiatu Człuchów 1971](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) · PL  
+   Powiatowy Inspektorat Statystyczny w Człuchowie, rok I. S. 151: ziemia orna według wsi i klas w 1970 roku. S. 72–74 i 109–111: gromada Wyczechy, czyny społeczne. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
