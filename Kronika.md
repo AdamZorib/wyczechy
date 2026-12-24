@@ -14,7 +14,7 @@ Wystarczy wyjechać z Czarnego drogą na Człuchów, by dotrzeć do Wyczech. Dzi
 
 W zamian mieli pełnić jedną służbę zbrojną, w dokumencie *ein platendinst*: stawać na wyprawy, do obrony kraju i do budowy zamków. Wystawca zaznaczył, że ziemia jest tu słaba. Z każdej osadzonej włóki należał się korzec owsa, a na znak zwierzchności co roku funt wosku i fenig koloński albo pięć pruskich. Claws dostał osobno osiem mórg łąki na zakonnej puszczy przy granicy dóbr. Wśród świadków stoi komtur człuchowski Heynrich von Thabach. [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
-Komtur zajął miejsce dawnego kasztelana. Do początku XIV wieku siedział on w Szczytnie i rządził w imieniu pomorskich książąt. Zakon odkupił jego okręg w 1312 roku. Zachodnia granica biegła przypuszczalnie Gwdą, więc ziemia późniejszych Wyczech najpewniej leżała w środku. [242](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) Więcej na stronie [Zanim przyszli Krzyżacy](https://adamzorib.github.io/czarne/kasztelania.html).
+Komtur zajął miejsce dawnego kasztelana. Do początku XIV wieku siedział on w [Szczytnie](https://adamzorib.github.io/szczytno/) i rządził w imieniu pomorskich książąt. Zakon odkupił jego okręg w 1312 roku. Zachodnia granica biegła przypuszczalnie Gwdą, więc ziemia późniejszych Wyczech najpewniej leżała w środku. [242](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) Więcej na stronie [Zanim przyszli Krzyżacy](https://adamzorib.github.io/czarne/kasztelania.html).
 
 ![Przywilej z 5 października 1360 roku](assets/przywilej.webp)
 
