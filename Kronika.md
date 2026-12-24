@@ -257,6 +257,8 @@ W punkcie 112 pogrubiono termin spotkania i dzień ogłoszenia rozstrzygnięcia.
 
 18 czerwca 1874 roku zorganizowano okręg urzędowy Loosen. Pierwszym naczelnikiem został na sześć lat Rieck, właściciel dóbr w Geglenfelde. W styczniu 1876 roku podpisał jako urzędnik stanu cywilnego pierwszy akt w księdze zgonów. Zmarła 86-letnia wdowa po pasterzu; zgon zgłosił jej syn, robotnik, który nie umiał pisać. W listopadzie 1884 roku, po śmierci Riecka, na drugiego zastępcę urzędnika powołano Schmidta, przełożonego obszaru dworskiego w Łoży. [18](https://www.territorial.de/pommern/schlocha/loosen.htm) [19](https://metryki.genealodzy.pl/id5347) [20](https://pbc.gda.pl/Content/76306/Nr_48.pdf#page=2)
 
+Urząd ten działał od 1 października 1874 roku. Tego dnia ogłoszono podział powiatu na okręgi stanu cywilnego. Do okręgu Łoża należały Wyczechy, Raciniewo i Łoża, w każdej z tych wsi osobno gmina i dwór, oraz dwór w Bińczu. Urzędnikiem został Rieck, a zastępować miał go Franz von Zitzewitz z Bińcza. [234](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) Akta spisywał więc właściciel ziemski, i to w Wyczechach, choć okręg nosił nazwę Łoży.
+
 ![Geglenfelde nad aktem nr 1](assets/metryka.webp)
 
 W księdze zgonów USC Łoża z 1876 roku nagłówek pierwszego wpisu wskazuje Wyczechy. Akt podpisał Rieck jako urzędnik stanu cywilnego. [19](https://metryki.genealodzy.pl/id5347)
@@ -919,6 +921,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **25 I 1873** — W Geglenfelde rodzi się Hermann Döring, później autor podręcznika i sztuk. [111](https://archive.org/details/kurschnersdeutsc2230unse_3/page/n197/mode/1up)
 
 **18 VI 1874** — Utworzenie okręgu Loosen z naczelnikiem w Wyczechach. [18](https://www.territorial.de/pommern/schlocha/loosen.htm)
+
+**1 X 1874** — Rusza urząd stanu cywilnego okręgu Łoża. Prowadzi go Rieck, właściciel dóbr w Wyczechach. [234](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
 **1876** — Pierwszy akt w księdze zgonów USC Łoża sporządzono w Wyczechach. Podpisał go Rieck. [19](https://metryki.genealodzy.pl/id5347)
 
@@ -2079,6 +2083,9 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 233. [Rocznik Statystyczny Powiatu Człuchów 1971](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) · PL  
    Powiatowy Inspektorat Statystyczny w Człuchowie, rok I. S. 151: ziemia orna według wsi i klas w 1970 roku. S. 72–74 i 109–111: gromada Wyczechy, czyny społeczne. — Odczyt ze skanu · XII 2026
+
+234. [Amtsblatt der Regierung zu Marienwerder, okręgi urzędów stanu cywilnego](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) · DE  
+   Dodatek nadzwyczajny z 1 X 1874 do nr 39. S. 2, nr 7, Loosen. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
