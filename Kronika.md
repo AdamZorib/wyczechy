@@ -24,9 +24,9 @@ Początek dokumentu nr 76 w edycji Panskego. W trzecim i czwartym wierszu tekstu
 
 Tak nadanie streścił w 1926 roku Friedrich Lorentz. Pisze „Pollnitz” przez dwa „l”, edycja Panskego ma jedno. W drugim zdaniu łączy ostatniego z odbiorców z człowiekiem występującym w dokumencie z 1374 roku. [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=55) [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
-Lorentz zaliczył Geglenfelde do pięciu dóbr w południowo-zachodniej części komturstwa, które jego zdaniem pozostawały w rękach słowiańskich. Obok wymienił Raciniewo. To wniosek badacza; sam przywilej o pochodzeniu odbiorców nie mówi nic. [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=55) [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+Lorentz zaliczył Geglenfelde do pięciu dóbr w południowo-zachodniej części komturstwa, które jego zdaniem pozostawały w rękach słowiańskich. Obok wymienił [Raciniewo](https://adamzorib.github.io/raciniewo/). To wniosek badacza; sam przywilej o pochodzeniu odbiorców nie mówi nic. [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=55) [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
-W gminnym opisie sołectwa zdanie o powstaniu wsi w drugiej połowie XVI wieku sąsiaduje z wiadomością o nadaniu z 1360 roku. Dokumenty rozstrzygają to na rzecz daty wcześniejszej. 28 października 1374 roku komtur człuchowski wystawił przywilej dla Nadziejewa. Wśród świadków, zaraz po braciach zakonnych, stoi „unsir getruwen Clawko von Geylenfelde”, nasz wierny Clawko z Wyczech. Kolejny ślad prowadzi z Wyczech do Klausfelde, dzisiejszego Jaromierza. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=55) [75](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087)
+W gminnym opisie sołectwa zdanie o powstaniu wsi w drugiej połowie XVI wieku sąsiaduje z wiadomością o nadaniu z 1360 roku. Dokumenty rozstrzygają to na rzecz daty wcześniejszej. 28 października 1374 roku komtur człuchowski wystawił przywilej dla [Nadziejewa](https://adamzorib.github.io/nadziejewo/). Wśród świadków, zaraz po braciach zakonnych, stoi „unsir getruwen Clawko von Geylenfelde”, nasz wierny Clawko z Wyczech. Kolejny ślad prowadzi z Wyczech do Klausfelde, dzisiejszego Jaromierza. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=55) [75](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087)
 
 ### Czterdzieści włók, w tym szesnaście kupionych
 
@@ -68,11 +68,11 @@ Pierwsza połowa XV wieku była złym czasem. W 1433 roku kraj niszczyli husyci
 
 W 1511 roku Wyczechy miały stać puste. Tak podał w 1956 roku geograf Walther Maas. Uważał, że wieś założono drugi raz w XVI wieku i że w spisach podatkowych wraca w 1564 roku. Wiadomość o 1511 roku miał najpewniej z wizytacji kościelnej, na którą powołuje się w tym samym artykule. Właściciele byli tu na pewno już w 1526 roku. [175](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=390)
 
-Do pustej wsi pasuje jeszcze jeden dokument. Około 1510 roku spisano dziesięciny, które wsie na Pomorzu płaciły arcybiskupowi gnieźnieńskiemu. Są w nim Łoża, Bińcze i Czarne. Wyczech nie ma. [231](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109) To słaby dowód, bo w spisie brakuje też Raciniewa i Olszanowa.
+Do pustej wsi pasuje jeszcze jeden dokument. Około 1510 roku spisano dziesięciny, które wsie na Pomorzu płaciły arcybiskupowi gnieźnieńskiemu. Są w nim [Łoża](https://adamzorib.github.io/loza/), [Bińcze](https://adamzorib.github.io/bincze/) i Czarne. Wyczech nie ma. [231](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109) To słaby dowód, bo w spisie brakuje też Raciniewa i [Olszanowa](https://adamzorib.github.io/olszanowo/).
 
 21 czerwca 1526 roku w Gdańsku Zygmunt Stary dał nowy przywilej szlachcicowi Henningowi de Wolde. Dawne dokumenty jego przodków przepadły w czasie wojen w Prusach. Do Henninga należały Wyczechy, zapisane jako *Gegenwelde*, ale bez ośmiu łanów. Miał też całą Łożę, cztery łany w Raciniewie i młyn. [136](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html)
 
-Osiem brakujących łanów trzymał szlachcic Thomas Becker. Król dał mu na nie osobny przywilej, razem z połową Gockowa. [136](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html) W 1570 roku od ośmiu łanów w Wyczechach rozliczał się Jakub Becker, a od pozostałych Maciej a Walde. Podział wsi między te dwie rodziny trwał więc co najmniej czterdzieści cztery lata. Pokrewieństwa obu Beckerów źródła nie podają, choć jest bardzo prawdopodobne. [136](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html) [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
+Osiem brakujących łanów trzymał szlachcic Thomas Becker. Król dał mu na nie osobny przywilej, razem z połową [Gockowa](https://adamzorib.github.io/gockowo/). [136](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html) W 1570 roku od ośmiu łanów w Wyczechach rozliczał się Jakub Becker, a od pozostałych Maciej a Walde. Podział wsi między te dwie rodziny trwał więc co najmniej czterdzieści cztery lata. Pokrewieństwa obu Beckerów źródła nie podają, choć jest bardzo prawdopodobne. [136](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0104.html) [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
 
 31 października 1557 roku Zygmunt August potwierdził przywilej Henningowi a Walde z Łoży i jego czterem braciom. Osiem łanów Beckera znów z niego wyłączono. Koniec wpisu w księdze się nie zachował. Datę znamy tylko z drukowanego streszczenia. [137](http://agadd2.home.net.pl/metrykalia/MK/0091/PL_1_4_1-091_0026.html)
 
@@ -224,7 +224,7 @@ List z tym samym numerem i na tę samą kwotę trafił potem przed najwyższy s�
 
 Pierwszy pewny właściciel po licytacji z 1827 roku to Rieck. W październiku 1852 roku urzędowa lista wyborców nazywa go właścicielem dóbr w Łoży. Wyczech nie wymienia. [154](https://www.digitale-sammlungen.de/de/view/bsb10014924?page=327) Wykaz dóbr rycerskich Prus z 1857 roku podaje go przy Geglenfelde. Nazwiska zebrano według stanu z początku 1856 roku, a dla dużej części dóbr późniejsze zmiany właścicieli uzupełniono. Rieck miał więc Wyczechy najpóźniej w 1857 roku, a może już na początku 1856 roku. Osobnej Łoży w wykazie dla powiatu nie ma. Dlaczego ją pominięto, nie wiemy. [144](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
-O jednym z chłopskich synów z Wyczech dyskutowała komisja pruskiego parlamentu. Henriette Wilhelmine Rieting z Förstenau, dzisiejszego Gwieździna, urodziła nieślubne dziecko. Jako ojca wskazała Carla Bolkowa z Geglenfelde i żądała od niego pieniędzy. Według jej opiekuna Bolkow przyznał się do ojcostwa. Sąd w Kwidzynie odmówił w lipcu 1855 roku, bo ustawa z 1854 roku nie dawała praw kobiecie, która miała już wcześniej dziecko z kimś innym. W 1857 roku opiekun napisał do parlamentu. Komisja odpowiedziała, że to nie jej sprawa i że zostaje mu droga sądowa. [171](https://www.digitale-sammlungen.de/de/view/bsb10517979?page=265)
+O jednym z chłopskich synów z Wyczech dyskutowała komisja pruskiego parlamentu. Henriette Wilhelmine Rieting z Förstenau, dzisiejszego [Gwieździna](https://adamzorib.github.io/gwiezdzin/), urodziła nieślubne dziecko. Jako ojca wskazała Carla Bolkowa z Geglenfelde i żądała od niego pieniędzy. Według jej opiekuna Bolkow przyznał się do ojcostwa. Sąd w Kwidzynie odmówił w lipcu 1855 roku, bo ustawa z 1854 roku nie dawała praw kobiecie, która miała już wcześniej dziecko z kimś innym. W 1857 roku opiekun napisał do parlamentu. Komisja odpowiedziała, że to nie jej sprawa i że zostaje mu droga sądowa. [171](https://www.digitale-sammlungen.de/de/view/bsb10517979?page=265)
 
 Około 1870 roku Wyczechy i Łoża miały już dwóch różnych Riecków. Na liście udziałowców przyszłej kolei stoi H. Rieck z Wyczech, najpewniej Hermann, z kwotą 600 talarów i D. Rieck z Łoży z tysiącem. Czy zapłacili, nie wiemy, bo wielu podpisanych po cichu zwolniono z wpłaty. [170](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=60)
 
@@ -339,7 +339,7 @@ W końcowych kolumnach przy Wyczechach widnieje Loosen i dopisek „statt Hammer
 
 ### Dwie godziny ognia artyleryjskiego
 
-Wyczechy trafiły też do podręcznikowego zadania dla oficerów. W 1895 roku pismo wojskowe opisało ćwiczenie dla załogi obozu w Czarnem. Z Debrzna przez Barkowo i Bińcze jedzie wielki transport amunicji. 14 sierpnia około dziewiątej rano ma dotrzeć pod Geglenfelde. Kapitan z dwiema kompaniami piechoty i plutonem huzarów ma go bezpiecznie sprowadzić, bo w okolicy jest już przeciwnik. Zamiast prawdziwych wozów ustawiano żółte chorągiewki. [172](https://www.digitale-sammlungen.de/de/view/bsb11531480?page=278)
+Wyczechy trafiły też do podręcznikowego zadania dla oficerów. W 1895 roku pismo wojskowe opisało ćwiczenie dla załogi obozu w Czarnem. Z Debrzna przez [Barkowo](https://adamzorib.github.io/barkowo/) i Bińcze jedzie wielki transport amunicji. 14 sierpnia około dziewiątej rano ma dotrzeć pod Geglenfelde. Kapitan z dwiema kompaniami piechoty i plutonem huzarów ma go bezpiecznie sprowadzić, bo w okolicy jest już przeciwnik. Zamiast prawdziwych wozów ustawiano żółte chorągiewki. [172](https://www.digitale-sammlungen.de/de/view/bsb11531480?page=278)
 
 W poniedziałek 19 lipca 1897 roku od ósmej do dziesiątej rano oddział 2. pułku artylerii polowej miał strzelać ostrą amunicją. Ćwiczył na poligonie w Czarnem, a ogień kierował na wschód. Gdańska gazeta wyliczyła miejscowości na granicy ostrzeliwanego terenu. Były wśród nich Nadziejewo, Wyczechy, Łoża i Olszanowo. [112](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr161/page/n8/mode/1up)
 
@@ -351,7 +351,7 @@ W sierpniu 1898 roku zapowiedź powtórzono dla 36. pułku. Strzelanie wyznaczon
 
 ### Linia tak, transformator nie
 
-Elektrownia Lottin nad Gwdą pracowała od 1 stycznia 1904 roku. Należała do spółdzielni założonej w maju 1902 roku. Na planie sieci, według stanu z 1 lipca 1906 roku, linia z Czarnego i Nadziejewa rozdziela się tuż przy Wyczechach. Jedna gałąź idzie na północ, w stronę Łoży i Gockowa, druga w stronę dzisiejszej Biernatki i Bińcza. Znaku transformatora przy Geglenfelde nie ma. To nie dowodzi, że prądu nie było we wsi później. [125](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up)
+Elektrownia Lottin nad Gwdą pracowała od 1 stycznia 1904 roku. Należała do spółdzielni założonej w maju 1902 roku. Na planie sieci, według stanu z 1 lipca 1906 roku, linia z Czarnego i Nadziejewa rozdziela się tuż przy Wyczechach. Jedna gałąź idzie na północ, w stronę Łoży i Gockowa, druga w stronę dzisiejszej [Biernatki](https://adamzorib.github.io/biernatka/) i Bińcza. Znaku transformatora przy Geglenfelde nie ma. To nie dowodzi, że prądu nie było we wsi później. [125](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up)
 
 ### Wdowa Marie i zarządca Buchholz
 
@@ -381,7 +381,7 @@ Pięć lat później w tych samych dwóch jednostkach było łącznie 238 osób.
 
 W obu wierszach suma mężczyzn i kobiet daje ogólną liczbę mieszkańców. Wśród nich było łącznie 225 ewangelików i 13 katolików. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
-W grudniu 1911 roku wydział prowincjonalny przyznał powiatowi człuchowskiemu 18 292 marki na przedłużenie szosy łączącej Gockowo, Wyczechy i Domisław. Nowy odcinek miał doprowadzić do Krzemieniewa. Ogłoszona przez toruński dziennik kwota była jednorazową dotacją. Słownik Meyera z 1912 roku podaje, że do najbliższej stacji kolejowej w Domisławiu było ze wsi 3,8 kilometra, a pocztę obsługiwała Łoża. [31](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n6/mode/1up) [68](https://www.meyersgaz.org/place/10549038)
+W grudniu 1911 roku wydział prowincjonalny przyznał powiatowi człuchowskiemu 18 292 marki na przedłużenie szosy łączącej Gockowo, Wyczechy i [Domisław](https://adamzorib.github.io/domislaw/). Nowy odcinek miał doprowadzić do [Krzemieniewa](https://adamzorib.github.io/krzemieniewo/). Ogłoszona przez toruński dziennik kwota była jednorazową dotacją. Słownik Meyera z 1912 roku podaje, że do najbliższej stacji kolejowej w Domisławiu było ze wsi 3,8 kilometra, a pocztę obsługiwała Łoża. [31](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n6/mode/1up) [68](https://www.meyersgaz.org/place/10549038)
 
 ### Ostatnie życzenie Marie
 
@@ -590,7 +590,7 @@ Pozycja 26: nazwa polska, dopełniacz z przymiotnikiem i dawna nazwa niemiecka. 
 
 ![Pozycja dziesiąta w wojewódzkim wykazie](assets/gmina.webp)
 
-5 sierpnia 1948 roku w wykazie gminy Łoża z siedzibą w Biskupnicy zestawiono nazwy Wyczechy i Geglenfelde. Wiersz wyżej stoi osiedle Gockowy, dawne Gotzkau. Gromada Wyczechy nie ma w wykazie miejscowości przynależnych. [46](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
+5 sierpnia 1948 roku w wykazie gminy Łoża z siedzibą w [Biskupnicy](https://adamzorib.github.io/biskupnica/) zestawiono nazwy Wyczechy i Geglenfelde. Wiersz wyżej stoi osiedle Gockowy, dawne Gotzkau. Gromada Wyczechy nie ma w wykazie miejscowości przynależnych. [46](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=18)
 
 > **Do Wyczechów czy do Wyczech?**  
 > W lokalnych tekstach można spotkać obie formy. Urzędowe wykazy podają końcówkę „-chów” i przymiotnik „wyczeski”, i to już od 1947 roku. Mieszkańcy mówią jednak „do Wyczech” i tę miejscową formę przyjmuje ta kronika. Regionalna opowieść łączy polską nazwę z imieniem Woyczech z przywileju z 1360 roku. Rozporządzenie tej etymologii nie objaśnia, a źródła sprzed 1945 roku polskiej nazwy wsi nie znają: Słownik geograficzny ma tylko hasło Geglenfelde. [51](https://bg.pw.edu.pl/dane/dokumenty/spis_miejscowosci_polskich_2019.pdf#page=2308) [75](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [45](https://monitorpolski.gov.pl/M1948014005501.pdf#page=4) [63](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/763)
@@ -621,7 +621,7 @@ Jesienią 1954 roku nowej gromadzkiej radzie w Wyczechach wyznaczono dziesięciu
 
 W 1957 roku we wsi było koło Ludowych Zespołów Sportowych. Znamy je z drobnej sprawy. Koło nie zapłaciło prenumeraty, więc redakcja biuletynu komitetu kultury fizycznej w Koszalinie wstrzymała mu wysyłkę pisma. [163](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS050988_1957_014/page/n5/mode/1up)
 
-Śluby i narodziny zgłaszano w mieście. Od 1 stycznia 1960 roku urząd stanu cywilnego w Czarnem miał prowadzić księgi także dla gromad Wyczechy i Sierpowo. Tak samo postanowiono w uchwale ogłoszonej w maju 1968 roku. [167](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) [133](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038477_106116500/page/n1/mode/1up)
+Śluby i narodziny zgłaszano w mieście. Od 1 stycznia 1960 roku urząd stanu cywilnego w Czarnem miał prowadzić księgi także dla gromad Wyczechy i [Sierpowo](https://adamzorib.github.io/sierpowo/). Tak samo postanowiono w uchwale ogłoszonej w maju 1968 roku. [167](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) [133](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038477_106116500/page/n1/mode/1up)
 
 W 1961 roku rada gromadzka w Wyczechach nadal liczyła piętnaście osób. Tyle samo miało Sierpowo i kilka innych gromad. Mniejszej rady w powiecie nie było. [131](https://archive.org/details/jbc.bj.uj.edu.pl.0002_NDIGCZAS038477_106116149/page/n2/mode/1up)
 
@@ -633,7 +633,7 @@ W spisie dróg lokalnych z końca 1966 roku z Wyczech wychodziły trzy: do Domis
 
 Wiosną 1970 roku pocztę w Wyczechach roznosiła Dorota Simlat. Samego „Głosu Koszalińskiego” dostarczała codziennie ponad sto egzemplarzy. W powiecie wymieniono tylko siedmioro takich doręczycieli. [201](https://bibliotekacyfrowa.eu/Content/70452/PDF/75124-0001.pdf#page=6)
 
-Uchwałami z 29 września 1971 roku zniesiono gromady Sierpowo i Wyczechy i utworzono z nich gromadę Czarne, a Gockowo, Gockówko i Zalesie przeniesiono do gromady Rzeczenica. Zmiany weszły w życie 31 grudnia 1971 roku. Rok później, uchwałą z 9 grudnia 1972 roku, powstała gmina Czarne z dziewięciu sołectw. Wyczechy są wśród nich, Łoży osobno nie ma. Statut z 21 listopada 2007 roku mówi wprost, że sołectwo obejmuje Wyczechy i Łożę. [78](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [79](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430) [47](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=6) [85](https://bip.czarne.pl/pobierz/8238)
+Uchwałami z 29 września 1971 roku zniesiono gromady Sierpowo i Wyczechy i utworzono z nich gromadę Czarne, a Gockowo, Gockówko i Zalesie przeniesiono do gromady [Rzeczenica](https://adamzorib.github.io/rzeczenica/). Zmiany weszły w życie 31 grudnia 1971 roku. Rok później, uchwałą z 9 grudnia 1972 roku, powstała gmina Czarne z dziewięciu sołectw. Wyczechy są wśród nich, Łoży osobno nie ma. Statut z 21 listopada 2007 roku mówi wprost, że sołectwo obejmuje Wyczechy i Łożę. [78](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [79](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430) [47](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=6) [85](https://bip.czarne.pl/pobierz/8238)
 
 W 1972 roku w gospodarstwie w Wyczechach postawiono dom dla ośmiu rodzin. Budowało go przedsiębiorstwo z Człuchowa. Rok później dostało za niego drugie miejsce w wojewódzkim konkursie na najstaranniej wykonany budynek mieszkalny. [205](https://bibliotekacyfrowa.eu/Content/72825/PDF/78876.pdf#page=7)
 
@@ -753,7 +753,7 @@ Na początku 2001 roku w Wyczechach powstało koło Związku Młodzieży Wiejski
 
 We wrześniu 2009 roku na dożynkach w Wyczechach wieś wygrała turniej w drużynie z Łożą. Kobiety lepiły pierogi i ujeżdżały mechanicznego byka. Sołtysi w kolorowych perukach wspinali się na dmuchaną zjeżdżalnię. [223](https://bibliotekacyfrowa.eu/Content/82456/89586.pdf#page=8)
 
-W sobotę 11 września 2010 roku Wyczechy świętowały 650 lat. Najpierw odsłonięto tablicę pamiątkową, potem odprawiono mszę pod gołym niebem. Po południu był turniej wsi, dwunasty z kolei. Stanęło dziewięć drużyn. Wygrało Kijno, drugi był Domisław, a trzecie miejsce zajęły razem Sokole i Nadziejewo. [226](https://bibliotekacyfrowa.eu/Content/82645/89815.pdf#page=8)
+W sobotę 11 września 2010 roku Wyczechy świętowały 650 lat. Najpierw odsłonięto tablicę pamiątkową, potem odprawiono mszę pod gołym niebem. Po południu był turniej wsi, dwunasty z kolei. Stanęło dziewięć drużyn. Wygrało [Kijno](https://adamzorib.github.io/kijno/), drugi był Domisław, a trzecie miejsce zajęły razem [Sokole](https://adamzorib.github.io/sokole/) i Nadziejewo. [226](https://bibliotekacyfrowa.eu/Content/82645/89815.pdf#page=8)
 
 ### Pałac, waga wozowa i stacja paliw
 
@@ -1386,6 +1386,8 @@ Przez Wyczechy i Domisław prowadziła szosa z Gockowa. W 1911 roku powiat otrzy
 ### Olszanowo (Elsenau)
 
 Tutaj gospodarował młodszy Franz von Manteuffel. W wykazie z 1789 roku Goldbeck wskazuje w tej wsi kościół dla Wyczech. [11](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) [12](https://archive.org/details/10000859bsb/page/n207/mode/1up)
+
+**Kroniki okolicy** [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Łoża](https://adamzorib.github.io/loza/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Gockowo](https://adamzorib.github.io/gockowo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Sokole](https://adamzorib.github.io/sokole/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Od majątku do cmentarza
 
