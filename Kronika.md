@@ -534,6 +534,8 @@ W spisie akt przechowywanych w Pile sprawa budowy nowej szkoły w Wyczechach obe
 
 Do dnia wydania gazety konstrukcja dachu była więc gotowa. Dzień uroczystości, datę odbioru budynku i początek lekcji mogą rozstrzygnąć akta szkolne. W statystykach z tamtych lat miejscowość miała 211 mieszkańców w 1933 roku i 179 w 1939 roku. [91](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/16659647) [92](https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/16659676) [93](https://bibliotekacyfrowa.pl/Content/13884/PDF/document.pdf#page=12) [35](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
 
+Prawie wszyscy żyli obok jednego dużego majątku. Do dworu należało 79 procent ziemi w gminie, która miała 667 hektarów i 43 gospodarstwa domowe. Tak podaje książka dawnych mieszkańców powiatu, wydana w Kilonii w 1976 roku. [247](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers)
+
 ### Jeńcy ze Stalagu II B
 
 Od października 1939 roku do pracy w majątku skierowano około stu jeńców wojennych ze Stalagu II B Hammerstein w Czarnem. Początkowo byli to Polacy, później pracowali tu także jeńcy innych narodowości. Opracowanie gminne, jedyne źródło tych wiadomości, datuje odzyskanie przez nich wolności na luty 1945 roku. Atlas cmentarzy ewangelickich podaje osobno, że pracowało tu 24 Polaków wywiezionych na roboty przymusowe. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html)
@@ -2158,6 +2160,9 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 246. [Karte des Deutschen Reiches 1∶100 000, arkusz 160 Friedland i. Westpr.](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) · DE  
    Pomiar pruskiego Sztabu Generalnego z 1874 roku, wydanie 1877, druk z 1917 roku z uzupełnieniami. Egzemplarz Biblioteki Narodowej ZZK S-14 632, porównany z drugim, starszym drukiem bez daty (ZZK S-4 547). — Odczyt ze skanu · XII 2026
+
+247. [„Der Kreis Schlochau”, Kilonia 1976, opis wsi](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers) · DE  
+   Książka dawnych mieszkańców powiatu, opracowanie Manfred Vollack i Heinrich Lemke, za stroną Heimatkreis Schlochau. Hasło Geglenfelde: obszar gminy, udział dworu, gospodarstwa domowe. Rok danych najpewniej 1939. — Opracowanie wtórne · XII 2026
 
 ## O opracowaniu
 
