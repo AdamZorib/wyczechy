@@ -697,7 +697,7 @@ Pod koniec sierpnia 1967 roku gazeta wymieniła gospodarstwa powiatu, które zar
 
 W styczniu 1968 roku do redakcji „Głosu Słupskiego” napisał owczarz z Wyczech. Pasł stado ośmiuset owiec i miał do pomocy dwa psy. Za jednego nie płacił podatku, za drugiego mu kazano. Gazeta odpowiedziała, że oba powinny być zwolnione, bo pilnują stada, a nie podwórza. Poradziła zgłosić to w gromadzkiej radzie i odwołać się w ciągu czternastu dni. [193](https://bibliotekacyfrowa.eu/Content/68157/PDF/73209-0001.pdf#page=6)
 
-Wiosną 1969 roku brygady budowlane z Chojnic stawiały w PGR Wyczechy wypajalnię na 480 cieląt i oborę, podobną do tej na 180 krów, którą wcześniej zbudowały w Słupi. Kierownik budowy Stefan Muchowski chciał skończyć najpóźniej we wrześniu. [196](https://bibliotekacyfrowa.eu/Content/69625/PDF/74716-0001.pdf#page=4)
+Wiosną 1969 roku brygady budowlane z Chojnic stawiały w PGR Wyczechy wypajalnię na 480 cieląt i oborę, podobną do tej na 180 krów, którą wcześniej zbudowały w [Słupi](https://adamzorib.github.io/slupia/). Kierownik budowy Stefan Muchowski chciał skończyć najpóźniej we wrześniu. [196](https://bibliotekacyfrowa.eu/Content/69625/PDF/74716-0001.pdf#page=4)
 
 Gospodarstwo miało też pasiekę. W kwietniu 1969 roku szukało od zaraz pszczelarza do siedemdziesięciu uli. W ogłoszeniu zachęcało, że szkoła, sklep i przystanek PKS są na miejscu. [198](https://bibliotekacyfrowa.eu/Content/69765/PDF/74747.pdf#page=4)
 
@@ -731,7 +731,7 @@ W maju 1985 roku strażacy ochotnicy ćwiczyli na boisku przed gminnymi zawodami
 
 W lutym 1986 roku działacz Patriotycznego Ruchu Odrodzenia Narodowego z Wyczech opowiadał na wojewódzkim spotkaniu o poczcie. Cała wieś chciała, żeby była otwarta osiem godzin dziennie. Wojewódzki urząd odmówił. Skierowano więc prośbę wyżej i podobno miała zostać spełniona. Dentysty nadal nie było, chociaż wieś prosiła, żeby przyjeżdżał choć dwa razy w tygodniu. Trzeba było jeździć do Człuchowa. [211](https://bibliotekacyfrowa.eu/Content/3561/Image001.pdf#page=3)
 
-Jesienią 1988 roku PGR Wyczechy pokłócił się z rolnikami z Krępska, Kołdowa i Stołczna. Od lat przywozili ziemniaki do jego gorzelni w Biskupnicy. Dotąd najlepiej płacono za wczesne dostawy. Tym razem było odwrotnie. Cena rosła i w dwa tygodnie podskoczyła o połowę. Ci, którzy przyjechali pierwsi, stracili po dwieście, trzysta tysięcy złotych i więcej. Dyrekcja odmówiła wyrównania. Urząd uznał, że nie może nikomu niczego nakazać, bo takie są prawa rynku. [212](https://bibliotekacyfrowa.eu/Content/3898/Image001.pdf#page=5)
+Jesienią 1988 roku PGR Wyczechy pokłócił się z rolnikami z [Krępska](https://adamzorib.github.io/krepsk/), [Kołdowa](https://adamzorib.github.io/koldowo/) i [Stołczna](https://adamzorib.github.io/stolczno/). Od lat przywozili ziemniaki do jego gorzelni w Biskupnicy. Dotąd najlepiej płacono za wczesne dostawy. Tym razem było odwrotnie. Cena rosła i w dwa tygodnie podskoczyła o połowę. Ci, którzy przyjechali pierwsi, stracili po dwieście, trzysta tysięcy złotych i więcej. Dyrekcja odmówiła wyrównania. Urząd uznał, że nie może nikomu niczego nakazać, bo takie są prawa rynku. [212](https://bibliotekacyfrowa.eu/Content/3898/Image001.pdf#page=5)
 
 Na początku 1989 roku w Wyczechach spotkali się dyrektorzy państwowych przedsiębiorstw rolnych z całego województwa słupskiego. Podsumowali poprzedni rok. Żadne z nich nie miało straty, a razem zarobiły ponad 7 miliardów ówczesnych złotych. Sześć lat później majątek po zlikwidowanym PGR Wyczechy wystawiono na przetarg. [182](http://bibliotekacyfrowa.eu/Content/2104/Image001.pdf#page=2)
 
@@ -743,7 +743,7 @@ W czerwcu 1982 roku seniorzy LZS Wyczechy skończyli sezon na ostatnim, dziesią
 
 W piłkę grano tu już wcześniej. Według historii klubu Czarni w latach 1949–1950 piłkarze z Czarnego występowali w barwach Wyczech. W mieście brakowało wtedy zapału. W Wyczechach drużynę prowadził miejscowy działacz Florian Więckowski i należała ona do najlepszych w powiecie. [222](https://bibliotekacyfrowa.eu/Content/82348/89562.pdf#page=15)
 
-Według wspomnienia z 2007 roku drużynę Sokół Wyczechy założył w 1968 roku Mirosław Maszczak. Zaczynał wtedy pracę w kombinacie rolnym jako inspektor od maszyn. W 1980 roku został naczelnikiem gminy Przechlewo. [221](https://bibliotekacyfrowa.eu/Content/82044/89359.pdf#page=11)
+Według wspomnienia z 2007 roku drużynę Sokół Wyczechy założył w 1968 roku Mirosław Maszczak. Zaczynał wtedy pracę w kombinacie rolnym jako inspektor od maszyn. W 1980 roku został naczelnikiem gminy [Przechlewo](https://adamzorib.github.io/przechlewo/). [221](https://bibliotekacyfrowa.eu/Content/82044/89359.pdf#page=11)
 
 ### Wyczechy przeciwko reszcie gminy
 
@@ -809,7 +809,7 @@ Pod listem podpisało się kilkaset osób, a delegacja pojechała do prezesa poc
 
 Wyczechy miały własną oczyszczalnię ścieków. Zbudowano ją w 1972 roku i na początku pracowała tylko dla tej wsi. Mogła przyjąć 400 metrów sześciennych na dobę. Według strategii gminy z 2005 roku wykorzystywano jedną czwartą tej wydajności. [147](https://bip.czarne.pl/pobierz/10945) [145](https://bip.czarne.pl/dokumenty/2096)
 
-Gazeta z marca 1985 roku podaje co innego. Według niej oczyszczalnię w Wyczechach zbudowano w latach 1980–1983, razem z obiektami w Koczale, Przechlewie i Człuchowie. Być może starą wtedy rozbudowano albo zastąpiono nową, ale to tylko nasz domysł. [227](https://bibliotekacyfrowa.eu/Content/3353/Image001.pdf#page=5)
+Gazeta z marca 1985 roku podaje co innego. Według niej oczyszczalnię w Wyczechach zbudowano w latach 1980–1983, razem z obiektami w [Koczale](https://adamzorib.github.io/koczala/), Przechlewie i Człuchowie. Być może starą wtedy rozbudowano albo zastąpiono nową, ale to tylko nasz domysł. [227](https://bibliotekacyfrowa.eu/Content/3353/Image001.pdf#page=5)
 
 Od 2011 roku oczyszczalnię prowadziła gminna spółka. Przejęła ją od Spółdzielni Mieszkaniowej „Nadzieja” w przestarzałym i zużytym stanie. Zaczęły tu wtedy płynąć także ścieki z sąsiednich wsi. Według spółki wcześniejsze badania laboratorium mieściły się w normach. Kontrole z końca 2020 i z czerwca 2021 roku wykazały bardzo wysokie przekroczenia norm. Remonty nie pomogły. [147](https://bip.czarne.pl/pobierz/10945)
 
