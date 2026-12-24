@@ -273,6 +273,8 @@ Obwieszczenie z 21 listopada 1884 roku pozwala połączyć nazwisko właściciel
 
 Księga adresowa z 1885 roku wymienia przy Geglenfelde Hermanna Riecka, a przy Łoży panią Charlotte Rieck. Czy Hermann to naczelnik, który zmarł rok wcześniej? Całkiem możliwe, bo takie księgi często powtarzały starsze dane. Mógł to być jednak także spadkobierca. [65](https://archive.org/details/17524144128888bsb-11654085) [20](https://pbc.gda.pl/Content/76306/Nr_48.pdf#page=2)
 
+Dobra miały też cegielnię. Nie wspomina o niej żadne inne znane nam źródło, ale jest na mapie sztabowej, do której teren mierzono w 1874 roku. Dwa budynki z podpisem *Zgl.*, od *Ziegelei*, stoją na wschód od szosy, niecały kilometr na południe od wsi. W latach trzydziestych XX wieku było w tym miejscu puste pole. Cmentarz przy drodze do Raciniewa jest na obu mapach. [246](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) [Zobacz wieś na czterech mapach](https://adamzorib.github.io/czarne/cztery-mapy.html#wyczechy).
+
 ![Rieckowie w księdze adresowej z 1885 roku](assets/rieck85.webp)
 
 Wykaz właścicieli dóbr powiatu. W nawiasie poczta. Geglenfelde: Hermann Rieck, niżej Loosen: pani Charlotte Rieck. [65](https://archive.org/details/17524144128888bsb-11654085)
@@ -943,6 +945,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **18 VI 1874** — Utworzenie okręgu Loosen z naczelnikiem w Wyczechach. [18](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
 **1 X 1874** — Rusza urząd stanu cywilnego okręgu Łoża. Prowadzi go Rieck, właściciel dóbr w Wyczechach. [234](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
+
+**1874** — Cegielnia przy szosie na południe od wsi na mapie sztabowej. [246](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg)
 
 **1876** — Pierwszy akt w księdze zgonów USC Łoża sporządzono w Wyczechach. Podpisał go Rieck. [19](https://metryki.genealodzy.pl/id5347)
 
@@ -2151,6 +2155,9 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 245. [Ewa Prussak, Objaśnienia do Mapy hydrogeologicznej Polski 1∶50 000, arkusz Rzeczenica (0162)](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0162objasnienia.pdf) · PL  
    Państwowy Instytut Geologiczny, Warszawa 2004, tabele 1a, A i B. Rok wiercenia, głębokość i użytkownik każdej studni. — Odczyt ze skanu · XII 2026
+
+246. [Karte des Deutschen Reiches 1∶100 000, arkusz 160 Friedland i. Westpr.](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) · DE  
+   Pomiar pruskiego Sztabu Generalnego z 1874 roku, wydanie 1877, druk z 1917 roku z uzupełnieniami. Egzemplarz Biblioteki Narodowej ZZK S-14 632, porównany z drugim, starszym drukiem bez daty (ZZK S-4 547). — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
