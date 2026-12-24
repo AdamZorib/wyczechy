@@ -245,7 +245,7 @@ W podręczniku adresowym z 1858 roku Geglenfelde to dobra szlacheckie i wieś ze
 
 Dwa pierwsze wiersze: dobra szlacheckie i wieś, 161 mieszkańców, właściciel. Trójkąt oznacza parafię ewangelicką, krzyż katolicką. [64](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n345/mode/1up)
 
-Dziesięć lat później, w podręczniku statystycznym wydanym w 1868 roku, E. Jacobson połączył wieś i dobra rycerskie w wierszu nr 89. Spośród 47 budynków 19 służyło za mieszkania. Żyło w nich 170 osób, w tym 168 ewangelików i dwóch katolików. Związek szkolny mieścił się w Łoży. W rubryce powierzchni widzimy osobne zapisy dla wsi i majątku. Do majątku należało przeszło trzy razy więcej ziemi. [16](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
+Dziesięć lat później, w podręczniku statystycznym wydanym w 1868 roku, E. Jacobson połączył wieś i dobra rycerskie w wierszu nr 89. Spośród 47 budynków 19 służyło za mieszkania. Żyło w nich 170 osób, w tym 168 ewangelików i dwóch katolików. Związek szkolny mieścił się w Łoży. W rubryce powierzchni widzimy osobne zapisy dla wsi i majątku. Do majątku należało przeszło trzy razy więcej ziemi. [16](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) W grudniu 1867 roku spis naliczył 179 osób, a cztery lata później 204. [249](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
 ![Jeden wiersz na dwóch stronach](assets/jacobson.webp)
 
@@ -1172,7 +1172,9 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 | 1821 | 47 | Słownik Mützella i Kruga, wpis o majątku. Nie wiadomo, czy z wsią. [109](https://archive.org/details/10000946bsb/page/n19/mode/1up) |
 | 1835 | 129 | Wydanie słownika Müllera. [13](https://sbc.org.pl/Content/657990/PDF/Ea62-1835-02-0001.pdf#page=154) |
 | 1858 | 161 | Dobra i wieś razem. [64](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n345/mode/1up) |
-| 1868 | 170 | Wieś i majątek we wspólnym wierszu. [16](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) |
+| przed 1867 | 170 | Wieś i majątek razem. Druk z 1868 roku, liczby z nieco wcześniejszego spisu. [16](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) |
+| 1867 | 179 | Wieś 97, majątek 82. [249](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
+| 1871 | 204 | 21 domów. Wieś 110, majątek 94. [249](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 234 | Wieś 82, majątek 152. [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
 | 1895 | 243 | Wieś 98, majątek 145. [230](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
 | 1905 | 274 | Wieś 110, majątek 164. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
@@ -2170,6 +2172,9 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 248. [Wyczechy w serwisie Western Pomerania](http://westernpomerania.com.pl/gm-Czarne-590+/Wyczechy-1208+1122) · PL  
    Zdjęcia i opis kamiennego pomnika, 30 IV 2009 r., autorka Beata Zbonikowska. — Strona internetowa · XII 2026
+
+249. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 grudnia 1871 roku](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
+   Königliches Statistisches Bureau, Berlin 1874. S. 484–485, nr 33, i s. 488–489, nr 116 „Geglenfelde”: wieś 110 osób, majątek 94, razem 21 domów; w 1867 roku 97 i 82 osoby. Majątek stoi na obrazie 502. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
