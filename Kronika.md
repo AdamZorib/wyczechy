@@ -14,6 +14,8 @@ Wystarczy wyjechać z Czarnego drogą na Człuchów, by dotrzeć do Wyczech. Dzi
 
 W zamian mieli pełnić jedną służbę zbrojną, w dokumencie *ein platendinst*: stawać na wyprawy, do obrony kraju i do budowy zamków. Wystawca zaznaczył, że ziemia jest tu słaba. Z każdej osadzonej włóki należał się korzec owsa, a na znak zwierzchności co roku funt wosku i fenig koloński albo pięć pruskich. Claws dostał osobno osiem mórg łąki na zakonnej puszczy przy granicy dóbr. Wśród świadków stoi komtur człuchowski Heynrich von Thabach. [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
+Komtur zajął miejsce dawnego kasztelana. Do początku XIV wieku siedział on w Szczytnie i rządził w imieniu pomorskich książąt. Zakon odkupił jego okręg w 1312 roku. Zachodnia granica biegła przypuszczalnie Gwdą, więc ziemia późniejszych Wyczech najpewniej leżała w środku. [242](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) Więcej na stronie [Zanim przyszli Krzyżacy](https://adamzorib.github.io/czarne/kasztelania.html).
+
 ![Przywilej z 5 października 1360 roku](assets/przywilej.webp)
 
 Początek dokumentu nr 76 w edycji Panskego. W trzecim i czwartym wierszu tekstu imiona odbiorców, niżej nazwa wsi i pięćdziesiąt włók. Zrzut z czytnika biblioteki cyfrowej. [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
@@ -2129,6 +2131,9 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 241. [„Głos Słupski”, o niedzieli czynów młodzieży](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72522) · PL  
    11 IV 1973, nr 101, s. 4. Odczyt z tekstu rozpoznanego maszynowo. — Odczyt ze skanu · XII 2026
+
+242. [Karl Kasiske, Ordenskomturei Schlochau](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) · DE  
+   Elbing 1937, s. 3–12 i 20–29. Kasztelania szczycieńska i zakładanie wsi. Autor chwali Zakon, bierzemy z książki tylko fakty. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
