@@ -1339,6 +1339,8 @@ Tych rzeczy nie udało się ustalić albo znamy je tylko z drugiej ręki. Każda
 
 ## Mapa okolicy
 
+[Mapa i dzisiejsze zdjęcie lotnicze w jednym kadrze, z suwakiem →](https://adamzorib.github.io/czarne/wtedy-i-dzis.html#wyczechy)
+
 ### Wyczechy (Geglenfelde)
 
 Na dawnej pocztówce za trawnikiem widać pałac. Mapa z 1935 roku pokazuje majątek po zachodniej stronie wsi, a cmentarz ewangelicki przy drodze na południe, ku Raciniewu. [25](https://commons.wikimedia.org/wiki/File:Obrazzwyczechff.jpg) [39](http://igrek.amzp.pl/details.php?id=7233) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html)
