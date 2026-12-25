@@ -1046,11 +1046,11 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1965** — Głęboka studnia przy szkole. [245](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0162objasnienia.pdf)
 
+**III 1967** — Ankieta w PGR: 28 z 35 pracowników uważa, że dyrektor nie liczy się z załogą. [191](https://bibliotekacyfrowa.eu/Content/66369/PDF/72577-0001.pdf#page=3)
+
 **19 IV 1967** — Wyczechy wśród wsi wybranych do rozbudowy usług. [132](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up)
 
 **20 VII 1967** — Relacja z koszenia rzepaku w PGR Wyczechy. [95](https://bibliotekacyfrowa.eu/Content/66687/PDF/72699-0011.pdf#page=3)
-
-**III 1967** — Ankieta w PGR: 28 z 35 pracowników uważa, że dyrektor nie liczy się z załogą. [191](https://bibliotekacyfrowa.eu/Content/66369/PDF/72577-0001.pdf#page=3)
 
 **1968–1969** — Szkoła w opisie akt kontroli wychowania technicznego. [49](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/14311644)
 
