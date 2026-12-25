@@ -339,7 +339,7 @@ W końcowych kolumnach przy Wyczechach widnieje Loosen i dopisek „statt Hammer
 
 ### Dwie godziny ognia artyleryjskiego
 
-Wyczechy trafiły też do podręcznikowego zadania dla oficerów. W 1895 roku pismo wojskowe opisało ćwiczenie dla załogi obozu w Czarnem. Z Debrzna przez [Barkowo](https://adamzorib.github.io/barkowo/) i Bińcze jedzie wielki transport amunicji. 14 sierpnia około dziewiątej rano ma dotrzeć pod Geglenfelde. Kapitan z dwiema kompaniami piechoty i plutonem huzarów ma go bezpiecznie sprowadzić, bo w okolicy jest już przeciwnik. Zamiast prawdziwych wozów ustawiano żółte chorągiewki. [172](https://www.digitale-sammlungen.de/de/view/bsb11531480?page=278)
+Wyczechy trafiły też do podręcznikowego zadania dla oficerów. W 1895 roku pismo wojskowe opisało ćwiczenie dla załogi obozu w Czarnem. Z [Debrzna](https://adamzorib.github.io/debrzno/) przez [Barkowo](https://adamzorib.github.io/barkowo/) i Bińcze jedzie wielki transport amunicji. 14 sierpnia około dziewiątej rano ma dotrzeć pod Geglenfelde. Kapitan z dwiema kompaniami piechoty i plutonem huzarów ma go bezpiecznie sprowadzić, bo w okolicy jest już przeciwnik. Zamiast prawdziwych wozów ustawiano żółte chorągiewki. [172](https://www.digitale-sammlungen.de/de/view/bsb11531480?page=278)
 
 W poniedziałek 19 lipca 1897 roku od ósmej do dziesiątej rano oddział 2. pułku artylerii polowej miał strzelać ostrą amunicją. Ćwiczył na poligonie w Czarnem, a ogień kierował na wschód. Gdańska gazeta wyliczyła miejscowości na granicy ostrzeliwanego terenu. Były wśród nich Nadziejewo, Wyczechy, Łoża i Olszanowo. [112](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr161/page/n8/mode/1up)
 
