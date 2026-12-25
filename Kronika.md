@@ -8,7 +8,7 @@ Kiedy trzeba było wskazać granicę ziemi człuchowskiej, wśród ludzi gotowyc
 
 ### Cztery imiona i pięćdziesiąt włók
 
-Wystarczy wyjechać z Czarnego drogą na Człuchów, by dotrzeć do Wyczech. Dzisiejsza szosa przecina okolicę zasiedloną na długo przed powstaniem zachowanych dokumentów. Gminny program opieki nad zabytkami wylicza w obrębie wsi dziewięć stanowisk archeologicznych: osady pradziejowe, wczesnośredniowieczne i późnośredniowieczne. Nie wiemy, czy przez cały ten czas domy stały w tym samym miejscu. [81](https://bip.czarne.pl/pobierz/3140) [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html)
+Wystarczy wyjechać z Czarnego drogą na [Człuchów](https://adamzorib.github.io/czluchow/), by dotrzeć do Wyczech. Dzisiejsza szosa przecina okolicę zasiedloną na długo przed powstaniem zachowanych dokumentów. Gminny program opieki nad zabytkami wylicza w obrębie wsi dziewięć stanowisk archeologicznych: osady pradziejowe, wczesnośredniowieczne i późnośredniowieczne. Nie wiemy, czy przez cały ten czas domy stały w tym samym miejscu. [81](https://bip.czarne.pl/pobierz/3140) [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html)
 
 **5 października 1360 roku** w Malborku wielki mistrz Winrich von Kniprode wystawił przywilej dla czterech ludzi. Tekst ogłosił drukiem w 1921 roku Paul Panske. Odbiorcami byli „Kayand und Woyczech von Polnitz, Mycolai und Clawse”. Dostali wieś Geylenfelde, która miała liczyć pięćdziesiąt włók, na prawie chełmińskim, dziedzicznie i na zawsze. Gdyby pomiar wykazał mniej, zakon nie zamierzał niczego dopełniać. [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
