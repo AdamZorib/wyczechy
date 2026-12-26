@@ -1240,7 +1240,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 | 1821 | 47 | Słownik Mützella i Kruga, wpis o majątku. Nie wiadomo, czy z wsią. [109](https://archive.org/details/10000946bsb/page/n19/mode/1up) |
 | 1835 | 129 | Wydanie słownika Müllera. [13](https://sbc.org.pl/Content/657990/PDF/Ea62-1835-02-0001.pdf#page=154) |
 | 1858 | 161 | Dobra i wieś razem. [64](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n345/mode/1up) |
-| przed 1867 | 170 | Wieś i majątek razem. Druk z 1868 roku, liczby z nieco wcześniejszego spisu. [16](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) |
+| 1864 | 170 | Wieś i majątek razem. Druk z 1868 roku, liczby ze spisu z 3 grudnia 1864 roku. [16](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) |
 | 1867 | 179 | Wieś 97, majątek 82. [249](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1871 | 204 | 21 domów. Wieś 110, majątek 94. [249](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 234 | Wieś 82, majątek 152. [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
