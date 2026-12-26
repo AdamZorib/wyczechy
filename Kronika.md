@@ -349,6 +349,8 @@ Zapowiedź z lipca 1897 roku. Geglenfelde stoi w wykazie miejscowości między H
 
 W sierpniu 1898 roku zapowiedź powtórzono dla 36. pułku. Strzelanie wyznaczono na 15 sierpnia, od piątej do jedenastej rano. Obie notatki podają tylko termin i teren. Nie wiadomo, czy ludzie musieli na ten czas zejść z pól ani czy były szkody. [113](https://archive.org/details/pbc.gda.pl.X_533_2_1898_nr188/page/n9/mode/1up)
 
+Ogłoszenie z lata 1900 roku mówi więcej. 3 i 5 lipca, od siódmej do dziesiątej rano, miały strzelać dwa pułki. Wyczechy znowu leżały na skraju terenu. Warty miały nikogo nie przepuszczać. Pocisk, który nie wybuchł, trzeba było zostawić i zgłosić. Mógł wybuchnąć nawet przy lekkim dotknięciu. [250](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3)
+
 ### Linia tak, transformator nie
 
 Elektrownia Lottin nad Gwdą pracowała od 1 stycznia 1904 roku. Należała do spółdzielni założonej w maju 1902 roku. Na planie sieci, według stanu z 1 lipca 1906 roku, linia z Czarnego i Nadziejewa rozdziela się tuż przy Wyczechach. Jedna gałąź idzie na północ, w stronę Łoży i Gockowa, druga w stronę dzisiejszej [Biernatki](https://adamzorib.github.io/biernatka/) i Bińcza. Znaku transformatora przy Geglenfelde nie ma. To nie dowodzi, że prądu nie było we wsi później. [125](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up)
@@ -973,6 +975,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **1897–1898** — Otwarcie punktu pocztowego, później zmiana rewiru doręczeń. [23](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_062_264064/page/n1/mode/1up) [24](https://pbc.gda.pl/Content/75781/Nr_18.pdf#page=3)
 
 **19 VII 1897** — Zapowiedź ostrego strzelania artylerii w pobliżu wsi. [112](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr161/page/n8/mode/1up)
+
+**3 i 5 VII 1900** — Zapowiedziane ostre strzelanie dwóch pułków artylerii. [250](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3)
 
 **1903** — Księga majątków wymienia Marie Mackensen i zarządcę Buchholza. [28](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up)
 
@@ -2175,6 +2179,9 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 249. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 grudnia 1871 roku](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
    Königliches Statistisches Bureau, Berlin 1874. S. 484–485, nr 33, i s. 488–489, nr 116 „Geglenfelde”: wieś 110 osób, majątek 94, razem 21 domów; w 1867 roku 97 i 82 osoby. Majątek stoi na obrazie 502. — Odczyt ze skanu · XII 2026
+
+250. [„Der Gesellige”, Grudziądz, nr 151, 1 VII 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3) · DE  
+   Ogłoszenie z Czarnego z 29 czerwca 1900 roku: ostre strzelanie 3 i 5 lipca. W wykazie miejscowości jest Geglenfelde. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
