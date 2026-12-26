@@ -325,6 +325,12 @@ Zmarł najpewniej 11 maja 1890 roku. Tak podaje szkic rodzinny, a Renner pisze o
 
 Fragment opublikowany w Łodzi w 1915 roku. Renner pisał o rodzinie w tonie pochwalnym. Warto porównać jego opowieść z książką adresową majątków. [26](https://archive.org/details/bc.wbp.lodz.pl.Deutsche_Lodzer_Zeitung_1915_nr275a_48713/page/n4/mode/1up)
 
+### Majątek na sprzedaż, 1890
+
+Niedługo po śmierci radcy majątek wystawiono na sprzedaż. Ogłoszenie wydrukowała 30 czerwca 1890 roku gazeta z Hanoweru. Geglenfelde miało wtedy, razem z dokupionymi gospodarstwami chłopskimi, około 2100 mórg, czyli ponad 530 hektarów. Ziemię nazwano dobrą średnią. Szosa prowadziła do dwóch stacji kolei ze Szczecinka do Chojnic, sześć i siedem kilometrów stąd. Ogłoszenie chwaliło budynki, piękny park i „dom mieszkalny podobny do pałacu”. [251](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RLI2TS6ZUSGE2WBDRZ4CCPJ7K64FDH5Z?issuepage=7)
+
+Do sprzedaży najpewniej nie doszło. Wdowa Marie prowadziła majątek dalej, sama. [69](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_109_169744)
+
 ### Nowa poczta, stara droga do Łoży
 
 W 1897 roku mieszkaniec mógł już załatwić część spraw na miejscu. W marcu grudziądzka gazeta wymieniła Wyczechy wśród pięciu miejscowości, w których uruchomiono pomocnicze punkty pocztowe. Rok później zmieniła się placówka odpowiedzialna za doręczenia. Pocztę do wsi i majątku kierowano odtąd przez Łożę. [23](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_062_264064/page/n1/mode/1up) [24](https://pbc.gda.pl/Content/75781/Nr_18.pdf#page=3)
@@ -367,7 +373,9 @@ Z 490 hektarów aż 458 przypadało na grunty orne i ogrody, 9 na łąki, 11 na 
 
 We wrześniu 1899 roku ogrodnik Schlaak z Geglenfelde ogłosił, że sprzeda starszego brązowego wyżła krótkowłosego za 30 marek. Najpewniej pracował przy pałacu, choć w ogłoszeniu tego nie napisał. [114](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_213_259458/page/n13/mode/1up)
 
-Późniejsze dzieje rodziny prowadzą do młodszego brata Augusta, Viktora, i jego syna Gottfrieda. Tak przedstawia je szkic z Brzeźna Szlacheckiego. Atlas cmentarzy ewangelickich przytacza kolejne księgi adresowe: w 1909 i 1912 roku wdowa Marie, w 1922 roku Gottfried Mackensen, major w stanie spoczynku. Tych roczników sami nie widzieliśmy. Do odtworzenia wszystkich zmian między zakupem a 1945 rokiem potrzeba jeszcze księgi gruntowej. [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [28](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up)
+Późniejsze dzieje rodziny prowadzą do młodszego brata Augusta, Viktora, i jego syna Gottfrieda. Tak przedstawia je szkic z Brzeźna Szlacheckiego. Viktor mieszkał w Paulsfelde. Zmarł 16 lutego 1909 roku w domu diakonis w Poznaniu, w 55. roku życia. Pogrzeb wyznaczono na sobotę 20 lutego w Geglenfelde. [252](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DXKZYUKUGBOJGU4E4HODU6U5SH22WBHM?issuepage=9) Atlas cmentarzy ewangelickich przytacza kolejne księgi adresowe: w 1909 i 1912 roku wdowa Marie, w 1922 roku Gottfried Mackensen, major w stanie spoczynku. Tych roczników sami nie widzieliśmy. Do odtworzenia wszystkich zmian między zakupem a 1945 rokiem potrzeba jeszcze księgi gruntowej. [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [28](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up)
+
+Z gazet znamy też dwóch ludzi, którzy pracowali dla dworu. Administrator Chr. Viehstaedt odchodził jesienią 1913 roku. W listopadzie sprzedawał przez berlińską gazetę pięcioletniego wałacha za 1500 marek i lekki powozik za 300, „z powodu opuszczenia posady”. [253](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EQIFBRAUMXRVY3UW6CU7CULCHATL2XAQ?issuepage=9) Drugi to Balkow, nadzorca dworskiego podwórza. W czerwcu 1914 roku urzędowa gazeta ogłosiła, że dostał Powszechną Odznakę Honorową. [254](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FV2N2BFCH2MJ6DYQZ273WDHR2G66C6PN?issuepage=1)
 
 ### Kto mówił po polsku
 
@@ -419,7 +427,7 @@ Jeszcze w 1916 roku K. Thoring wydał w Berlinie książkę „Die Mutter des Fe
 
 Niemieckie wojsko drukowało listy rannych, zaginionych, wziętych do niewoli i poległych. W indeksie tych list do Geglenfelde przypisano 51 wpisów. Jeden pominęliśmy, bo w druku stoi Gailenfelde z dopiskiem „i. M.”, bez naszego powiatu. Przy nazwisku podawano zwykle miejsce urodzenia, a nie adres. Data to dzień wydania listy, a nie dzień rany czy śmierci. Od grudnia 1916 do listopada 1918 roku nie drukowano oddziałów. [124](https://des.genealogy.net/eingabe-verlustlisten/search)
 
-Zostaje 50 wpisów: 29 o rannych, 6 o zaginionych, 4 o jeńcach, 2 o powrocie i 9 o poległych i zmarłych. To nie jest liczba ludzi, bo jedna osoba mogła trafić na listy kilka razy. Różnych osób jest około trzydziestu. Najczęściej powtarza się nazwisko Balkow, jedenaście razy, przy sześciu różnych imionach. Nazwisk z tych list nie znaleźliśmy w innych rozdziałach kroniki. [124](https://des.genealogy.net/eingabe-verlustlisten/search)
+Zostaje 50 wpisów: 29 o rannych, 6 o zaginionych, 4 o jeńcach, 2 o powrocie i 9 o poległych i zmarłych. To nie jest liczba ludzi, bo jedna osoba mogła trafić na listy kilka razy. Różnych osób jest około trzydziestu. Najczęściej powtarza się nazwisko Balkow, jedenaście razy, przy sześciu różnych imionach. Z innych rozdziałów kroniki znamy tylko nazwisko Balkow. Nosił je nadzorca dworskiego podwórza, odznaczony w 1914 roku. [254](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FV2N2BFCH2MJ6DYQZ273WDHR2G66C6PN?issuepage=1) Czy był krewnym żołnierzy z list, nie wiemy. [124](https://des.genealogy.net/eingabe-verlustlisten/search)
 
 *Polegli i zmarli, przy których listy podają Geglenfelde. Kolejność według daty listy.*
 
@@ -484,6 +492,20 @@ W 1925 roku w 27 domach żyło 53 gospodarstwa domowe, 258 ewangelików i 17 kat
 
 Na jeden dom przypadały przeciętnie niemal dwa gospodarstwa domowe. Nie oznacza to, że każdy budynek miał po dwa mieszkania. Kto szuka metryk, może zacząć od końca wiersza. Elsenau to Olszanowo, Hammerstein to Czarne, a Loosen to Łoża. [34](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [59](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=354) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html)
 
+### Żyto z zimnej ziemi, 1919
+
+We wrześniu 1919 roku majątek Geglenfelde sprzedawał żyto do siewu. Była to odmiana ozima z hodowli von Lochowa. Pierwsze ziarno sprowadzono jesienią 1917 roku. Zbiory z 1918 i 1919 roku uznało za siewne Niemieckie Towarzystwo Rolnicze. Kupujący musiał mieć kartę siewną i własne worki. Ogłoszenie zapewniało, że żyto „wyrosło na zimnej ziemi i przywykło do surowego klimatu”. [256](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E5BZIIU3N7JWTGCD5MSIMO3WDNIFUFUG?issuepage=10) Urzędowy wykaz z tego samego miesiąca podaje nazwisko właściciela, Mackensena, i 75 hektarów uznanego żyta. [255](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6WY5ONTTOUNS3PLT5IWVTPSZQ6I3VQVV?issuepage=6)
+
+### Piorun uderza w oborę, 1924
+
+W lipcu 1924 roku nad majątkiem przeszła ciężka burza. Piorun uderzył w oborę. Spłonęła ona doszczętnie, a z nią szereg mniejszych budynków dla zwierząt i duża stodoła. Gazety wyliczyły straty: 28 sztuk bydła, 24 świnie, 60 fur świeżego siana, 300 cetnarów makuchów rzepakowych i maszyny rolnicze. Przepadło też kilkaset cetnarów paszy i zboża deputatowego, czyli tego, które robotnicy dostawali jako część zapłaty. Ubezpieczenie pokryło tylko część szkody. [257](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZAQCFLX4HUHHMAPEJQYZJ7KOPBMGQJDM?issuepage=3)
+
+Wiadomość nadano z Czarnego 9 lipca. Dnia burzy nie podaje. Przedrukowały ją gazety w wielu miastach Niemiec, często z przekręconą nazwą majątku. [257](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZAQCFLX4HUHHMAPEJQYZJ7KOPBMGQJDM?issuepage=3) [258](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6N4VDRQFUBD4UJNZHQT6DXIGALPUV2LM?issuepage=4)
+
+![„Wielki pożar na Pomorzu”](assets/pozar1924.webp)
+
+Wiadomość z Czarnego z 9 lipca 1924 roku w gazecie z Naunhof koło Lipska. Majątek Mackensena nazwano tu „Gegelenfelde”. [257](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZAQCFLX4HUHHMAPEJQYZJ7KOPBMGQJDM?issuepage=3)
+
 ### Major szuka konia dla pani
 
 W sierpniu 1919 roku tygodnik wojskowy podał wiadomość o zaręczynach kapitana von Mackensena z Margarete Mackensen z Geglenfelde. Imienia kapitana nie wydrukowano. W pierwszych latach dwudziestych właściciel majątku należał do Niemieckiego Towarzystwa Dendrologicznego, które zrzeszało znawców i miłośników drzew. [117](https://archive.org/details/milwb-1041/page/n357/mode/1up) [118](https://archive.org/details/mitteilungenderd3133deut/page/n798/mode/1up)
@@ -504,7 +526,13 @@ Tekst jest przytoczeniem z innej gazety. Autor opisuje sytuację w powiecie z pe
 
 Pola wokół Wyczech obsiewano żytem i owsem. Osobną gałęzią produkcji były ziemniaki przeznaczone do dalszego sadzenia. Tekst na stronie gminy podaje, że tutejsze sadzeniaki były znane poza granicami kraju już w 1930 roku. Po latach rolnicza specjalizacja gospodarstwa pojawiła się nawet w książce telefonicznej. [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [42](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
 
-### Wieś na mapie z 1935 roku
+### „Kartoffelfrau” na wystawie, 1935
+
+Pod koniec maja 1935 roku na wystawie rolniczej w Hamburgu miała stoisko pani Mackensen z Geglenfelde. Reklamowała sadzeniaki „odporne na pogodę”, wyhodowane na wschodnim pograniczu. Na telegramach do niej wystarczyło napisać „Kartoffelfrau-Hammerstein”, czyli „ziemniaczana pani, Czarne”. Według ogłoszenia dostarczała ziemniaki do ośmiu krajów Europy i do jednego za oceanem. [259](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YDFEQANSMMWSPH73FWALGZLMWK32EQXW?issuepage=21) Imienia nie podano. Najpewniej była to Elisabeth, żona Gottfrieda. [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article)
+
+O jej stoisku napisała też ta sama hamburska gazeta. Artykuł trzeba czytać ostrożnie. Wystawę urządził Reichsnährstand, organizacja, do której władze hitlerowskie wcieliły rolników, a tekst ma ton propagandowy. [260](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DVPTBNZB3A3VIJ54NFG374PS2NMGOSKG?issuepage=9)
+
+### Wieś na mapie z 1935 roku
 
 Wyczechy leżą w całości na arkuszu 2368 Ruthenberg. Na wydaniu z uzupełnieniami z 1935 roku napis „Gut”, majątek, stoi po zachodniej stronie zabudowy, a skrót „Denkm.”, pomnik, przy północnym skrzyżowaniu. Staw widać w południowo-wschodniej części wsi. Cmentarz zaznaczono około trzystu metrów dalej na południe, przy drodze do Raciniewa. Sąsiedni arkusz 2367 Hammerstein zaczyna się dopiero na zachód od wsi i obejmuje Czarne. [39](http://igrek.amzp.pl/details.php?id=7233) [38](https://www.deutschefotothek.de/documents/obj/71052489/df_dk_0010001_2368) [37](http://igrek.amzp.pl/TK25_2367)
 
@@ -777,7 +805,7 @@ Od 2000 roku placówka podlega Karzniczce. W 2005 roku nosiła nazwę Punktu Do�
 
 ### Co zostało z parku i cmentarza
 
-Do pałacu prowadził szpaler buków i lip. Dalej rozciągały się sady i luźno zadrzewiona część parku. Budowę pałacu jedno opracowanie datuje na koniec XIX wieku, drugie na początek XX. **13 lutego 1996 roku** zespół pałacowy z parkiem wpisano do rejestru zabytków, dziś pod numerem A-1581. Według szkicu rodzinnego pożar wybuchł 14 lutego 2007 roku. Baza dworów i pałaców podaje tylko rok i dodaje, że strażacy dogaszali budynek kilka dni. Dwa lata później na zdjęciu można jeszcze rozpoznać obramienia okien i część dachu. Tekst na stronie gminy mówi, że pałac po pożarze wyburzono. [81](https://bip.czarne.pl/pobierz/3140) [86](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-wyczechy) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [80](https://nid.pl/wp-content/uploads/2026/08/POM-rej_13.08.2026.pdf) [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [50](https://commons.wikimedia.org/wiki/File:Rittergut_Geglenfelde.jpg) [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) W 1939 roku w parku rósł klon chroniony jako pomnik przyrody. Czy jeszcze stoi, nie wiemy. [185](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=169)
+Do pałacu prowadził szpaler buków i lip. Dalej rozciągały się sady i luźno zadrzewiona część parku. Budowę pałacu jedno opracowanie datuje na koniec XIX wieku, drugie na początek XX. Ogłoszenie z czerwca 1890 roku chwali już piękny park i „dom mieszkalny podobny do pałacu”. [251](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RLI2TS6ZUSGE2WBDRZ4CCPJ7K64FDH5Z?issuepage=7) Czy chodziło o ten sam budynek, nie wiemy. **13 lutego 1996 roku** zespół pałacowy z parkiem wpisano do rejestru zabytków, dziś pod numerem A-1581. Według szkicu rodzinnego pożar wybuchł 14 lutego 2007 roku. Baza dworów i pałaców podaje tylko rok i dodaje, że strażacy dogaszali budynek kilka dni. Dwa lata później na zdjęciu można jeszcze rozpoznać obramienia okien i część dachu. Tekst na stronie gminy mówi, że pałac po pożarze wyburzono. [81](https://bip.czarne.pl/pobierz/3140) [86](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-wyczechy) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [80](https://nid.pl/wp-content/uploads/2026/08/POM-rej_13.08.2026.pdf) [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [50](https://commons.wikimedia.org/wiki/File:Rittergut_Geglenfelde.jpg) [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) W 1939 roku w parku rósł klon chroniony jako pomnik przyrody. Czy jeszcze stoi, nie wiemy. [185](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=169)
 
 Gazeta opisała pożar dokładniej. Wybuchł w nocy z 13 na 14 lutego. Pierwsza akcja trwała dwanaście i pół godziny i brało w niej udział dziesięć jednostek. Spłonął prawie cały dach. Ogień tlił się jeszcze w ścianach i stropach wypełnionych trzciną, więc strażacy z Bińcza wracali w niedzielę i we wtorek. Prąd był w pałacu odłączony. Na parterze znaleziono wybitą szybę, dlatego podejrzewano zaprószenie ognia albo podpalenie. [220](https://bibliotekacyfrowa.eu/Content/82041/89356.pdf#page=5)
 
@@ -968,6 +996,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **V 1890** — Śmierć radcy Ludwiga Mackensena. [26](https://archive.org/details/bc.wbp.lodz.pl.Deutsche_Lodzer_Zeitung_1915_nr275a_48713/page/n4/mode/1up) [66](https://archive.org/details/jbc.bj.uj.edu.pl.0225_NDIGCZAS042923_110225372)
 
+**30 VI 1890** — Ogłoszenie: majątek na sprzedaż, 2100 mórg z parkiem. [251](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RLI2TS6ZUSGE2WBDRZ4CCPJ7K64FDH5Z?issuepage=7)
+
 **1 XII 1890** — Spis: 76 osób w gminie i 142 w majątku. [189](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
 
 **2 XII 1895** — Spis: 98 osób we wsi i 145 w majątku. [230](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
@@ -984,6 +1014,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1 VII 1906** — Linia elektryczna rozdziela się przy wsi, transformatora na planie nie ma. [125](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up)
 
+**16 II 1909** — W Poznaniu umiera Viktor Mackensen. Pogrzeb wyznaczono w Geglenfelde. [252](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DXKZYUKUGBOJGU4E4HODU6U5SH22WBHM?issuepage=9)
+
 **1910** — W dwóch częściach miejscowości mieszka 238 osób. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
 **1911** — Dotacja na przedłużenie szosy do Krzemieniewa. [31](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n6/mode/1up)
@@ -994,6 +1026,10 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1914–1919** — Na listach strat 50 wpisów z Geglenfelde, 9 o poległych i zmarłych. [124](https://des.genealogy.net/eingabe-verlustlisten/search)
 
+**IX 1919** — Majątek sprzedaje żyto siewne z 75 hektarów. [255](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6WY5ONTTOUNS3PLT5IWVTPSZQ6I3VQVV?issuepage=6) [256](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E5BZIIU3N7JWTGCD5MSIMO3WDNIFUFUG?issuepage=10)
+
+**VII 1924** — Po uderzeniu pioruna płoną obora i stodoła majątku. [257](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZAQCFLX4HUHHMAPEJQYZJ7KOPBMGQJDM?issuepage=3)
+
 **16 VI 1925** — Spis: 178 osób w majątku, 275 w gminie w granicach z 1930 roku. [72](https://archive.org/details/zpsl-67) [34](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
 
 **1 V 1927** — Wykaz szkół podaje 57 uczniów w Łoży. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112)
@@ -1003,6 +1039,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **30 IX 1928** — Włączenie majątku do gminy wiejskiej. [18](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
 **1929** — Głos z Wyczech w dyskusji o odpływie robotników. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.10.24926924/page/n14/mode/1up)
+
+**V 1935** — Pani Mackensen pokazuje sadzeniaki na wystawie w Hamburgu. [259](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YDFEQANSMMWSPH73FWALGZLMWK32EQXW?issuepage=21)
 
 **16 XII 1937** — Ukazuje się wiadomość o zawieszeniu wiechy na nowej szkole. [93](https://bibliotekacyfrowa.pl/Content/13884/PDF/document.pdf#page=12)
 
@@ -2182,6 +2220,36 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 250. [„Der Gesellige”, Grudziądz, nr 151, 1 VII 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825/page/n3) · DE  
    Ogłoszenie z Czarnego z 29 czerwca 1900 roku: ostre strzelanie 3 i 5 lipca. W wykazie miejscowości jest Geglenfelde. — Odczyt ze skanu · XII 2026
+
+251. [Hannoverscher Kurier, 30 VI 1890](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RLI2TS6ZUSGE2WBDRZ4CCPJ7K64FDH5Z?issuepage=7) · DE  
+   S. 7, ogłoszenie nr 31200: majątek rycerski Geglenfelde na sprzedaż „wegen Todesfalls”, około 2100 mórg z dokupionymi gospodarstwami chłopskimi, „schloßähnliches Wohnhaus, schöner Park”. Nazwa majątku i nazwisko pośrednika w Pawłowicach koło Złotnik są w odczycie zniekształcone. — Tekst rozpoznany maszynowo · XII 2026
+
+252. [Deutsche Tageszeitung, 18 II 1909](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DXKZYUKUGBOJGU4E4HODU6U5SH22WBHM?issuepage=9) · DE  
+   S. 9, zawiadomienie o śmierci Viktora Mackensena, Paulsfelde, 16 II 1909. Podpisała żona Julie z domu Haase. Pogrzeb wyznaczono w Geglenfelde. — Odczyt ze skanu · XII 2026
+
+253. [Deutsche Tageszeitung, 13 XI 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EQIFBRAUMXRVY3UW6CU7CULCHATL2XAQ?issuepage=9) · DE  
+   S. 9, ogłoszenie: Chr. Viehstaedt, administrator, „Rittergut Geglenfelde, Post Loosen, Kr. Schlochau”, sprzedaje wałacha i lekki powozik („Armee-Dogkart”) „wegen Aufgabe meiner Stellung”. — Odczyt ze skanu · XII 2026
+
+254. [Deutscher Reichsanzeiger, 23 VI 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FV2N2BFCH2MJ6DYQZ273WDHR2G66C6PN?issuepage=1) · DE  
+   S. 1, odznaczenia: „dem Gutshofmeister Balkow in Geglenfelde, Kreis Schlochau”. — Odczyt ze skanu · XII 2026
+
+255. [Deutscher Reichsanzeiger, 11 IX 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6WY5ONTTOUNS3PLT5IWVTPSZQ6I3VQVV?issuepage=6) · DE  
+   S. 6, wykaz gospodarstw z uznanym zbożem siewnym, nr 59: Mackensen, Geglenfelde, stacja Domslaff, żyto, drugi odsiew, 75 hektarów. — Odczyt ze skanu · XII 2026
+
+256. [Deutsche Tageszeitung, 17 IX 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E5BZIIU3N7JWTGCD5MSIMO3WDNIFUFUG?issuepage=10) · DE  
+   S. 10, ogłoszenie majątku Geglenfelde: „v. Lochows Lübnitzer Winterroggen … auf kaltem Boden gewachsen und an rauhes Klima gewöhnt”. — Odczyt ze skanu · XII 2026
+
+257. [Nachrichten für Naunhof, 10 VII 1924](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZAQCFLX4HUHHMAPEJQYZJ7KOPBMGQJDM?issuepage=3) · DE  
+   S. 3, „Großfeuer in Pommern”, wiadomość z Hammersteinu z 9 lipca. Nazwę majątku wydrukowano jako „Gegelenfelde”. — Odczyt ze skanu · XII 2026
+
+258. [Sächsische Dorfzeitung und Elbgaupresse, 11 VII 1924](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6N4VDRQFUBD4UJNZHQT6DXIGALPUV2LM?issuepage=4) · DE  
+   S. 4, ta sama wiadomość w innej gazecie. Nazwę majątku wydrukowano tu dobrze: „Geglenfelde”. — Odczyt ze skanu · XII 2026
+
+259. [Hamburger Fremdenblatt, 28 V 1935](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YDFEQANSMMWSPH73FWALGZLMWK32EQXW?issuepage=21) · DE  
+   S. 21, ogłoszenie wystawowe: „Frau Mackensen, Geglenfelde. Draht: Kartoffelfrau-Hammerstein”, stoisko 510. — Odczyt ze skanu · XII 2026
+
+260. [Hamburger Fremdenblatt, 1 VI 1935](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DVPTBNZB3A3VIJ54NFG374PS2NMGOSKG?issuepage=9) · DE  
+   S. 9, artykuł z wystawy rolniczej w Hamburgu, z akapitem o stoisku „Kartoffelfrau aus Hammerstein”. Ton propagandowy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
