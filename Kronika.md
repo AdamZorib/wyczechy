@@ -608,7 +608,9 @@ Ile gospodarstw zajęli osadnicy w samej wsi i ilu Niemców stąd wysiedlono, ni
 
 W 1947 roku do powiatu człuchowskiego przywieziono 1662 rodziny ukraińskie, wysiedlone przymusowo z południowo-wschodniej Polski w ramach akcji „Wisła”. Starostwo spisało wsie, w których je osiedlono, według stanu z 14 września 1947 roku. Wyczech w tym wykazie nie ma. Przypis wyjaśnia, że pominięto miejscowości nieobjęte tym osadnictwem. Do tego dnia najpewniej nie skierowano więc tu rodzin z tej akcji. Nie jest to jednak dowód, bo małe osady mogły być liczone razem z większą wsią. Późniejszych przeprowadzek wykaz nie obejmuje. [157](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=11)
 
-### Trzy nazwy w ciągu kilku lat
+O osobie pochodzenia ukraińskiego z Wyczech pisze gazeta z grudnia 2008 roku. Mieszkanka wsi była wtedy w [Domisławiu](https://adamzorib.github.io/domislaw/) na spotkaniu, na którym śpiewano polskie i ukraińskie kolędy. „Jestem bardzo szczęśliwa, że wreszcie mogę śpiewać kolędy w języku ukraińskim”, powiedziała. Od kiedy jej rodzina mieszkała w Wyczechach, gazeta nie podała. [268](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82591)
+
+### Trzy nazwy w ciągu kilku lat
 
 Po nazwie Geglenfelde miał przyjść przejściowy **Adamów**. Tak podaje opracowanie gminne; w urzędowych drukach z lat 1947–1948 tej nazwy nie znaleźliśmy. Pierwszą znaną nam urzędową publikacją nazwy Wyczechy jest „Szczeciński Dziennik Wojewódzki” z **28 kwietnia 1947 roku**. W ogłoszeniu z 6 marca, pod numerem 26 wykazu wsi powiatu człuchowskiego, stoi: Wyczechy, -chów, wyczeski, dawniej Geglenfelde. Rozporządzenie ministrów z 9 grudnia 1947 roku, ogłoszone w „Monitorze Polskim” 12 lutego 1948 roku, powtórzyło tę nazwę. Opracowanie gminne datuje jej używanie na 1946 rok. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [75](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [45](https://monitorpolski.gov.pl/M1948014005501.pdf#page=4)
 
@@ -723,6 +725,8 @@ W 1967 roku gazety opisywały zarówno zbiórkę pieniędzy na szkoły, jak i pr
 
 W lipcu reporter zastał brygadę PGR na pięćdziesięciu hektarach rzepaku. Cztery wiązałki rozpoczęły zbiór jeszcze przed pełną dojrzałością nasion, żeby zdążyć przed żniwami zbóż. Gospodarstwo zajmowało się między innymi produkcją kwalifikowanego ziarna siewnego na ponad pięciuset hektarach. [95](https://bibliotekacyfrowa.eu/Content/66687/PDF/72699-0011.pdf#page=3)
 
+Ten sam reporter zapisał też kłopot. Jedyny sklep w Wyczechach był zamknięty już drugi tydzień, bo rozliczano sklepową. Kupowali w nim także pracownicy folwarku w [Łoży](https://adamzorib.github.io/loza/). Około siedemdziesięciu rodzin z PGR musiało po podstawowe towary jeździć do Czarnego. Powiatowy związek spółdzielni w Człuchowie odpowiedział, że winna jest gminna spółdzielnia w Czarnem. [95](https://bibliotekacyfrowa.eu/Content/66687/PDF/72699-0011.pdf#page=3) Kiedy otwarto go znowu, nie wiemy.
+
 Pod koniec sierpnia 1967 roku gazeta wymieniła gospodarstwa powiatu, które zarobiły ponad milion złotych. Załoga PGR Wyczechy miała półtora miliona. Dyrektorem był Zygmunt Ludwiniak. [192](https://bibliotekacyfrowa.eu/Content/66732/PDF/72734.pdf#page=3)
 
 W styczniu 1968 roku do redakcji „Głosu Słupskiego” napisał owczarz z Wyczech. Pasł stado ośmiuset owiec i miał do pomocy dwa psy. Za jednego nie płacił podatku, za drugiego mu kazano. Gazeta odpowiedziała, że oba powinny być zwolnione, bo pilnują stada, a nie podwórza. Poradziła zgłosić to w gromadzkiej radzie i odwołać się w ciągu czternastu dni. [193](https://bibliotekacyfrowa.eu/Content/68157/PDF/73209-0001.pdf#page=6)
@@ -781,9 +785,15 @@ Latem 1988 roku na boisku w Bińczu rywalizowało dziewięć wsi. Wyczechy wygra
 
 Na początku 2001 roku w Wyczechach powstało koło Związku Młodzieży Wiejskiej. Przewodniczył mu Dariusz Kojnecki. Młodzi zaczęli od remontu zniszczonej świetlicy. Potem urządzili Dzień Kobiet dla stu pań, trzy zabawy ludowe na stadionie i spotkanie dla około siedemdziesięciu starszych mieszkańców. Wójt sąsiedniej gminy podarował im stół do tenisa, a starosta nagłośnienie. W świetlicy zatrudniono jedną osobę. [213](https://bibliotekacyfrowa.eu/Content/67390/PDF/74115.pdf#page=6)
 
-We wrześniu 2009 roku na dożynkach w Wyczechach wieś wygrała turniej w drużynie z Łożą. Kobiety lepiły pierogi i ujeżdżały mechanicznego byka. Sołtysi w kolorowych perukach wspinali się na dmuchaną zjeżdżalnię. [223](https://bibliotekacyfrowa.eu/Content/82456/89586.pdf#page=8)
+Koło miało też drużynę piłki halowej. W niedzielę 6 marca 2005 roku wygrała ona w Człuchowie Super Puchar Starosty. Grali tam zwycięzcy i czołowe drużyny lig halowych z powiatu. W finale Wyczechy pokonały Zefir z Polnicy 2:1. [261](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81773) Jesienią koło zbierało zapisy do otwartej ligi halowej w Czarnem, którą samo organizowało. Gazeta nazwała to pierwszą edycją. [262](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81962) Trzecia skończyła się na początku 2008 roku. Zwycięzcy ze Szczecinka dostali puchar przechodni od przewodniczącego koła. Wyczechy odpadły w półfinale po rzutach karnych, a mecz o trzecie miejsce przegrały 5:6. [264](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82493) Jesienią 2008 roku ruszyła czwarta edycja, której gospodarzem też było koło. [267](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82588)
 
-W sobotę 11 września 2010 roku Wyczechy świętowały 650 lat. Najpierw odsłonięto tablicę pamiątkową, potem odprawiono mszę pod gołym niebem. Po południu był turniej wsi, dwunasty z kolei. Stanęło dziewięć drużyn. Wygrało [Kijno](https://adamzorib.github.io/kijno/), drugi był Domisław, a trzecie miejsce zajęły razem [Sokole](https://adamzorib.github.io/sokole/) i Nadziejewo. [226](https://bibliotekacyfrowa.eu/Content/82645/89815.pdf#page=8)
+W maju 2008 roku na festynie w Wyczechach gospodarze wygrali mecz z drużyną z [Bińcza](https://adamzorib.github.io/bincze/) i [Krzemieniewa](https://adamzorib.github.io/krzemieniewo/). Dzieci jeździły na kucykach i oglądały radiowóz. Politycy podarowali sprzęt. Koło gospodyń i koło młodzieży dostały od ministra lodówkę z zamrażarką, a świetlica od posła kuchenkę gazową. [265](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82510)
+
+We wrześniu 2009 roku na dożynkach w Wyczechach wieś wygrała turniej w drużynie z Łożą. Kobiety lepiły pierogi i ujeżdżały mechanicznego byka. Sołtysi w kolorowych perukach wspinali się na dmuchaną zjeżdżalnię. [223](https://bibliotekacyfrowa.eu/Content/82456/89586.pdf#page=8)
+
+W sobotę 14 listopada 2009 roku w Czarnem rozegrano półfinał ogólnopolskiego turnieju piłkarskiego młodzieży wiejskiej. Pierwsze miejsce zajęła drużyna z Wyczech, drugie Ekspres Czarne. Obie awansowały do finału w Zakopanem. [269](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82465) Tam, w grudniu, wygrał Ekspres. Wyczechy były szóste. [270](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469)
+
+W sobotę 11 września 2010 roku Wyczechy świętowały 650 lat. Najpierw odsłonięto tablicę pamiątkową, potem odprawiono mszę pod gołym niebem. Po południu był turniej wsi, dwunasty z kolei. Stanęło dziewięć drużyn. Wygrało [Kijno](https://adamzorib.github.io/kijno/), drugi był Domisław, a trzecie miejsce zajęły razem [Sokole](https://adamzorib.github.io/sokole/) i Nadziejewo. [226](https://bibliotekacyfrowa.eu/Content/82645/89815.pdf#page=8)
 
 ### Pałac, waga wozowa i stacja paliw
 
@@ -851,7 +861,15 @@ Spółdzielnia „Nadzieja” ogrzewała też bloki. W kwietniu 2006 roku wiatr 
 
 Nowy komin stanął dopiero w listopadzie, po siedmiu miesiącach. Trzeba było sprowadzić specjalny sprzęt. Ogrzewanie włączono wcześniej, w październiku. [219](https://bibliotekacyfrowa.eu/Content/81643/89255.pdf#page=3)
 
-### Czy Wyczechy i Łoża miały się rozdzielić
+### Pieszo do szkoły, rowerem do Czarnego
+
+W styczniu 2008 roku mieszkanka Wyczech napisała do gazety o chodnikach. Ten od krzyżówki w stronę szkoły był krzywy i dziurawy. Od osiedla do szkoły i do przystanku nie było żadnego, choć, jak pisała, obiecywano go od dawna. Ludzie chodzili ścieżkami, które sami wydeptali. Po deszczu i w czasie roztopów trudno było nimi przejść. [263](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82480) Pod koniec 2010 roku radny z Wyczech zapowiadał, że nadal będzie zabiegał w powiecie o budowę chodnika. [271](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82666) Czy i kiedy go zbudowano, nie ustaliliśmy.
+
+W październiku 2008 roku gazeta zapytała o ścieżkę rowerową z Wyczech do Czarnego, bo na szosie rowerzyści nie byli bezpieczni. To siedem kilometrów. Rowerami jeździli tamtędy do pracy, na zakupy i do urzędu mieszkańcy Wyczech, Nadziejewa, Raciniewa, Wronkowa i Grabowca. Rowerzysta z Wronkowa mówił, że samochody mijają go „tak bliziutko”, że ciarki przechodzą po plecach. Kobieta z Wyczech nieraz zeskakiwała z roweru, gdy obok pędziła ciężarówka. [266](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82581)
+
+Burmistrz odpowiedział, że nikt nie złożył wniosku o ścieżkę. Uważał, że najpierw trzeba zrobić drogi w gminie. Szosa należała do powiatu, przy asfalcie rosły drzewa, a za nimi był rów. Ścieżka musiałaby więc biec po prywatnych działkach, które trzeba by wykupić. Gazeta napisała, że w najbliższych latach jej nie będzie. [266](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82581)
+
+### Czy Wyczechy i Łoża miały się rozdzielić
 
 Jesienią 2024 roku mieszkańcy wspólnego sołectwa wypowiadali się w konsultacjach o utworzeniu dwóch osobnych jednostek. Wniosek w tej sprawie złożono w lipcu. Konsultacje odbyły się 29 października. Według Weekend FM padły 42 głosy za podziałem i 36 przeciw, a frekwencja wyniosła 13,5 procent. Protokół sesji podaje liczby osobno dla każdej wsi: w Łoży głosowały 24 osoby z 72 uprawnionych, w Wyczechach 58 z 536. To razem 82 osoby, a głosów za i przeciw było 78. Skąd różnica, źródła nie mówią. [52](https://bip.czarne.pl/dokumenty/7855) [53](https://rada.czarne.pl/pliki/czarne/zalaczniki/340/protokol-z-obrad-xvii-sesji-rm-w-czarnem.pdf#page=5) [54](https://weekendfm.pl/?n=120540&slug=wyczechy-i-oza-w-gminie-czarne-nadal-beda-tworzyc-jedno-soectwo-radni-nie-zgodzili-sie-na-podzia)
 
@@ -1168,11 +1186,19 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **II 2005** — Mieszkańcy bronią szkoły przed oddaniem jej stowarzyszeniu. [216](https://bibliotekacyfrowa.eu/Content/81768/89155.pdf#page=8)
 
+**6 III 2005** — Drużyna koła młodzieży zdobywa w Człuchowie Super Puchar Starosty. [261](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81773)
+
 **IV 2006** — Wiatr łamie komin kotłowni. Mieszkańcy bloku muszą opuścić domy. [218](https://bibliotekacyfrowa.eu/Content/81578/89223.pdf#page=6)
 
 **2007** — Pożar pałacu. [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [86](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-wyczechy)
 
 **13/14 II 2007** — Dziesięć jednostek straży gasi pałac przez dwanaście i pół godziny. [220](https://bibliotekacyfrowa.eu/Content/82041/89356.pdf#page=5)
+
+**I 2008** — Mieszkanka skarży się w gazecie na brak chodnika do szkoły. [263](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82480)
+
+**17 X 2008** — Gazeta pyta o ścieżkę rowerową do Czarnego. Gmina jej nie planuje. [266](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82581)
+
+**XII 2009** — Piłkarze z Wyczech zajmują szóste miejsce w ogólnopolskim turnieju w Zakopanem. [270](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469)
 
 **VII 2010** — Zamknięcie poczty. Zamiast niej ma przyjeżdżać samochód. [225](https://bibliotekacyfrowa.eu/Content/82633/89804.pdf#page=4)
 
@@ -2250,6 +2276,39 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 260. [Hamburger Fremdenblatt, 1 VI 1935](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DVPTBNZB3A3VIJ54NFG374PS2NMGOSKG?issuepage=9) · DE  
    S. 9, artykuł z wystawy rolniczej w Hamburgu, z akapitem o stoisku „Kartoffelfrau aus Hammerstein”. Ton propagandowy. — Odczyt ze skanu · XII 2026
+
+261. [„Dziennik Człuchowski”, Wszystko dla Wyczech](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81773) · PL  
+   11 III 2005, s. 12. Super Puchar Starosty w halowej piłce nożnej. Koło z Wyczech gra jako mistrz ligi w Czarnem. — Tekst rozpoznany maszynowo · XII 2026
+
+262. [„Dziennik Człuchowski”, zapisy do ligi halowej w Czarnem](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81962) · PL  
+   21 X 2005, s. 15. Organizatorem jest koło z Wyczech. Gazeta pisze o pierwszej edycji, choć w marcu wspominała już o lidze w Czarnem. — Tekst rozpoznany maszynowo · XII 2026
+
+263. [„Dziennik Człuchowski”, list mieszkanki Wyczech o chodniku](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82480) · PL  
+   18 I 2008, s. 3. Rubryka z listami i interwencjami czytelników. — Tekst rozpoznany maszynowo · XII 2026
+
+264. [„Dziennik Człuchowski”, zakończenie ligi halowej w Czarnem](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82493) · PL  
+   8 II 2008, s. 16. Grzegorz Janowczyk o półfinałach i finale trzeciej edycji. — Tekst rozpoznany maszynowo · XII 2026
+
+265. [„Dziennik Człuchowski”, Majowe świętowanie z prezentami](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82510) · PL  
+   30 V 2008, s. 2. Festyn w Wyczechach w długi weekend. — Tekst rozpoznany maszynowo · XII 2026
+
+266. [„Dziennik Człuchowski”, Rowerzyści na ścieżkę jeszcze poczekają](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82581) · PL  
+   17 X 2008, s. 6. Rozalia Zając pyta burmistrza i rowerzystów o ścieżkę z Wyczech do Czarnego. — Tekst rozpoznany maszynowo · XII 2026
+
+267. [„Dziennik Człuchowski”, początek czwartej edycji ligi halowej w Czarnem](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82588) · PL  
+   5 XII 2008, s. 16. Wyniki dwóch pierwszych kolejek. Gospodarzem ligi jest koło młodzieży z Wyczech. — Tekst rozpoznany maszynowo · XII 2026
+
+268. [„Dziennik Człuchowski”, Pomorzanki i Serenada zaśpiewały polskie i ukraińskie kolędy](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82591) · PL  
+   24 XII 2008, s. 10. Rozalia Zając o spotkaniu w Domisławiu. Nazwisko mieszkanki Wyczech pomijamy. — Tekst rozpoznany maszynowo · XII 2026
+
+269. [„Dziennik Człuchowski”, półfinał turnieju młodzieży wiejskiej w Czarnem](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82465) · PL  
+   20 XI 2009, s. 16. Grzegorz Janowczyk. Cykl „Kadra Euro 2012 czeka”. — Tekst rozpoznany maszynowo · XII 2026
+
+270. [„Dziennik Człuchowski”, finał turnieju w Zakopanem](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469) · PL  
+   18 XII 2009, s. 14. Kolejność drużyn i wyniki Ekspresu Czarne. — Tekst rozpoznany maszynowo · XII 2026
+
+271. [„Dziennik Człuchowski”, sylwetki radnych gminy Czarne](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82666) · PL  
+   23 XII 2010, s. 8. Radny z Wyczech o planach na kadencję. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
