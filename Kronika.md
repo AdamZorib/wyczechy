@@ -14,7 +14,7 @@ Wystarczy wyjechać z Czarnego drogą na [Człuchów](https://adamzorib.github.i
 
 W zamian mieli pełnić jedną służbę zbrojną, w dokumencie *ein platendinst*: stawać na wyprawy, do obrony kraju i do budowy zamków. Wystawca zaznaczył, że ziemia jest tu słaba. Z każdej osadzonej włóki należał się korzec owsa, a na znak zwierzchności co roku funt wosku i fenig koloński albo pięć pruskich. Claws dostał osobno osiem mórg łąki na zakonnej puszczy przy granicy dóbr. Wśród świadków stoi komtur człuchowski Heynrich von Thabach. [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
-Komtur zajął miejsce dawnego kasztelana. Do początku XIV wieku siedział on w [Szczytnie](https://adamzorib.github.io/szczytno/) i rządził w imieniu pomorskich książąt. Zakon odkupił jego okręg w 1312 roku. Zachodnia granica biegła przypuszczalnie Gwdą, więc ziemia późniejszych Wyczech najpewniej leżała w środku. [242](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) Więcej na stronie [Zanim przyszli Krzyżacy](https://adamzorib.github.io/czarne/kasztelania.html).
+Komtur zajął miejsce dawnego kasztelana. Do początku XIV wieku siedział on w [Szczytnie](https://adamzorib.github.io/szczytno/) i rządził w imieniu pomorskich książąt. W 1312 roku zakon odkupił od hrabiego z Ponieca Człuchów z innymi dobrami i prawa do okręgu dawnego kasztelana. Zachodnia granica biegła przypuszczalnie Gwdą, więc ziemia późniejszych Wyczech najpewniej leżała w środku. [242](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) Więcej na stronie [Zanim przyszli Krzyżacy](https://adamzorib.github.io/czarne/kasztelania.html).
 
 ![Przywilej z 5 października 1360 roku](assets/przywilej.webp)
 
@@ -106,7 +106,7 @@ Pierwsze słowa następnego wpisu w rejestrze z 1570 roku pozwalają odczytać z
 
 Ernst Bahr, rekonstruując granice dekanatów, zaliczył Wyczechy i Raciniewo do Łoży zarówno w 1570, jak i w 1653 roku. Dla roku 1570 powołał jednak stronę rejestru z wpisami Łoży i Raciniewa, a wpis Wyczech stoi kilka stron wcześniej i mówi o własnym kościele. Najpewniej więc w 1570 roku Wyczechy miały jeszcze własny kościół, a do Łoży należały dopiero w 1653. W rejestrze podatkowym z 1682 roku, który Bahr streszcza, Geglenfelde stoi wśród wsi szlacheckich okręgu człuchowskiego. [7](https://dlibra.bibliotekaelblaska.pl/Content/49839/PDF/Heft74.pdf#page=158) [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=253)
 
-Pozostaje pytanie o tutejszy kościół ewangelicki. Według badań Aleksandra Klempa powstał pod koniec XVI albo w pierwszej połowie XVII wieku i zanikł po 1653 roku. Słownik geograficzny w haśle o Łoży przekazuje, że Raciniewo i „Gilgenfeld” dawały dawniej proboszczowi w Łoży tacę, ale w Gilgenfeldzie „luterscy mieszkańcy zbór sobie wystawili i nie chcieli dla tego nic płacić”. Zdanie pochodzi z książki księdza Jakuba Fankidejskiego z 1880 roku. Powołał się on na wizytację z 1653 roku, więc zbór stał już najpewniej wtedy. [188](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) Nie wiadomo, czy dokładnie tam, gdzie poprzednia świątynia. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [63](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/763)
+Pozostaje pytanie o tutejszy kościół ewangelicki. Według badań Aleksandra Klempa powstał pod koniec XVI albo w pierwszej połowie XVII wieku i zanikł po 1653 roku. Słownik geograficzny w haśle o Łoży przekazuje, że Raciniewo i „Gilgenfeld” dawały dawniej proboszczowi w Łoży tacę, ale w Gilgenfeldzie „luterscy mieszkańcy zbór sobie wystawili i nie chcieli dla tego nic płacić”. Zdanie pochodzi z książki księdza Jakuba Fankidejskiego z 1880 roku. Powołał się on na wizytację z 1653 roku, więc zbór stał już najpewniej wtedy. [188](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) Atlas streszcza samą wizytację z lat 1652–1653. Dawniej jedenastu gospodarzy dawało plebanowi w Łoży zboże. Odkąd zbudowali kościół, odmawiali. Wizytator radził iść do sądu. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) Nie wiadomo, czy dokładnie tam, gdzie poprzednia świątynia. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [63](https://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_V/763)
 
 Historyk Lech Łbik datuje budowę na drugą połowę XVI wieku. Zalicza Wyczechy do osiemnastu miejscowości powiatu, w których luteranie wznieśli wtedy nowe kościoły. [160](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_010_13_242955/page/n68/mode/1up)
 
@@ -137,7 +137,7 @@ Dwa człony nazwiska potrafią zmylić podczas poszukiwań. W polskich opisach w
 
 ### Andreas, Gottlieb i Michel
 
-Po pierwszym rozbiorze władze pruskie zaczęły spisywać przejęte ziemie. W indeksie Reubena Drefsa do materiałów z lat **1772–1773** trzeba najpierw znaleźć nazwę Geglenfelde, a następnie sprawdzić, czy w kolejnych kolumnach stoją Hammerstein i Schlochau. Tam pojawiają się imiona mieszkańców spoza rodziny właścicieli. [10](https://www.odessa3.org/collections/land/wprussia/)
+Po pierwszym rozbiorze władze pruskie zaczęły spisywać przejęte ziemie. W indeksie Reubena Drefsa do materiałów z lat **1772–1773** trzeba najpierw znaleźć nazwę Geglenfelde, a następnie sprawdzić, czy w kolejnych kolumnach stoją Hammerstein i Schlochau. Tam pojawiają się imiona mieszkańców spoza rodziny właścicieli. [10](https://www.odessa3.org/collections/land/wprussia/) Kilka zdań z samego katastru streszcza atlas. 17 marca 1773 roku właścicielem był starosta von Manteuffel. We wsi było ośmiu gospodarzy. Przy pytaniu o wyznanie stoi jedno słowo: „Catolisch”. Urzędnik nie wyjaśnił, czy chodzi o właściciela, czy o mieszkańców. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html)
 
 W obu seriach widnieją Andreas, Gottlieb i Michel Bakso. Trzy razy to samo nazwisko, za każdym razem inne imię. Można snuć przypuszczenia o pokrewieństwie, ale do wykazania, czy byli braćmi, ojcem i synami albo dalszymi krewnymi, brak w indeksie wieku i imion rodziców. [10](https://www.odessa3.org/collections/land/wprussia/)
 
@@ -803,7 +803,7 @@ Przetarg wyznaczono na 15 marca na godzinę dziesiątą w Słupsku. Szczegóły 
 
 ### Kościół w dawnym domu
 
-Wyczechy mają dziś kościół filialny pod wezwaniem Podwyższenia Krzyża Świętego. Należy do parafii Świętej Rodziny w Bińczu. Według strony parafii urządzono go w dawnym domu mieszkalnym: jedną część kupiono w 1975 roku, drugą w 1981. Pierwszą mszą była pasterka w 1982 roku. Prace przy dachu i wieży strona datuje na 2016 rok. [84](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze) [88](https://adamzorib.github.io/bincze/)
+Wyczechy mają dziś kościół filialny pod wezwaniem Podwyższenia Krzyża Świętego. Należy do parafii Świętej Rodziny w Bińczu. Według strony parafii urządzono go w dawnym domu mieszkalnym: jedną część kupiono w 1975 roku, drugą w 1981. Pierwszą mszą była pasterka w 1982 roku. Prace przy dachu i wieży strona datuje na 2016 rok. [84](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze) [88](https://adamzorib.github.io/bincze/) Niemiecka wersja atlasu podaje inny rok. Według niej dom przebudowano na kaplicę w 1986 roku. Miała 135 metrów kwadratowych. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html)
 
 ### Dwie daty początku stacji
 
@@ -1747,7 +1747,7 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
    Arkusz kalkulacyjny GUS. Wyczechy: 791 osób według stanu z 31 III 2011. — Sprawdzono w tekście strony · XII 2026
 
 84. [Diecezja koszalińsko-kołobrzeska, parafia Świętej Rodziny w Bińczu](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze) · PL  
-   Kościoły parafii: Bińcze, Raciniewo i Wyczechy, kościół filialny pw. Podwyższenia Krzyża Świętego. Daty kupna domu, pierwszej mszy i remontu za stroną parafii. — Sprawdzono w tekście strony · XII 2026
+   Kościoły parafii: Bińcze, Raciniewo i Wyczechy, kościół filialny pw. Podwyższenia Krzyża Świętego. Daty kupna domu, pierwszej mszy i remontu podaje [strona parafii](http://vader.dchost.eu/parafia/parafia/), a nie strona diecezji. — Sprawdzono w tekście strony · XII 2026
 
 85. [Statut sołectwa Wyczechy-Łoża](https://bip.czarne.pl/pobierz/8238) · PL  
    Załącznik nr 2 do uchwały nr XII/79/07 Rady Miejskiej w Czarnem z 21 XI 2007 r., § 1 ust. 2: sołectwo obejmuje miejscowości Wyczechy i Łoża. — Sprawdzono na obrazie strony · XII 2026
