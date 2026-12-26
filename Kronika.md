@@ -667,17 +667,17 @@ Wiosną 1970 roku pocztę w Wyczechach roznosiła Dorota Simlat. Samego „Głos
 
 Uchwałami z 29 września 1971 roku zniesiono gromady Sierpowo i Wyczechy i utworzono z nich gromadę Czarne, a Gockowo, Gockówko i Zalesie przeniesiono do gromady [Rzeczenica](https://adamzorib.github.io/rzeczenica/). Zmiany weszły w życie 31 grudnia 1971 roku. Rok później, uchwałą z 9 grudnia 1972 roku, powstała gmina Czarne z dziewięciu sołectw. Wyczechy są wśród nich, Łoży osobno nie ma. Statut z 21 listopada 2007 roku mówi wprost, że sołectwo obejmuje Wyczechy i Łożę. [78](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [79](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430) [47](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=6) [85](https://bip.czarne.pl/pobierz/8238)
 
-W 1972 roku w gospodarstwie w Wyczechach postawiono dom dla ośmiu rodzin. Budowało go przedsiębiorstwo z Człuchowa. Rok później dostało za niego drugie miejsce w wojewódzkim konkursie na najstaranniej wykonany budynek mieszkalny. [205](https://bibliotekacyfrowa.eu/Content/72825/PDF/78876.pdf#page=7)
-
-Wiosną 1973 roku reporterzy objeżdżali województwo i oglądali porządki. Zatrzymali się w Wyczechach. Zobaczyli świeżo pomalowane, kolorowe płoty. Wielu rolników malowało też okiennice i poprawiało dachy. [204](https://bibliotekacyfrowa.eu/Content/72524/PDF/78660.pdf#page=6)
-
-W niedzielę 8 kwietnia 1973 roku porządki robiła młodzież. W powiecie pracowało ponad trzydzieści kół młodzieży wiejskiej i klubów sportowych, a wśród nich koło z Wyczech. [241](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72522)
-
 ![Dziewięć sołectw gminy Czarne](assets/gmina72.webp)
 
-Uchwała z 9 grudnia 1972 roku. Wyczechy zamykają wyliczenie w punkcie 2. Łoży w nim nie ma. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
+Uchwała z 9 grudnia 1972 roku. Wyczechy zamykają wyliczenie w punkcie 2. Łoży w nim nie ma. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
-Od 1 stycznia 1972 roku rolnicy indywidualni z dotychczasowej gromady Wyczechy mieli płacić obniżony podatek gruntowy. Stawka wynosiła 135 złotych od hektara gruntów ornych, liczonego według urzędowego przelicznika. Obniżkę dostały miejsca, w których wcześniej rolnicy mieli mniejsze obowiązkowe dostawy zboża, ziemniaków i zwierząt rzeźnych. [169](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up)
+Od 1 stycznia 1972 roku rolnicy indywidualni z dotychczasowej gromady Wyczechy mieli płacić obniżony podatek gruntowy. Stawka wynosiła 135 złotych od hektara gruntów ornych, liczonego według urzędowego przelicznika. Obniżkę dostały miejsca, w których wcześniej rolnicy mieli mniejsze obowiązkowe dostawy zboża, ziemniaków i zwierząt rzeźnych. [169](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up)
+
+W 1972 roku w gospodarstwie w Wyczechach postawiono dom dla ośmiu rodzin. Budowało go przedsiębiorstwo z Człuchowa. Rok później dostało za niego drugie miejsce w wojewódzkim konkursie na najstaranniej wykonany budynek mieszkalny. [205](https://bibliotekacyfrowa.eu/Content/72825/PDF/78876.pdf#page=7)
+
+Wiosną 1973 roku reporterzy objeżdżali województwo i oglądali porządki. Zatrzymali się w Wyczechach. Zobaczyli świeżo pomalowane, kolorowe płoty. Wielu rolników malowało też okiennice i poprawiało dachy. [204](https://bibliotekacyfrowa.eu/Content/72524/PDF/78660.pdf#page=6)
+
+W niedzielę 8 kwietnia 1973 roku porządki robiła młodzież. W powiecie pracowało ponad trzydzieści kół młodzieży wiejskiej i klubów sportowych, a wśród nich koło z Wyczech. [241](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72522)
 
 ### Stadion, basen i pół miliona złotych
 
@@ -720,6 +720,8 @@ W lutym 1986 roku mieszkańcy Bińcza mówili o trudnościach z dowozem zimą. U
 Dzieci z pobliskich wsi i osiedli przywoził zakładowy autokar. Bywało, że pod szkołę podjeżdżał pojazd nazywany przez mieszkańców **„bonanzą”**. Była to naczepa przystosowana do przewozu pasażerów. Poza godzinami lekcji zakładowy transport pozwalał rodzinom pojechać na zawody, imprezy kulturalne i wycieczki. [4](https://czarne.pl/solectwo-wyczechy-loza.html)
 
 ### Cztery wiązałki na rzepaku
+
+W listopadzie 1966 roku PGR Wyczechy szukał trzech rodzin do pracy w oborze. Z każdej miały pracować dwie albo trzy osoby. Mieszkania zapewniano. Od stycznia potrzebny był też magazynier do folwarków. [272](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66358)
 
 W 1967 roku gazety opisywały zarówno zbiórkę pieniędzy na szkoły, jak i pracę na polach Wyczech. Do 20 lutego mieszkańcy całej gromady zebrali 20 065 zł na Społeczny Fundusz Budowy Szkół i Internatów. Plan przekroczyli o 65 zł. Zapis dotyczy wpłat na fundusz. Nie ma w nim informacji, na budowę której szkoły trafiły pieniądze. [94](https://bibliotekacyfrowa.eu/Content/66581/PDF/72566-0001.pdf#page=1)
 
@@ -833,7 +835,11 @@ Przy drodze w kierunku Raciniewa, pośród pól, znajduje się dawny cmentarz ew
 
 W grudniu 2009 roku podpisano umowę o unijnym wsparciu dla rozbudowy kanalizacji na obszarze nazwanym aglomeracją Wyczechy. W marcu 2011 roku rada zgodziła się na pożyczkę do 1 711 759 zł, żeby zapłacić za roboty przed zwrotem pieniędzy z Unii. [141](https://bip.czarne.pl/dokumenty/1742)
 
-Biblioteka w Wyczechach miała wielu czytelników, jeszcze zanim dostała nowy budynek. W 2002 roku korzystało z niej 270 osób. W Wyczechach było 6960 książek, dwa razy mniej niż w Czarnem, a mimo to wypożyczono ich więcej: 9130, w mieście 9051. Nowości nie przybywało. Na obie placówki gmina przeznaczyła na 2003 rok 50 tysięcy złotych. [214](https://bibliotekacyfrowa.eu/Content/74544/81471.pdf#page=5)
+Na początku 1986 roku w Wyczechach działała już filia biblioteki z Czarnego. Dbała też o wypożyczalnie w [Bińczu](https://adamzorib.github.io/bincze/) i [Nadziejewie](https://adamzorib.github.io/nadziejewo/). [273](https://bibliotekacyfrowa.eu/Content/3551/Image001.pdf#page=8)
+
+Biblioteka w Wyczechach miała wielu czytelników, jeszcze zanim dostała nowy budynek. W 2002 roku korzystało z niej 270 osób. W Wyczechach było 6960 książek, dwa razy mniej niż w Czarnem, a mimo to wypożyczono ich więcej: 9130, w mieście 9051. Nowości nie przybywało. Na obie placówki gmina przeznaczyła na 2003 rok 50 tysięcy złotych. [214](https://bibliotekacyfrowa.eu/Content/74544/81471.pdf#page=5)
+
+W lutym 2002 roku po książki przychodzili do Wyczech nawet uczniowie, którzy mieszkali siedem kilometrów dalej. Dorośli czytali głównie literaturę polską i obcą, uczniowie lektury. „Rodziców nie stać na kupno książek do domu”, napisała gazeta. [274](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391)
 
 W 2018 roku otwarto nowoczesną bibliotekę. Obok niej powstał amfiteatr z zadaszoną widownią. Plan odnowy wsi z grudnia 2021 roku podaje, że do miejscowej szkoły chodziło wtedy 110 dzieci. Wieś zajmowała 737,95 hektara. [142](https://bip.czarne.pl/rada/uchwaly/1/2021/105/676)
 
@@ -902,7 +908,7 @@ W 2005 roku szkoła w Wyczechach miała 122 uczniów. W styczniu tego roku uczes
 
 ### Szkoły nie oddamy
 
-W styczniu 2005 roku gmina chciała oddać szkoły w Wyczechach i Krzemieniewie stowarzyszeniu, tak jak kilka lat wcześniej w Bińczu. Do utrzymania szkół dopłacała prawie dwa miliony złotych rocznie. Gazeta podała, że w Wyczechach uczy się 136 dzieci. Kurator oświaty wydał negatywną opinię. [215](https://bibliotekacyfrowa.eu/Content/81767/89154.pdf#page=3)
+W styczniu 2005 roku gmina chciała oddać szkoły w Wyczechach i Krzemieniewie stowarzyszeniu, tak jak kilka lat wcześniej w Bińczu. Do utrzymania szkół dopłacała prawie dwa miliony złotych rocznie. Gazeta podała, że w Wyczechach uczy się 136 dzieci. To o czternaście więcej niż w strategii gminy. [145](https://bip.czarne.pl/dokumenty/2096) Skąd ta różnica, nie wiemy. Kurator oświaty wydał negatywną opinię. [215](https://bibliotekacyfrowa.eu/Content/81767/89154.pdf#page=3)
 
 Na zebraniu w Wyczechach było gorąco. Radny z Raciniewa wypominał burmistrzowi Janowi Zieniukowi budowę dwóch sal gimnastycznych w krótkim czasie. Gmina musiała już pożyczyć na oświatę pół miliona złotych. Dyrektorka Grażyna Jastrzębowska powiedziała, że nauczyciele zgodzili się pracować siedem godzin tygodniowo za darmo. Burmistrz tej propozycji nie przyjął. [216](https://bibliotekacyfrowa.eu/Content/81768/89155.pdf#page=8)
 
@@ -1038,11 +1044,11 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1911** — Dotacja na przedłużenie szosy do Krzemieniewa. [31](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n6/mode/1up)
 
+**1914–1919** — Na listach strat 50 wpisów z Geglenfelde, 9 o poległych i zmarłych. [124](https://des.genealogy.net/eingabe-verlustlisten/search)
+
 **XI 1915** — Amerykańska gazeta pisze o telefonie w domu Marie Mackensen. [115](https://archive.org/details/per_birmingham-age-herald_1915-11)
 
 **7 V 1916** — Śmierć Marie Mackensen z domu Rink. [32](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_110_169745/page/n1/mode/1up)
-
-**1914–1919** — Na listach strat 50 wpisów z Geglenfelde, 9 o poległych i zmarłych. [124](https://des.genealogy.net/eingabe-verlustlisten/search)
 
 **IX 1919** — Majątek sprzedaje żyto siewne z 75 hektarów. [255](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6WY5ONTTOUNS3PLT5IWVTPSZQ6I3VQVV?issuepage=6) [256](https://www.deutsche-digitale-bibliothek.de/newspaper/item/E5BZIIU3N7JWTGCD5MSIMO3WDNIFUFUG?issuepage=10)
 
@@ -1106,6 +1112,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **1965** — Głęboka studnia przy szkole. [245](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0162objasnienia.pdf)
 
+**XI 1966** — PGR szuka trzech rodzin do pracy w oborze. [272](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66358)
+
 **III 1967** — Ankieta w PGR: 28 z 35 pracowników uważa, że dyrektor nie liczy się z załogą. [191](https://bibliotekacyfrowa.eu/Content/66369/PDF/72577-0001.pdf#page=3)
 
 **19 IV 1967** — Wyczechy wśród wsi wybranych do rozbudowy usług. [132](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up)
@@ -1148,13 +1156,13 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **18 VIII 1977** — Żniwa brygady Jerzego Drozda podczas wizyty Gierka i Pińkowskiego w regionie. [97](https://www.wbc.poznan.pl/Content/567701/PDF/GW_1977_Wyd.A_0187.pdf#page=1)
 
+**1980–1983** — Budowa oczyszczalni ścieków według „Głosu Pomorza”. [227](https://bibliotekacyfrowa.eu/Content/3353/Image001.pdf#page=5)
+
 **V 1981** — Seniorzy i młodzicy z Wyczech grają w klasie „A”. [179](http://bibliotekacyfrowa.eu/Content/2174/Image001.pdf#page=12)
 
 **XII 1981** — Na naradzie partii w Słupsku mowa o konflikcie w Zakładzie Rolnym Wyczechy. [240](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3645)
 
 **1982** — Pierwsza msza w kościele urządzonym w dawnym domu. [84](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze)
-
-**1980–1983** — Budowa oczyszczalni ścieków według „Głosu Pomorza”. [227](https://bibliotekacyfrowa.eu/Content/3353/Image001.pdf#page=5)
 
 **1984** — Dyrektor PGR mówi o remoncie pałacu w Wyczechach. [99](https://bibliotekacyfrowa.eu/Content/1814/Image001.pdf#page=7)
 
@@ -1165,6 +1173,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **31 VII 1985** — Mieszkanka pisze do gazety: basen służy za wysypisko śmieci. [209](https://bibliotekacyfrowa.eu/Content/3510/Image001.pdf#page=8)
 
 **VIII 1985** — Koło młodzieży odpowiada: budujemy boisko do siatkówki i plac zabaw. [210](https://bibliotekacyfrowa.eu/Content/3520/Image001.pdf#page=10)
+
+**II 1986** — Filia biblioteki w Wyczechach obsługuje też Bińcze i Nadziejewo. [273](https://bibliotekacyfrowa.eu/Content/3551/Image001.pdf#page=8)
 
 **VIII 1988** — Prasa opisuje zwycięstwo OSP Wyczechy na turnieju w Bińczu. [101](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8)
 
@@ -1190,9 +1200,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **IV 2006** — Wiatr łamie komin kotłowni. Mieszkańcy bloku muszą opuścić domy. [218](https://bibliotekacyfrowa.eu/Content/81578/89223.pdf#page=6)
 
-**2007** — Pożar pałacu. [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [86](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-wyczechy)
-
-**13/14 II 2007** — Dziesięć jednostek straży gasi pałac przez dwanaście i pół godziny. [220](https://bibliotekacyfrowa.eu/Content/82041/89356.pdf#page=5)
+**13/14 II 2007** — Płonie pałac. Dziesięć jednostek straży gasi go przez dwanaście i pół godziny. [220](https://bibliotekacyfrowa.eu/Content/82041/89356.pdf#page=5) [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [86](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-wyczechy)
 
 **I 2008** — Mieszkanka skarży się w gazecie na brak chodnika do szkoły. [263](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82480)
 
@@ -1244,6 +1252,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 | 1867 | 179 | Wieś 97, majątek 82. [249](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1871 | 204 | 21 domów. Wieś 110, majątek 94. [249](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 234 | Wieś 82, majątek 152. [21](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
+| 1890 | 218 | Wieś 76, majątek 142. [189](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) |
 | 1895 | 243 | Wieś 98, majątek 145. [230](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
 | 1905 | 274 | Wieś 110, majątek 164. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
 | 1910 | 238 | Wieś 103, majątek 135. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
@@ -1301,7 +1310,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **Mackensen, August von** — Syn Marie, podpisał zawiadomienie o śmierci matki.
 
-**Mackensen, Elisabeth** — Abonentka centrali w Łoży w 1942 roku.
+**Mackensen, Elisabeth** — Żona Gottfrieda. Wiosną 1939 roku właścicielka działki z parkiem, w 1942 roku abonentka centrali w Łoży.
 
 **Mackensen, Gottfried** — Syn Viktora, mąż Elisabeth Bohnstedt.
 
@@ -1313,7 +1322,7 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **Manteuffel, Franz von** — Ojciec miał Wyczechy i Łożę, syn o tym samym imieniu Olszanowo.
 
-**Manteuffel-Kiełpiński, Piotr Ewald** — Według opracowań nabywca dóbr w 1718 roku.
+**Manteuffel-Kiełpiński, Piotr Ewald** — Według opracowań nabywca dóbr w 1718 roku. 8 czerwca tego roku zawarł ugodę z wdową po poprzednim właścicielu.
 
 **Mertin z Wyczech** — Występuje obok sędziego na liście świadków.
 
@@ -1403,7 +1412,7 @@ Tych rzeczy nie udało się ustalić albo znamy je tylko z drugiej ręki. Każda
 
 7. Sześć teczek z lat 1862–1913 o drewnie, pastwiskach i świadczeniach, sygn. 55/907/0 nr 12460–12465. Znamy tylko tytuły. [15](https://www.szukajwarchiwach.gov.pl/de/seria?_Seria_cur=1&_Seria_delta=200&_Seria_id_serii=486374&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
-8. Pożar pałacu i rozbiórka. Dzień pożaru podaje jedno opracowanie, daty rozbiórki nie podaje żadne. Karty Narodowego Instytutu Dziedzictwa były w grudniu 2026 roku niedostępne w sieci. [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [86](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-wyczechy) [80](https://nid.pl/wp-content/uploads/2026/08/POM-rej_13.08.2026.pdf)
+8. Pożar pałacu i rozbiórka. Pożar był w nocy z 13 na 14 lutego 2007 roku. [220](https://bibliotekacyfrowa.eu/Content/82041/89356.pdf#page=5) Daty rozbiórki nie podaje żadne znane nam źródło. Karty Narodowego Instytutu Dziedzictwa były w grudniu 2026 roku niedostępne w sieci. [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [86](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-wyczechy) [80](https://nid.pl/wp-content/uploads/2026/08/POM-rej_13.08.2026.pdf)
 
 9. Jeńcy. Liczbę około stu, narodowości i datę uwolnienia znamy tylko z opracowania gminnego. Brak numeru komanda i miejsca zakwaterowania. [4](https://czarne.pl/solectwo-wyczechy-loza.html)
 
@@ -2309,6 +2318,15 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 271. [„Dziennik Człuchowski”, sylwetki radnych gminy Czarne](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82666) · PL  
    23 XII 2010, s. 8. Radny z Wyczech o planach na kadencję. — Tekst rozpoznany maszynowo · XII 2026
+
+272. [„Głos Słupski”, ogłoszenie PGR Wyczechy](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66358) · PL  
+   29 XI 1966, nr 285, s. 4. Praca dla magazyniera i trzech rodzin w oborze. — Tekst rozpoznany maszynowo · XII 2026
+
+273. [„Głos Pomorza”, W tej bibliotece każdy znajdzie coś interesującego](https://bibliotekacyfrowa.eu/Content/3551/Image001.pdf#page=8) · PL  
+   6 II 1986, s. 8. Biblioteka w Czarnem, filia w Wyczechach i wypożyczalnie we wsiach. — Odczyt ze skanu · XII 2026
+
+274. [„Dziennik Człuchowski”, W bibliotece](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391) · PL  
+   22 II 2002, s. 6. Notatka o bibliotece w Wyczechach. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
