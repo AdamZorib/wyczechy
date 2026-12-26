@@ -226,7 +226,7 @@ Pierwszy pewny właściciel po licytacji z 1827 roku to Rieck. W październiku 1
 
 O jednym z chłopskich synów z Wyczech dyskutowała komisja pruskiego parlamentu. Henriette Wilhelmine Rieting z Förstenau, dzisiejszego [Gwieździna](https://adamzorib.github.io/gwiezdzin/), urodziła nieślubne dziecko. Jako ojca wskazała Carla Bolkowa z Geglenfelde i żądała od niego pieniędzy. Według jej opiekuna Bolkow przyznał się do ojcostwa. Sąd w Kwidzynie odmówił w lipcu 1855 roku, bo ustawa z 1854 roku nie dawała praw kobiecie, która miała już wcześniej dziecko z kimś innym. W 1857 roku opiekun napisał do parlamentu. Komisja odpowiedziała, że to nie jej sprawa i że zostaje mu droga sądowa. [171](https://www.digitale-sammlungen.de/de/view/bsb10517979?page=265)
 
-Około 1870 roku Wyczechy i Łoża miały już dwóch różnych Riecków. Na liście udziałowców przyszłej kolei stoi H. Rieck z Wyczech, najpewniej Hermann, z kwotą 600 talarów i D. Rieck z Łoży z tysiącem. Czy zapłacili, nie wiemy, bo wielu podpisanych po cichu zwolniono z wpłaty. [170](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=60)
+Około 1870 roku Wyczechy i Łoża miały już dwóch różnych Riecków. Na liście udziałowców przyszłej kolei stoi H. Rieck z Wyczech, najpewniej Hermann, z kwotą 600 talarów i D. Rieck z Łoży z tysiącem. Czy zapłacili, nie wiemy, bo według świadków wielu podpisanych dostało pisma, które zwalniały z wpłaty. [170](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=60)
 
 ### Komu przysługiwał opał
 
@@ -1937,7 +1937,7 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
    S. 2, poz. 87. Uchwała Prezydium WRN nr 81/740/71 z 8 XII 1971 r. o obniżonych stawkach podatku gruntowego. Gromada Wyczechy: 135 zł. — Odczyt ze skanu · XII 2026
 
 170. [Haus der Abgeordneten, sesja 1873/74, druk nr 11, lista udziałowców kolei Wangerin–Konitz](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=60) · DE  
-   S. 37–57. Poz. 373: H. Rieck, właściciel dóbr rycerskich, Geglenfelde, 600 talarów. Poz. 433: D. Rieck, Loosen, 1000 talarów. Podpisy zbierano po odezwie z listopada 1869 r., listę oddano ministrowi w kwietniu 1870 r. Lista nie podaje powiatów. Na s. 28: wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
+   S. 37–57. Poz. 373: H. Rieck, właściciel dóbr rycerskich, Geglenfelde, 600 talarów. Poz. 433: D. Rieck, Loosen, 1000 talarów. Podpisy zbierano po odezwie z listopada 1869 r., listę oddano ministrowi w kwietniu 1870 r. Lista nie podaje powiatów. Na s. 28: według świadków wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
 
 171. [Verhandlungen des Hauses der Abgeordneten, druki komisji petycji, 1857](https://www.digitale-sammlungen.de/de/view/bsb10517979?page=265) · DE  
    Petycja nr 302, Otto Puttkammer ze Stegers jako opiekun Henriette Wilhelmine Rieting z Förstenau. — Odczyt ze skanu · XII 2026
