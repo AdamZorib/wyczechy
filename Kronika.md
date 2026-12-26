@@ -751,7 +751,13 @@ Według gminnej historii Wyczechy odwiedziło czterech ważnych polityków PRL: 
 
 Na początku grudnia 1981 roku, kilka dni przed stanem wojennym, o Wyczechach mówiono na naradzie partii w Słupsku. Jeden z mówców opisał „skomplikowaną i konfliktową sytuację społeczną” w tutejszym zakładzie rolnym. [240](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3645) O co był spór, gazeta nie napisała.
 
-### Gdzie po części, gdzie po pomoc w remoncie
+### Próba porwania samolotu
+
+W listopadzie 1982 roku, jeszcze w stanie wojennym, ktoś miał próbować uprowadzić z Wyczech samolot rolniczy. Próba się nie powiodła. Wiemy o tym z jednego zdania w „Głosie Pomorza” z kwietnia 1983 roku. Gazeta powtórzyła je po naradzie władz wojewódzkich. Kto próbował, dokąd chciał lecieć i dlaczego się nie udało, nie napisała. [275](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3818)
+
+Wyczechy wspomniano przy okazji innej sprawy. 21 marca 1983 roku dwaj pracownicy zakładu usług lotniczych odlecieli bez zgody z lądowiska w Wytownie koło Ustki. Na pokładzie było dwanaście osób, wśród nich ich żony i dzieci. Wylądowali w Szwecji. Milicja nazwała obu pracowników porywaczami. [276](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3786) Dwa tygodnie później Wojewódzki Komitet Obrony w Słupsku naradzał się, jak zabezpieczyć samoloty rolnicze przed „przestępczymi działaniami”. [275](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3818)
+
+### Gdzie po części, gdzie po pomoc w remoncie
 
 Wiosną 1983 roku PGR Wyczechy ogłosił sprzedaż części zamiennych po cenach z 1980 roku. Trzeba było jechać do warsztatu w Bińczu. Podano też telefon „Bińcze 96”. Także obora, o której pożarze doniosła prasa w październiku 1990 roku, należała do Zakładu Rolnego w Wyczechach, a stała w Bińczu. [98](https://bibliotekacyfrowa.eu/Content/3801/Image001.pdf#page=7) [102](https://bibliotekacyfrowa.eu/Content/15985/PDF/5156-0001.pdf#page=2)
 
@@ -795,9 +801,21 @@ We wrześniu 2009 roku na dożynkach w Wyczechach wieś wygrała turniej w dru
 
 W sobotę 14 listopada 2009 roku w Czarnem rozegrano półfinał ogólnopolskiego turnieju piłkarskiego młodzieży wiejskiej. Pierwsze miejsce zajęła drużyna z Wyczech, drugie Ekspres Czarne. Obie awansowały do finału w Zakopanem. [269](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82465) Tam, w grudniu, wygrał Ekspres. Wyczechy były szóste. [270](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469)
 
+Rok 2010 był w Wyczechach rokiem urodzin wsi. Zaczęło się w szkole, od Dnia Babci i Dziadka. Przyszło ponad sześćdziesiąt osób. Dziadkowie zdawali mały egzamin ze znajomości wnuków, na przykład z koloru kurtki i imienia najlepszej koleżanki. Gazeta uznała, że babcie wiedzą takie rzeczy lepiej, ale dziadkowie też zdali. [281](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82605)
+
+Potem był kulig dla całej wsi. Jedni piekli kiełbaski przy ognisku, inni lepili ze śniegu. Powstał żółw, igloo, a nawet studnia. [282](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82607) Na 1 maja zapowiedziano na stadionie konkurs piosenki biesiadnej i zabawę z kapelą „Rypcium-Pypcium” z Zakrzewa. [283](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82624)
+
 W sobotę 11 września 2010 roku Wyczechy świętowały 650 lat. Najpierw odsłonięto tablicę pamiątkową, potem odprawiono mszę pod gołym niebem. Po południu był turniej wsi, dwunasty z kolei. Stanęło dziewięć drużyn. Wygrało [Kijno](https://adamzorib.github.io/kijno/), drugi był Domisław, a trzecie miejsce zajęły razem [Sokole](https://adamzorib.github.io/sokole/) i Nadziejewo. [226](https://bibliotekacyfrowa.eu/Content/82645/89815.pdf#page=8)
 
-### Pałac, waga wozowa i stacja paliw
+### Gospodynie u smoka
+
+W latach osiemdziesiątych kobiety z Wyczech śpiewały w „Pomorzankach”, chórze z Czarnego. W 1985 roku było w nim siedemnaście gospodyń z pięciu miejscowości. Próby miały wieczorami, po obrządku. Więcej piszemy o tym w kronice [Nadziejewa](https://adamzorib.github.io/nadziejewo/). [277](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3509)
+
+W październiku 2006 roku gazeta opisała spotkanie w Wyczechach. Do tutejszego koła gospodyń przyjechały panie z Nadziejewa i [Krzemieniewa](https://adamzorib.github.io/krzemieniewo/). Zebrało się ponad czterdzieści kobiet i kilku panów. Było to już kolejne takie spotkanie. Panie wymieniały się na nich przepisami i sposobami na robótki, rozmawiały też o kłopotach swoich wsi. [279](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81639)
+
+W kwietniu 2008 roku w gazecie ukazał się artykuł „W odwiedzinach u smoka”. Opisano w nim wycieczkę gospodyń z Wyczech, Nadziejewa i Sokola. W dwa dni zobaczyły Częstochowę, Oświęcim, kopalnię soli w Bochni i Kraków. W kopalni, 237 metrów pod ziemią, były boisko, hotel i plac zabaw. Jedna z pań wróciła do Krakowa i Częstochowy po prawie trzydziestu latach. „Sama pewnie nigdy bym się już nie wybrała”, mówiła. [280](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82503)
+
+### Pałac, waga wozowa i stacja paliw
 
 24 lutego 1995 roku Agencja Własności Rolnej Skarbu Państwa ogłosiła pisemny przetarg na dzierżawę części mienia po zlikwidowanym PGR. Pierwszą pozycję zajmowały Wyczechy z powierzchnią 663,01 ha. Obok zespołu pałacowo-parkowego wymieniono dwie obory udojowe, cielętnik na 120 stanowisk, bukaciarnię na 100, chlewnię, magazyny, warsztat, stodołę, garaże, wagę wozową i stację paliw. Drugą pozycją była Łoża z 213,15 ha. Wymagane dla Wyczech 15 tysięcy złotych stanowiło wadium. Ogłoszenie nie podaje wyniku przetargu ani wysokości uzgodnionego czynszu. [103](https://bibliotekacyfrowa.eu/Content/29346/29469-0001.pdf#page=4)
 
@@ -823,6 +841,8 @@ Gazeta opisała pożar dokładniej. Wybuchł w nocy z 13 na 14 lutego. Pierwsza 
 
 Po 1989 roku pałac przez kilka lat dzierżawił Bernard Ginter. Kupił ziemię po gospodarstwie, ale pałacu nie chciał, bo był dla niego za duży. Agencja sprzedała budynek firmie z Gdańska, a potem należał do spółki z Olsztyna. Wymieniono dach i zatrudniono dozorczynię. Mimo to dom z roku na rok niszczał. Po pożarze na forum gazety odezwała się kobieta, która mieszkała tam w latach 1955–1960. Pamiętała witraże i pokój ze świętym Jerzym. [220](https://bibliotekacyfrowa.eu/Content/82041/89356.pdf#page=5)
 
+Po pożarze gazeta przypomniała też legendę, którą opowiadano sobie w Wyczechach. Syn feldmarszałka Mackensena miał zginąć, gdy lądował samolotem na polowym lotnisku pod wsią. Historyk Wiktor Zybajło zaznaczył, że nikt tego nie potwierdził i trudno ocenić, ile w tym prawdy. Imienia syna ani roku gazeta nie podała. [220](https://bibliotekacyfrowa.eu/Content/82041/89356.pdf#page=5) W źródłach tej kroniki śladu takiego wypadku nie ma.
+
 Co do rejestru źródła się rozchodzą. Gminny program opieki nad zabytkami z 2015 roku podaje, że pałac wykreślono, a ochroną objęta pozostała część parku. Wykaz Narodowego Instytutu Dziedzictwa według stanu z 30 czerwca 2026 roku nadal wymienia w Wyczechach zespół pałacowy: pałac i park. [81](https://bip.czarne.pl/pobierz/3140) [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html) [80](https://nid.pl/wp-content/uploads/2026/08/POM-rej_13.08.2026.pdf)
 
 ![Pałac 2 sierpnia 2009 roku](assets/palac.webp)
@@ -831,7 +851,13 @@ Fotografia użytkownika VManteuffel. Nad pustymi oknami widać pozostałości po
 
 Przy drodze w kierunku Raciniewa, pośród pól, znajduje się dawny cmentarz ewangelicki. W karcie z 30 września 1992 roku odnotowano fundamenty kamiennego muru i sześć nagrobków. Najstarszy datowano na 1889 rok. Rosła tu lipa o obwodzie pnia 360 centymetrów. Gminny program opieki nad zabytkami mówi z kolei o około siedemdziesięciu mogiłach. Mogiła może być widoczna w terenie długo po zniszczeniu nagrobka. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [81](https://bip.czarne.pl/pobierz/3140)
 
-### Kanalizacja, biblioteka i woda w butelkach
+### Listonosz w „Randce w ciemno”
+
+W 2001 roku najmłodszym radnym gminy Czarne był listonosz z Wyczech. Kilka lat wcześniej wystąpił w telewizyjnej „Randce w ciemno”. Po eliminacjach czekał na zaproszenie dziewięć miesięcy. [278](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67574)
+
+Pytania kandydaci dostawali godzinę wcześniej. Na jedno z nich listonosz odpowiedział piosenką Trubadurów „Zwierzenia wiejskiego listonosza”. Wybrano kogoś innego. Nie sądził, że do rady dostał się dzięki telewizji. Bardziej pomogło mu, jak przypuszczał, to, że jest listonoszem. [278](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67574)
+
+### Kanalizacja, biblioteka i woda w butelkach
 
 W grudniu 2009 roku podpisano umowę o unijnym wsparciu dla rozbudowy kanalizacji na obszarze nazwanym aglomeracją Wyczechy. W marcu 2011 roku rada zgodziła się na pożyczkę do 1 711 759 zł, żeby zapłacić za roboty przed zwrotem pieniędzy z Unii. [141](https://bip.czarne.pl/dokumenty/1742)
 
@@ -1162,6 +1188,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **XII 1981** — Na naradzie partii w Słupsku mowa o konflikcie w Zakładzie Rolnym Wyczechy. [240](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3645)
 
+**XI 1982** — Według gazety ktoś bez powodzenia próbuje uprowadzić z Wyczech samolot rolniczy. [275](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3818)
+
 **1982** — Pierwsza msza w kościele urządzonym w dawnym domu. [84](https://diecezjakoszalin.pl/parafia/szczegoly/42/swietej-rodziny-bincze)
 
 **1984** — Dyrektor PGR mówi o remoncie pałacu w Wyczechach. [99](https://bibliotekacyfrowa.eu/Content/1814/Image001.pdf#page=7)
@@ -1169,6 +1197,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 **21 II 1985** — Ośrodek zdrowia we wsi bez dentysty. Gazeta drukuje odmowną odpowiedź na list. [206](https://bibliotekacyfrowa.eu/Content/3321/Image001.pdf#page=5)
 
 **V 1985** — Strażacy chcą przerobić starą zlewnię mleka na remizę. [208](https://bibliotekacyfrowa.eu/Content/3395/Image001.pdf#page=8)
+
+**30 VII 1985** — Gazeta pisze o chórze, w którym śpiewają też gospodynie z Wyczech. [277](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3509)
 
 **31 VII 1985** — Mieszkanka pisze do gazety: basen służy za wysypisko śmieci. [209](https://bibliotekacyfrowa.eu/Content/3510/Image001.pdf#page=8)
 
@@ -1188,6 +1218,8 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **13 II 1996** — Wpis zespołu pałacowego z parkiem do rejestru zabytków. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [80](https://nid.pl/wp-content/uploads/2026/08/POM-rej_13.08.2026.pdf)
 
+**23 II 2001** — Listonosz i radny z Wyczech opowiada gazecie o występie w „Randce w ciemno”. [278](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67574)
+
 **2001** — Młodzież remontuje świetlicę i urządza Dzień Kobiet dla stu pań. [213](https://bibliotekacyfrowa.eu/Content/67390/PDF/74115.pdf#page=6)
 
 **2002** — Biblioteka w Wyczechach wypożycza więcej książek niż biblioteka w Czarnem. [214](https://bibliotekacyfrowa.eu/Content/74544/81471.pdf#page=5)
@@ -1200,13 +1232,19 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **IV 2006** — Wiatr łamie komin kotłowni. Mieszkańcy bloku muszą opuścić domy. [218](https://bibliotekacyfrowa.eu/Content/81578/89223.pdf#page=6)
 
+**27 X 2006** — Gazeta opisuje spotkanie gospodyń z trzech wsi w Wyczechach. [279](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81639)
+
 **13/14 II 2007** — Płonie pałac. Dziesięć jednostek straży gasi go przez dwanaście i pół godziny. [220](https://bibliotekacyfrowa.eu/Content/82041/89356.pdf#page=5) [27](https://brzeznoszlacheckie.pl/index.php?Itemid=293&catid=21&id=412%3Aczy-wyczechy-byly-majatkiem-slynnego-feldmarszalka&lang=pl&option=com_content&view=article) [86](https://dipp.info.pl/baza-dipp/pomorskie/powiat-czluchowski/gmina-czarne/palac-wyczechy)
 
 **I 2008** — Mieszkanka skarży się w gazecie na brak chodnika do szkoły. [263](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82480)
 
+**IV 2008** — Gazeta opisuje wycieczkę gospodyń do Częstochowy, Bochni i Krakowa. [280](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82503)
+
 **17 X 2008** — Gazeta pyta o ścieżkę rowerową do Czarnego. Gmina jej nie planuje. [266](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82581)
 
 **XII 2009** — Piłkarze z Wyczech zajmują szóste miejsce w ogólnopolskim turnieju w Zakopanem. [270](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82469)
+
+**I–II 2010** — Dzień Babci i Dziadka oraz kulig zaczynają rok 650-lecia wsi. [281](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82605) [282](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82607)
 
 **VII 2010** — Zamknięcie poczty. Zamiast niej ma przyjeżdżać samochód. [225](https://bibliotekacyfrowa.eu/Content/82633/89804.pdf#page=4)
 
@@ -2327,6 +2365,33 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 274. [„Dziennik Człuchowski”, W bibliotece](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67391) · PL  
    22 II 2002, s. 6. Notatka o bibliotece w Wyczechach. — Odczyt ze skanu · XII 2026
+
+275. [Głos Pomorza, nr 82, 8 IV 1983](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3818) · PL  
+   S. 4: „Posiedzenie WKO w Słupsku”. Jedno zdanie o nieudanej próbie uprowadzenia samolotu z Wyczech w listopadzie 1982 roku. — Tekst rozpoznany maszynowo · XII 2026
+
+276. [Głos Pomorza, nr 68, 22 III 1983](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3786) · PL  
+   S. 3: „Uprowadzono samolot rolniczy”, lot z Wytowna koło Ustki do Szwecji. — Tekst rozpoznany maszynowo · XII 2026
+
+277. [Głos Pomorza, nr 175, 30 VII 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3509) · PL  
+   S. 8: „Wieczorami, po obrządku choćby chwilę pośpiewać...”, reportaż o chórze gospodyń z pięciu miejscowości. — Tekst rozpoznany maszynowo · XII 2026
+
+278. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 23 II 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67574) · PL  
+   S. 7: „Radny i randkowicz. Zwierzenia wiejskiego listonosza”, rozmowa z listonoszem z Wyczech. — Tekst rozpoznany maszynowo · XII 2026
+
+279. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 27 X 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81639) · PL  
+   S. 12: „Integrują się Koła Gospodyń Wiejskich”, spotkanie trzech kół w Wyczechach. — Tekst rozpoznany maszynowo · XII 2026
+
+280. [Polska Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 18 IV 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82503) · PL  
+   S. 14: „W odwiedzinach u smoka”, wycieczka gospodyń z Wyczech, Nadziejewa i Sokola. — Tekst rozpoznany maszynowo · XII 2026
+
+281. [Polska Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 29 I 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82605) · PL  
+   S. 14: Dzień Babci i Dziadka w szkole w Wyczechach, początek obchodów 650-lecia. — Tekst rozpoznany maszynowo · XII 2026
+
+282. [Polska Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 II 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82607) · PL  
+   S. 8: kulig dla mieszkańców Wyczech. — Tekst rozpoznany maszynowo · XII 2026
+
+283. [Polska Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 30 IV 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82624) · PL  
+   S. 12: program majówki w gminie Czarne. Zapowiedź, nie relacja. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
