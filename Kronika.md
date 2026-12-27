@@ -663,7 +663,9 @@ W 1957 roku we wsi było koło Ludowych Zespołów Sportowych. Znamy je z drobne
 
 Śluby i narodziny zgłaszano w mieście. Od 1 stycznia 1960 roku urząd stanu cywilnego w Czarnem miał prowadzić księgi także dla gromad Wyczechy i [Sierpowo](https://adamzorib.github.io/sierpowo/). Tak samo postanowiono w uchwale ogłoszonej w maju 1968 roku. [167](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) [133](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038477_106116500/page/n1/mode/1up)
 
-W marcu 1967 roku „Głos Słupski” opisał ankietę, którą komitet partii w Człuchowie przeprowadził wśród 466 pracowników szesnastu PGR. Większość była z pracy zadowolona. W Wyczechach odpowiedzi wypadły gorzej. Z 35 pytanych osób 28 napisało, że dyrektor nie liczy się z głosem załogi. Prawie połowa chętnie zmieniłaby pracę. Gazeta pisała, że zwalnia się tu ludzi bez podstaw i gnębi ich rodziny. Odpowiedzi dyrekcji nie wydrukowano. Uczyć się dalej chciało 28 pracowników. [191](https://bibliotekacyfrowa.eu/Content/66369/PDF/72577-0001.pdf#page=3)
+W kwietniu 1966 roku gazeta napisała, że do Wyczech przyjeżdżał amatorski teatr z Olszanowa. Prowadziła go tamtejsza nauczycielka. Mówiła, że najczęściej jeździli do wsi, które mają świetlice i kluby, ale nie mają własnych zespołów. Za występy [Olszanowo kupiło telewizor](https://adamzorib.github.io/olszanowo/#uboczu). [284](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66133)
+
+W marcu 1967 roku „Głos Słupski” opisał ankietę, którą komitet partii w Człuchowie przeprowadził wśród 466 pracowników szesnastu PGR. Większość była z pracy zadowolona. W Wyczechach odpowiedzi wypadły gorzej. Z 35 pytanych osób 28 napisało, że dyrektor nie liczy się z głosem załogi. Prawie połowa chętnie zmieniłaby pracę. Gazeta pisała, że zwalnia się tu ludzi bez podstaw i gnębi ich rodziny. Odpowiedzi dyrekcji nie wydrukowano. Uczyć się dalej chciało 28 pracowników. [191](https://bibliotekacyfrowa.eu/Content/66369/PDF/72577-0001.pdf#page=3)
 
 W kwietniu 1967 roku władze wojewódzkie wybrały wsie, w których miały powstawać usługi dla całej okolicy. Pod Czarnem wskazano dwie, Wyczechy i Domisław. W takiej wsi przewidywano między innymi ośmioklasową szkołę, przedszkole, bibliotekę, ośrodek zdrowia, pocztę i wodociąg. Co z tego planu wykonano w Wyczechach, uchwała nie mówi. [132](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up)
 
@@ -728,6 +730,8 @@ W lutym 1986 roku mieszkańcy Bińcza mówili o trudnościach z dowozem zimą. U
 Dzieci z pobliskich wsi i osiedli przywoził zakładowy autokar. Bywało, że pod szkołę podjeżdżał pojazd nazywany przez mieszkańców **„bonanzą”**. Była to naczepa przystosowana do przewozu pasażerów. Poza godzinami lekcji zakładowy transport pozwalał rodzinom pojechać na zawody, imprezy kulturalne i wycieczki. [4](https://czarne.pl/solectwo-wyczechy-loza.html)
 
 ### Praca w PGR, 1966–1969
+
+Najpewniej od lata 1965 do wiosny 1966 roku zastępczynią dyrektora PGR Wyczechy była Maria Zięba, młoda inżynier po studiach w Szczecinie. Radziła sobie tak dobrze, że powierzono jej własne gospodarstwo. W sierpniu 1966 roku gazeta opisała ją już jako [dyrektorkę w Pawłówku](https://adamzorib.github.io/pawlowko/#zieba). [285](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66289)
 
 W listopadzie 1966 roku PGR Wyczechy szukał trzech rodzin do pracy w oborze. Z każdej miały pracować dwie albo trzy osoby. Mieszkania zapewniano. Od stycznia potrzebny był też magazynier do folwarków. [272](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66358)
 
@@ -2368,6 +2372,12 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 
 283. [Polska Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 30 IV 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82624) · PL  
    S. 12: program majówki w gminie Czarne. Zapowiedź, nie relacja. — Tekst rozpoznany maszynowo · XII 2026
+
+284. [„Głos Koszaliński”, nr 91 (4228), 16–17 IV 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66133) · PL  
+   S. 7: „Na uboczu”, reportaż z Olszanowa, występy teatru w Łoży, Bińczu, Gwieździnie i Wyczechach. — Odczyt ze skanu · XII 2026
+
+285. [„Głos Koszaliński”, nr 198 (4333), 19 VIII 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66289) · PL  
+   S. 3: reportaż o Marii Ziębie, dyrektorce PGR w Pawłówku, wcześniej w Wyczechach. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
