@@ -6,6 +6,8 @@ Kronika lokalna wsi w gminie Czarne. Kopia tekstu strony, utworzona skryptem `na
 
 Kiedy trzeba było wskazać granicę ziemi człuchowskiej, wśród ludzi gotowych poświadczyć jej przebieg znaleźli się sędzia, pewien Marcin i grupa bartników. Wszyscy pochodzili z jednej wsi. Pisarz zapisał ją jako *Geilenfelt*. [3](https://zapiskihistoryczne.pl/files/issues/f2de2d610f5c6ddbed0be3d3c433cdf8_ZH_2018_83-2_06_Dlugokecki_Siminski_N.pdf#page=18)
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-76)
+
 ### Cztery imiona i pięćdziesiąt włók
 
 Wystarczy wyjechać z Czarnego drogą na [Człuchów](https://adamzorib.github.io/czluchow/), by dotrzeć do Wyczech. Dzisiejsza szosa przecina okolicę zasiedloną na długo przed powstaniem zachowanych dokumentów. Gminny program opieki nad zabytkami wylicza w obrębie wsi dziewięć stanowisk archeologicznych: osady pradziejowe, wczesnośredniowieczne i późnośredniowieczne. Nie wiemy, czy przez cały ten czas domy stały w tym samym miejscu. [81](https://bip.czarne.pl/pobierz/3140) [1](https://czarne.pl/galeria/solectwo-wyczechy-loza.html)
@@ -24,13 +26,15 @@ Początek dokumentu nr 76 w edycji Panskego. W trzecim i czwartym wierszu tekstu
 
 Tak nadanie streścił w 1926 roku Friedrich Lorentz. Pisze „Pollnitz” przez dwa „l”, edycja Panskego ma jedno. W drugim zdaniu łączy ostatniego z odbiorców z człowiekiem występującym w dokumencie z 1374 roku. [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=55) [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
-Lorentz zaliczył Geglenfelde do pięciu dóbr w południowo-zachodniej części komturstwa, które jego zdaniem pozostawały w rękach słowiańskich. Obok wymienił [Raciniewo](https://adamzorib.github.io/raciniewo/). To wniosek badacza; sam przywilej o pochodzeniu odbiorców nie mówi nic. [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=55) [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+Lorentz zaliczył Geglenfelde do pięciu dóbr w południowo-zachodniej części komturstwa, które jego zdaniem pozostawały w rękach słowiańskich. Obok wymienił [Raciniewo](https://adamzorib.github.io/raciniewo/). To wniosek badacza. Sam przywilej ma tylko przy dwóch pierwszych imionach słowa „von Polnitz”, najpewniej „z Polnicy”. O narodowości odbiorców nie mówi nic. [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=55) [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 W gminnym opisie sołectwa zdanie o powstaniu wsi w drugiej połowie XVI wieku sąsiaduje z wiadomością o nadaniu z 1360 roku. Dokumenty rozstrzygają to na rzecz daty wcześniejszej. 28 października 1374 roku komtur człuchowski wystawił przywilej dla [Nadziejewa](https://adamzorib.github.io/nadziejewo/). Wśród świadków, zaraz po braciach zakonnych, stoi „unsir getruwen Clawko von Geylenfelde”, nasz wierny Clawko z Wyczech. Kolejny ślad prowadzi z Wyczech do Klausfelde, dzisiejszego Jaromierza. [4](https://czarne.pl/solectwo-wyczechy-loza.html) [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [2](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=55) [75](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087)
 
 ### Czterdzieści włók, w tym szesnaście kupionych
 
 W dokumencie nr 141, wydanym przez Paula Panskego, Claws z Geylenfelde otrzymał z dziedzicami czterdzieści włók w Klausfelde. Szesnaście z nich kupił już wcześniej od Hankego Schyndemana. Pisarz wyraźnie zaznaczył, że zakup wliczono do nadania. Wymienił również prawo wypasu w sąsiednim lesie i obowiązek służby zbrojnej. [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-141)
 
 ![Czterdzieści włók dla Clawsa](assets/klausfeld.jpg)
 
@@ -63,6 +67,8 @@ Tuż przed ludźmi z Geilenfelt wymieniono bartników z Hannsfelt, dzisiejszego 
 W pierwszej połowie XV wieku zakon spisywał swoje dochody i ludzi winnych mu służbę. Lotar Weber zestawił z takich ksiąg majątki komturii człuchowskiej. Wieś Wyczechy stoi wśród dóbr lennych, czyli takich, których posiadacze służyli zakonowi. Wsie płacące czynsz mają osobną listę. Nazwę wydrukował jako *Gegenfeld*, ale obok podał późniejszą, Geglenfelde. Ważnym źródłem był spis z lat 1437–1438, lecz przy samych nazwach Weber nie podaje daty. [129](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_021_06_255251/page/n380/mode/1up)
 
 Pierwsza połowa XV wieku była złym czasem. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. Cztery lata później we wsiach należących do samego zakonu zajęta była niewiele ponad jedna czwarta gospodarstw. Historyk Karl Kasiske przypuszcza, że dobra rycerskie ucierpiały podobnie. Liczb dla Wyczech nie podaje i my ich nie znamy. [130](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up)
+
+Ze środka stulecia znamy jednego człowieka stąd. 10 grudnia 1453 roku komtur, krzyżacki zarządca zamku w Człuchowie, pisał do wielkiego mistrza o sporze o cztery łany w [Raciniewie](https://adamzorib.github.io/raciniewo/#losen1453). Wśród wymienionych ludzi jest Tide „von Gelenfelde”, czyli najpewniej z Wyczech. [286](https://www.deutsche-digitale-bibliothek.de/item/GDJBUMBY24UQ2MULTCRSS47ZWMEAFUJ6) Znamy ten list tylko [z opisu w katalogu archiwum w Berlinie](https://adamzorib.github.io/czarne/listy-z-zamku.html#oba-12592). Kim był i jaką miał rolę, katalog nie mówi.
 
 ### Pusta wieś i dwaj właściciele, 1511–1557
 
@@ -861,7 +867,7 @@ Co do rejestru źródła się rozchodzą. Gminny program opieki nad zabytkami z 
 
 ![Pałac 2 sierpnia 2009 roku](assets/palac.webp)
 
-Fotografia użytkownika VManteuffel. Nad pustymi oknami widać pozostałości pokrycia dachowego. Wcześniejszy widok ogrodu zachował się na pocztówce. [50](https://commons.wikimedia.org/wiki/File:Rittergut_Geglenfelde.jpg)
+Fotografia użytkownika VManteuffel, CC BY-SA 3.0. Nad pustymi oknami widać pozostałości pokrycia dachowego. Wcześniejszy widok ogrodu zachował się na pocztówce. [50](https://commons.wikimedia.org/wiki/File:Rittergut_Geglenfelde.jpg)
 
 Przy drodze w kierunku Raciniewa, pośród pól, znajduje się dawny cmentarz ewangelicki. W karcie z 30 września 1992 roku odnotowano fundamenty kamiennego muru i sześć nagrobków. Najstarszy datowano na 1889 rok. Rosła tu lipa o obwodzie pnia 360 centymetrów. Gminny program opieki nad zabytkami mówi z kolei o około siedemdziesięciu mogiłach. Mogiła może być widoczna w terenie długo po zniszczeniu nagrobka. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/de/wyczechy-cmentarz.html) [81](https://bip.czarne.pl/pobierz/3140)
 
@@ -972,13 +978,15 @@ Wybierz datę, żeby przejść do odpowiedniego miejsca w kronice.
 
 **28 X 1374** — Clawko von Geylenfelde świadkiem przywileju dla Nadziejewa. [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
-**3 XII 1382 (?)** — Nadanie dla Clawsa z Geylenfelde w Klausfelde. Datowanie wydawcy niepewne. [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+**3 XII 1382 (?)** — Wielki mistrz nadaje Clawsowi z Geylenfelde czterdzieści włók w Klausfelde, dziś Jaromierzu. Rok nie jest pewny. [61](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 **3 I 1390** — Clawke rozjemcą zakonu w sporze granicznym na Warmii. [62](https://archive.org/details/codexdiplomatic00ermlgoog)
 
 **1382–1405** — Sędzia, Marcin i bartnicy w opisie granicy. [3](https://zapiskihistoryczne.pl/files/issues/f2de2d610f5c6ddbed0be3d3c433cdf8_ZH_2018_83-2_06_Dlugokecki_Siminski_N.pdf#page=18)
 
 **XV wiek** — Wieś wśród dóbr lennych komturii człuchowskiej. [129](https://archive.org/details/kpbc.umk.pl.EOD_OPEN_021_06_255251/page/n380/mode/1up)
+
+**10 XII 1453** — Tide, najpewniej z Wyczech, w liście o sporze o łany w Raciniewie. [286](https://www.deutsche-digitale-bibliothek.de/item/GDJBUMBY24UQ2MULTCRSS47ZWMEAFUJ6)
 
 **1510–1511** — W spisie dziesięcin arcybiskupa brak Wyczech. Wieś mogła stać pusta. [231](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109)
 
@@ -2379,6 +2387,9 @@ Pod każdą pozycją znajdziesz opis i sposób sprawdzenia. Przy aktach znamy op
 285. [„Głos Koszaliński”, nr 198 (4333), 19 VIII 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66289) · PL  
    S. 3: reportaż o Marii Ziębie, dyrektorce PGR w Pawłówku, wcześniej w Wyczechach. — Tekst rozpoznany maszynowo · XII 2026
 
+286. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 12592](https://www.deutsche-digitale-bibliothek.de/item/GDJBUMBY24UQ2MULTCRSS47ZWMEAFUJ6) · DE  
+   List komtura z Człuchowa do wielkiego mistrza, 10 XII 1453: spór Pawla von Losen z sędzią ziemskim okręgu tczewskiego o służbę z czterech łanów w „Rautenbergu”. Wśród nazwisk Tide von „Gelenfelde”. — Opis w katalogu archiwum · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie trzecie, 20 grudnia 2026 To niezależna kronika lokalna. W trzecim wydaniu uzupełniono historię szkoły i gospodarstwa, dodano odczyt leksykonu gmin oraz pięć reprodukcji dokumentów. Czego nie udało się ustalić, zebrano w części Tropy do sprawdzenia. Tekst opracowano z pomocą sztucznej inteligencji na podstawie wymienionych materiałów. Ilustrację otwierającą wykonano z pomocą AI na podstawie widokówki udostępnionej przez JakubEdit. Kolorystyka, postacie i otoczenie są wyobrażone. Ilustracja i reprodukcja pocztówki są dostępne na licencji [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), fotografia VManteuffel na licencji [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). W czytelni publikujemy wycinki dawnych druków, mapy i dokumentów. W niektórych tabelach zestawiono nagłówki i wiersze z różnych stron tej samej publikacji. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie trzecie, 20 grudnia 2026 To niezależna kronika lokalna. W trzecim wydaniu uzupełniono historię szkoły i gospodarstwa, dodano odczyt leksykonu gmin oraz pięć reprodukcji dokumentów. Czego nie udało się ustalić, zebrano w części Tropy do sprawdzenia. Tekst opracowano z pomocą sztucznej inteligencji na podstawie wymienionych materiałów. Ilustrację otwierającą wykonano z pomocą AI na podstawie widokówki udostępnionej przez JakubEdit. Kolorystyka, postacie i otoczenie są wyobrażone. Ilustracja i reprodukcja pocztówki są dostępne na licencji [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), fotografia VManteuffel na licencji [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). W czytelni publikujemy wycinki dawnych druków, mapy i dokumentów. W niektórych tabelach zestawiono nagłówki i wiersze z różnych stron tej samej publikacji. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Wyczech, w: Ziemia Czarne, https://adamzorib.github.io/wyczechy/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
