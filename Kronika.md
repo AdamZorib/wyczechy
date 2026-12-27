@@ -713,7 +713,7 @@ Była to najlepsza ziemia w powiecie. Klasy I ani II nie miała tu żadna wieś.
 
 ### Szkoła po wojnie
 
-W lipcu 1965 roku szkołą kierował Stefan Gwizdała. Przyniesiono mu wtedy małą, startą monetę. Franciszek Klorek, pracownik PGR Łoża, znalazł ją na polu. Kierownik wysłał ją do redakcji „Głosu Słupskiego”. Okazała się polskim pieniądzem z 1754 roku, z wizerunkiem Augusta III. Redakcja przekazała ją do muzeum w Słupsku. [190](https://bibliotekacyfrowa.eu/Content/65836/PDF/72088-0001.pdf#page=1)
+W lipcu 1965 roku szkołą kierował Stefan Gwizdała. Przyniesiono mu wtedy małą, startą monetę. Franciszek Klorek, pracownik PGR Łoża, znalazł ją na polu. Kierownik wysłał ją do redakcji „Głosu Słupskiego”. Okazała się polskim pieniądzem z 1754 roku, z imieniem Augusta III i zatartym wizerunkiem. Redakcja napisała, że przekazuje ją do muzeum w Słupsku. Czy tam dotarła, nie wiemy. [190](https://bibliotekacyfrowa.eu/Content/65836/PDF/72088-0001.pdf#page=1)
 
 Do 20 lutego 1967 roku mieszkańcy całej gromady zebrali 20 065 zł na Społeczny Fundusz Budowy Szkół i Internatów. Plan przekroczyli o 65 zł. Na budowę której szkoły trafiły pieniądze, zapis nie mówi. [94](https://bibliotekacyfrowa.eu/Content/66581/PDF/72566-0001.pdf#page=1)
 
