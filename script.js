@@ -2,7 +2,8 @@
 const one=(s,r=document)=>r.querySelector(s),all=(s,r=document)=>Array.from(r.querySelectorAll(s));
 const modal=one('#modal'),inside=one('#inner'),menu=one('#menu'),toggle=one('#toggle');
 function showMenu(open){toggle.setAttribute('aria-expanded',String(open));menu.classList.toggle('open',open)}
-toggle.onclick=()=>showMenu(!menu.classList.contains('open'));
+toggle.onclick=()=>{const o=!menu.classList.contains('open');showMenu(o);if(o)menu.querySelector('a,button').focus({preventScroll:true})};
+document.addEventListener('focusin',e=>{if(menu.classList.contains('open')&&!menu.contains(e.target)&&!toggle.contains(e.target))showMenu(false)});
 document.addEventListener('click',e=>{if(!toggle.contains(e.target))showMenu(false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')showMenu(false);if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();search()}});
 one('.print').onclick=()=>window.print();
